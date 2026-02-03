@@ -12,6 +12,10 @@ import pandas as pd
 import numpy as np
 from scipy.optimize import linprog
 
+# Constants for risk calculations
+EPSILON = 0.01  # Small constant to avoid division by zero in Sharpe ratio
+RISK_PENALTY = 0.5  # Risk adjustment factor for minimum variance strategy
+
 
 class DraftOptimizer:
     """
@@ -176,7 +180,7 @@ class DraftOptimizer:
         sharpe_pred = predictions_with_uncertainty.copy()
         sharpe_pred["Sharpe"] = (
             sharpe_pred["Mean_Points"] / 
-            (sharpe_pred["Std_Points"] + 0.01)  # Add small constant to avoid div by 0
+            (sharpe_pred["Std_Points"] + EPSILON)  # Add small constant to avoid div by 0
         )
         
         available_countries = []
@@ -231,10 +235,11 @@ class DraftOptimizer:
         roster_aggressive["strategy"] = "Aggressive (P75)"
         rosters.append(roster_aggressive)
         
-        # 5. Minimum variance
+        # 5. Minimum variance (risk-adjusted return)
         min_var_pred = predictions_with_uncertainty.copy()
+        # Penalize expected return by half the standard deviation to favor lower volatility
         min_var_pred["Adjusted_Points"] = (
-            min_var_pred["Mean_Points"] - 0.5 * min_var_pred["Std_Points"]
+            min_var_pred["Mean_Points"] - RISK_PENALTY * min_var_pred["Std_Points"]
         )
         min_var_pred = min_var_pred[["Country", "Adjusted_Points"]].copy()
         min_var_pred = min_var_pred.rename(columns={"Adjusted_Points": "Total_Points"})

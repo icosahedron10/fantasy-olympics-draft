@@ -180,9 +180,13 @@ class OlympicsPredictor:
         np.random.seed(self.random_state)
         
         simulations = []
+        # Standard deviation of noise (0.5 points) represents typical prediction uncertainty
+        # This is roughly 15-20% of average category points, providing realistic variation
+        noise_std = 0.5
+        
         for i in range(n_simulations):
-            # Add noise to simulate uncertainty
-            noise = np.random.normal(0, 0.5, len(base_pred))
+            # Add noise to simulate uncertainty from model and inherent variability
+            noise = np.random.normal(0, noise_std, len(base_pred))
             sim_points = np.maximum(0, base_pred["Predicted_Points"] + noise)
             simulations.append(sim_points)
         
