@@ -4,10 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Winter Olympics fantasy draft optimization system that predicts medal-based fantasy points and selects optimal team rosters under budget constraints. Uses XGBoost for predictions and greedy optimization for roster selection.
+Winter Olympics fantasy draft optimization system with two parallel tracks:
+
+**Track 1: Olympedia Data Pipeline** - Extracts clean event-level medal data from Olympedia (1994-2022, 8 Olympics) to produce a canonical dataset with schema: (year, NOC, sport, event, medal_or_placement)
+
+**Track 2: Fantasy Draft Model** - XGBoost-based prediction system with portfolio optimization for medal-point forecasting and budget-constrained roster selection (max 10 countries, $100 budget)
 
 ## Coding Philosophy
 
+- Update STATE.md often, use it as a source of truth.
 - Favor explicit, readable code that resists ambiguity. Use descriptive, unabbreviated identifiers unless a domain standard (HTML, JSON) makes abbreviation clearer.
 - Structure programs so intent is visible before execution. Use section-level comments to explain what a block is about to do, not line-by-line narration.
 - Design for reproducibility and inspectability end to end: clear inputs, deterministic transformations, auditable artifacts.
@@ -23,43 +28,69 @@ pip install -r requirements.txt
 # Install in development mode
 pip install -e .
 
-# Run full workflow demonstration
-python example.py
+# Data Pipeline (Makefile targets)
+make fetch_indexes    # Fetch edition index pages from Olympedia
+make parse_indexes    # Parse indexes to event inventory JSON
+make fetch_events     # Fetch all event result pages
+make parse_events     # Parse events to intermediate JSON
+make build_dataset    # Build canonical parquet/csv dataset
+make validate         # Validate dataset integrity
+make all              # Run complete pipeline
 
-# Run tests
+# Fantasy Draft Model
+python example.py     # Full workflow demonstration
+
+# Tests
 python -m pytest tests/ -v
-
-# Run single test
 python -m pytest tests/test_fantasy_olympics.py::TestPredictor::test_train -v
 
-# Activate virtual environment (if using .claude environment)
+# Virtual environment
 source .claude/claude_env.sh
 ```
 
 ## Architecture
 
-The system follows a modular pipeline architecture with five core components:
+### Track 1: Olympedia Data Pipeline
+
+```
+Edition Index → Event Inventory → Event HTML → Parsed JSON → Canonical Dataset
+```
+
+**Pipeline scripts (`src/`):**
+- `fetch_indexes.py` - Fetches edition index pages with rate limiting and retry logic
+- `parse_indexes.py` - Parses HTML to extract event inventory (sport, event, result_id)
+- `fetch_events.py` - Fetches all event result pages (resumable, 4s rate limit)
+- `parse_events.py` - Extracts placements/medals from result tables
+- `validate_cached_html.py` - Quality validation for cached HTML files
+- `test_rate_limit.py` - Empirical rate limit testing utility
+
+**Configuration:**
+- `config.yml` - Edition IDs, year mappings, rate_limit_seconds (4.0)
+- Edition mapping: 45→1994, 46→1998, 47→2002, 49→2006, 57→2010, 58→2014, 60→2018, 62→2022
+
+**Data directories:**
+- `data_raw/olympedia/html/` - Cached HTML files
+- `data_raw/olympedia/index/` - Event inventory JSON
+- `data_intermediate/` - Parsed event records
+- `data_final/` - Canonical dataset (parquet, csv.gz)
+
+### Track 2: Fantasy Draft Model
 
 ```
 Data → Features → Predictor → Optimizer → Backtester
 ```
 
-### Core Modules (`fantasy_olympics/`)
+**Core modules (`fantasy_olympics/`):**
+- `data.py` - Historical data, fantasy scoring (Gold=3, Silver=2, Bronze=1), country costs
+- `features.py` - Lagged features, rolling statistics, country/category aggregations
+- `predictor.py` - XGBoost regression with uncertainty estimation (P25, P50, P75)
+- `optimizer.py` - Greedy selection with 5 risk-aware strategies
+- `backtester.py` - Rolling-origin validation on historical Olympics
 
-- **data.py**: Historical Winter Olympics data (2002-2022), fantasy scoring (Gold=3, Silver=2, Bronze=1), country costs ($3-$18 based on performance)
-
-- **features.py**: `FeatureEngineer` creates lagged features from last 6 Olympics including rolling statistics, country-level, and category-level aggregations
-
-- **predictor.py**: `OlympicsPredictor` uses XGBoost to predict at (year, country, category) granularity, then aggregates to country totals. Supports uncertainty estimation via Monte Carlo simulation with percentiles (P25, P50, P75)
-
-- **optimizer.py**: `DraftOptimizer` uses greedy value-per-dollar selection with constraints (max 10 countries, $100 budget). Provides 5 risk-aware strategies: Max Expected Return, Max Sharpe Ratio, Conservative (P25), Aggressive (P75), Minimum Variance
-
-- **backtester.py**: `Backtester` validates predictions and optimizer performance on historical Olympics
-
-### Key Constants (optimizer.py)
+**Key constants:**
 - `EPSILON = 0.01` - Prevents division by zero in Sharpe ratio
 - `RISK_PENALTY = 0.5` - Risk adjustment for minimum variance strategy
 
 ## Dependencies
 
-Python 3.8+ with: numpy, pandas, scikit-learn, xgboost, scipy
+Python 3.8+ with: numpy, pandas, scikit-learn, xgboost, scipy, requests, pyyaml, beautifulsoup4, pyarrow

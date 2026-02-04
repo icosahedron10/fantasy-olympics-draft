@@ -7,5 +7,5 @@ edition_year_map:
   58: 2014
   60: 2018
   62: 2022
-rate_limit_seconds: 1.0
+rate_limit_seconds: 4.0
 user_agent: "OlympediaDataCollector/1.0 (Winter Olympics Fantasy Draft Research)"
