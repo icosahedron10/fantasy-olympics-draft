@@ -24,10 +24,11 @@ Build a Winter Olympics fantasy draft system with XGBoost prediction and portfol
 	 - 33 columns: lags, rolling stats, trends, participation, country/category context, host indicator
 	 - Deliverable: features.parquet
 
-5. Train XGBoost regression model
-	 - Rolling-origin validation (train on past, validate on held-out year)
-	 - Hyperparameters: max_depth 3-5, learning_rate 0.05-0.15, strong L2
-	 - Deliverable: models/xgb_points.json
+5. ~~Train XGBoost regression model~~ ✓
+	 - Rolling-origin validation: RMSE=3.64, MAE=1.81, R²=0.696
+	 - Hyperparameters: max_depth=4, lr=0.1, L1=0.1, L2=1.0
+	 - Top features: points_roll3_sum (25%), points_roll2_mean (19%)
+	 - Deliverables: xgb_points.json, feature_importance.csv, rolling_origin_validation.csv
 
 6. Generate outcome uncertainty estimates
 	 - Quantile regression: q=0.2, 0.5, 0.8

@@ -1,0 +1,50 @@
+{
+  "model_type": "XGBoost Regressor",
+  "objective": "reg:squarederror",
+  "n_features": 26,
+  "n_train_samples": 1400,
+  "hyperparameters": {
+    "objective": "reg:squarederror",
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "verbosity": 0
+  },
+  "features": [
+    "is_host_country",
+    "points_lag1",
+    "points_lag2",
+    "points_lag3",
+    "gold_lag1",
+    "silver_lag1",
+    "bronze_lag1",
+    "points_roll2_mean",
+    "points_roll2_sum",
+    "points_roll3_mean",
+    "points_roll3_sum",
+    "points_trend_12",
+    "points_trend_23",
+    "points_accel",
+    "nonzero_lag1",
+    "nonzero_roll3",
+    "country_points_total",
+    "country_points_total_lag1",
+    "country_points_total_lag2",
+    "country_points_total_lag3",
+    "category_share_lag1",
+    "category_share_roll3",
+    "category_total_points",
+    "category_total_points_lag1",
+    "category_total_points_lag2",
+    "category_total_points_lag3"
+  ],
+  "validation_results": {
+    "avg_rmse": 3.64,
+    "avg_mae": 1.81,
+    "avg_r2": 0.696
+  }
+}
