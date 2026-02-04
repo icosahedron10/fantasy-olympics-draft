@@ -1,0 +1,602 @@
+[
+  {
+    "year": 1994,
+    "noc": "AUT",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "1|Gold",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ITA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "2|Silver",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SLO",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "3|Bronze",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SLO",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "4",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SWE",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "5",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "NOR",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "6",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "USA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "7",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ITA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "8",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SUI",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "9",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SLO",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "10",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SUI",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "11",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "FIN",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "12",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SWE",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "13",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "CAN",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "14",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SUI",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "15",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "FRA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "16",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SUI",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "17",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "JPN",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "18",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "JPN",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "19",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ESP",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "20",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "KOR",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "21",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "HUN",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "22",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "NOR",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "GER",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "AUT",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "CAN",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "FRA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "JPN",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "USA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "USA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "GER",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "AUT",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "AUT",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "NOR",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "GER",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ITA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SWE",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ITA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "USA",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ESP",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "JPN",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SWE",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "BUL",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "AND",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ISL",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "NZL",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "GBR",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ESP",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ISL",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "ARG",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "BUL",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "POL",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "CRO",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "GEO",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNF",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "SLO",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DQ",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "NOR",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DQ",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "LUX",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DQ",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "GER",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNS",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "LIE",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNS",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "year": 1994,
+    "noc": "LIE",
+    "sport": "Alpine Skiing",
+    "event": "Slalom, Men",
+    "medal_or_placement": "DNS",
+    "edition_id": 45,
+    "result_id": "1413",
+    "source_url": "https://www.olympedia.org/results/1413"
+  }
+]

@@ -1,0 +1,490 @@
+[
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Men",
+    "result_id": "1408",
+    "result_url": "https://www.olympedia.org/results/1408"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Men",
+    "result_id": "1409",
+    "result_url": "https://www.olympedia.org/results/1409"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Men",
+    "result_id": "1410",
+    "result_url": "https://www.olympedia.org/results/1410"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Men",
+    "result_id": "1413",
+    "result_url": "https://www.olympedia.org/results/1413"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Men",
+    "result_id": "1416",
+    "result_url": "https://www.olympedia.org/results/1416"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Women",
+    "result_id": "1421",
+    "result_url": "https://www.olympedia.org/results/1421"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Women",
+    "result_id": "1422",
+    "result_url": "https://www.olympedia.org/results/1422"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Women",
+    "result_id": "1423",
+    "result_url": "https://www.olympedia.org/results/1423"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Women",
+    "result_id": "1426",
+    "result_url": "https://www.olympedia.org/results/1426"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Women",
+    "result_id": "1429",
+    "result_url": "https://www.olympedia.org/results/1429"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Sprint, Men",
+    "result_id": "1561",
+    "result_url": "https://www.olympedia.org/results/1561"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Biathlon",
+    "event_label": "20 kilometres, Men",
+    "result_id": "1562",
+    "result_url": "https://www.olympedia.org/results/1562"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Men",
+    "result_id": "1563",
+    "result_url": "https://www.olympedia.org/results/1563"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Biathlon",
+    "event_label": "7.5 kilometres Sprint, Women",
+    "result_id": "1567",
+    "result_url": "https://www.olympedia.org/results/1567"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres, Women",
+    "result_id": "1568",
+    "result_url": "https://www.olympedia.org/results/1568"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Women",
+    "result_id": "1569",
+    "result_url": "https://www.olympedia.org/results/1569"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Men",
+    "result_id": "417",
+    "result_url": "https://www.olympedia.org/results/417"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Bobsleigh",
+    "event_label": "Four, Men",
+    "result_id": "424",
+    "result_url": "https://www.olympedia.org/results/424"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10 kilometres (Classical), Men",
+    "result_id": "2046",
+    "result_url": "https://www.olympedia.org/results/2046"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Freestyle), Men",
+    "result_id": "2050",
+    "result_url": "https://www.olympedia.org/results/2050"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "50 kilometres (Classical), Men",
+    "result_id": "2051",
+    "result_url": "https://www.olympedia.org/results/2051"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10/15 kilometres Pursuit, Men",
+    "result_id": "2047",
+    "result_url": "https://www.olympedia.org/results/2047"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 10 kilometres Relay, Men",
+    "result_id": "2052",
+    "result_url": "https://www.olympedia.org/results/2052"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "5 kilometres (Classical), Women",
+    "result_id": "2056",
+    "result_url": "https://www.olympedia.org/results/2056"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres (Freestyle), Women",
+    "result_id": "2060",
+    "result_url": "https://www.olympedia.org/results/2060"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Classical), Women",
+    "result_id": "2061",
+    "result_url": "https://www.olympedia.org/results/2061"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "5/10 kilometres Pursuit, Women",
+    "result_id": "2057",
+    "result_url": "https://www.olympedia.org/results/2057"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 5 kilometres Relay, Women",
+    "result_id": "2062",
+    "result_url": "https://www.olympedia.org/results/2062"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Men",
+    "result_id": "14062",
+    "result_url": "https://www.olympedia.org/results/14062"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Women",
+    "result_id": "14083",
+    "result_url": "https://www.olympedia.org/results/14083"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Figure Skating",
+    "event_label": "Pairs, Mixed",
+    "result_id": "14104",
+    "result_url": "https://www.olympedia.org/results/14104"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Figure Skating",
+    "event_label": "Ice Dancing, Mixed",
+    "result_id": "14125",
+    "result_url": "https://www.olympedia.org/results/14125"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Men",
+    "result_id": "1816",
+    "result_url": "https://www.olympedia.org/results/1816"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Men",
+    "result_id": "1809",
+    "result_url": "https://www.olympedia.org/results/1809"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Women",
+    "result_id": "1826",
+    "result_url": "https://www.olympedia.org/results/1826"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Women",
+    "result_id": "1819",
+    "result_url": "https://www.olympedia.org/results/1819"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Men",
+    "result_id": "20658",
+    "result_url": "https://www.olympedia.org/results/20658"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Luge",
+    "event_label": "Singles, Men",
+    "result_id": "161",
+    "result_url": "https://www.olympedia.org/results/161"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Luge",
+    "event_label": "Doubles, Open",
+    "result_id": "168",
+    "result_url": "https://www.olympedia.org/results/168"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Luge",
+    "event_label": "Singles, Women",
+    "result_id": "171",
+    "result_url": "https://www.olympedia.org/results/171"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Nordic Combined",
+    "event_label": "Team, Men",
+    "result_id": "2306",
+    "result_url": "https://www.olympedia.org/results/2306"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Nordic Combined",
+    "event_label": "Individual, Men",
+    "result_id": "2301",
+    "result_url": "https://www.olympedia.org/results/2301"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "535",
+    "result_url": "https://www.olympedia.org/results/535"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "555",
+    "result_url": "https://www.olympedia.org/results/555"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "5,000 metres Relay, Men",
+    "result_id": "575",
+    "result_url": "https://www.olympedia.org/results/575"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "581",
+    "result_url": "https://www.olympedia.org/results/581"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "601",
+    "result_url": "https://www.olympedia.org/results/601"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "3,000 metres Relay, Women",
+    "result_id": "621",
+    "result_url": "https://www.olympedia.org/results/621"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Men",
+    "result_id": "2430",
+    "result_url": "https://www.olympedia.org/results/2430"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Individual, Men",
+    "result_id": "2433",
+    "result_url": "https://www.olympedia.org/results/2433"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Team, Men",
+    "result_id": "2436",
+    "result_url": "https://www.olympedia.org/results/2436"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "1084",
+    "result_url": "https://www.olympedia.org/results/1084"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "1085",
+    "result_url": "https://www.olympedia.org/results/1085"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "1086",
+    "result_url": "https://www.olympedia.org/results/1086"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Men",
+    "result_id": "1087",
+    "result_url": "https://www.olympedia.org/results/1087"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "10,000 metres, Men",
+    "result_id": "1088",
+    "result_url": "https://www.olympedia.org/results/1088"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "1089",
+    "result_url": "https://www.olympedia.org/results/1089"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "1090",
+    "result_url": "https://www.olympedia.org/results/1090"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "1091",
+    "result_url": "https://www.olympedia.org/results/1091"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "3,000 metres, Women",
+    "result_id": "1092",
+    "result_url": "https://www.olympedia.org/results/1092"
+  },
+  {
+    "edition_id": 45,
+    "year": 1994,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Women",
+    "result_id": "1093",
+    "result_url": "https://www.olympedia.org/results/1093"
+  }
+]

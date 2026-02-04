@@ -9,8 +9,8 @@ Concatenates all event_*.json files into a single dataset with:
 - Source coverage report generation
 
 Output files:
-- data_final/olympedia_winter_2002_2022_event_noc_placements.parquet
-- data_final/olympedia_winter_2002_2022_event_noc_placements.csv.gz
+- data_final/olympedia_winter_1994_2022_event_noc_placements.parquet
+- data_final/olympedia_winter_1994_2022_event_noc_placements.csv.gz
 - data_final/duplicates_exact.csv
 - data_final/conflicts_multiple_placements.csv
 - data_final/source_coverage_report.csv
@@ -29,8 +29,8 @@ HTML_DIR = REPO_ROOT / "data_raw" / "olympedia" / "html"
 FINAL_DIR = REPO_ROOT / "data_final"
 
 # Output file names
-OUTPUT_PARQUET = "olympedia_winter_2002_2022_event_noc_placements.parquet"
-OUTPUT_CSV = "olympedia_winter_2002_2022_event_noc_placements.csv.gz"
+OUTPUT_PARQUET = "olympedia_winter_1994_2022_event_noc_placements.parquet"
+OUTPUT_CSV = "olympedia_winter_1994_2022_event_noc_placements.csv.gz"
 DUPLICATES_FILE = "duplicates_exact.csv"
 CONFLICTS_FILE = "conflicts_multiple_placements.csv"
 COVERAGE_FILE = "source_coverage_report.csv"

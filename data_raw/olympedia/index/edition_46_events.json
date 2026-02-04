@@ -1,0 +1,546 @@
+[
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Men",
+    "result_id": "1434",
+    "result_url": "https://www.olympedia.org/results/1434"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Men",
+    "result_id": "1435",
+    "result_url": "https://www.olympedia.org/results/1435"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Men",
+    "result_id": "1436",
+    "result_url": "https://www.olympedia.org/results/1436"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Men",
+    "result_id": "1439",
+    "result_url": "https://www.olympedia.org/results/1439"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Men",
+    "result_id": "1442",
+    "result_url": "https://www.olympedia.org/results/1442"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Women",
+    "result_id": "1447",
+    "result_url": "https://www.olympedia.org/results/1447"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Women",
+    "result_id": "1448",
+    "result_url": "https://www.olympedia.org/results/1448"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Women",
+    "result_id": "1449",
+    "result_url": "https://www.olympedia.org/results/1449"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Women",
+    "result_id": "1452",
+    "result_url": "https://www.olympedia.org/results/1452"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Women",
+    "result_id": "1455",
+    "result_url": "https://www.olympedia.org/results/1455"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Sprint, Men",
+    "result_id": "1573",
+    "result_url": "https://www.olympedia.org/results/1573"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Biathlon",
+    "event_label": "20 kilometres, Men",
+    "result_id": "1574",
+    "result_url": "https://www.olympedia.org/results/1574"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Men",
+    "result_id": "1575",
+    "result_url": "https://www.olympedia.org/results/1575"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Biathlon",
+    "event_label": "7.5 kilometres Sprint, Women",
+    "result_id": "1579",
+    "result_url": "https://www.olympedia.org/results/1579"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres, Women",
+    "result_id": "1580",
+    "result_url": "https://www.olympedia.org/results/1580"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Women",
+    "result_id": "1581",
+    "result_url": "https://www.olympedia.org/results/1581"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Men",
+    "result_id": "431",
+    "result_url": "https://www.olympedia.org/results/431"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Bobsleigh",
+    "event_label": "Four, Men",
+    "result_id": "438",
+    "result_url": "https://www.olympedia.org/results/438"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10 kilometres (Classical), Men",
+    "result_id": "2066",
+    "result_url": "https://www.olympedia.org/results/2066"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Classical), Men",
+    "result_id": "2070",
+    "result_url": "https://www.olympedia.org/results/2070"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "50 kilometres (Freestyle), Men",
+    "result_id": "2071",
+    "result_url": "https://www.olympedia.org/results/2071"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10/15 kilometres Pursuit, Men",
+    "result_id": "2067",
+    "result_url": "https://www.olympedia.org/results/2067"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 10 kilometres Relay, Men",
+    "result_id": "2072",
+    "result_url": "https://www.olympedia.org/results/2072"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "5 kilometres (Classical), Women",
+    "result_id": "2076",
+    "result_url": "https://www.olympedia.org/results/2076"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres (Classical), Women",
+    "result_id": "2080",
+    "result_url": "https://www.olympedia.org/results/2080"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Freestyle), Women",
+    "result_id": "2081",
+    "result_url": "https://www.olympedia.org/results/2081"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "5/10 kilometres Pursuit, Women",
+    "result_id": "2077",
+    "result_url": "https://www.olympedia.org/results/2077"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 5 kilometres Relay, Women",
+    "result_id": "2082",
+    "result_url": "https://www.olympedia.org/results/2082"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Curling",
+    "event_label": "Curling, Men",
+    "result_id": "2481",
+    "result_url": "https://www.olympedia.org/results/2481"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Curling",
+    "event_label": "Curling, Women",
+    "result_id": "2520",
+    "result_url": "https://www.olympedia.org/results/2520"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Men",
+    "result_id": "14168",
+    "result_url": "https://www.olympedia.org/results/14168"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Women",
+    "result_id": "14189",
+    "result_url": "https://www.olympedia.org/results/14189"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Figure Skating",
+    "event_label": "Pairs, Mixed",
+    "result_id": "14210",
+    "result_url": "https://www.olympedia.org/results/14210"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Figure Skating",
+    "event_label": "Ice Dancing, Mixed",
+    "result_id": "14231",
+    "result_url": "https://www.olympedia.org/results/14231"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Men",
+    "result_id": "1836",
+    "result_url": "https://www.olympedia.org/results/1836"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Men",
+    "result_id": "1829",
+    "result_url": "https://www.olympedia.org/results/1829"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Women",
+    "result_id": "1846",
+    "result_url": "https://www.olympedia.org/results/1846"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Women",
+    "result_id": "1839",
+    "result_url": "https://www.olympedia.org/results/1839"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Men",
+    "result_id": "20713",
+    "result_url": "https://www.olympedia.org/results/20713"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Women",
+    "result_id": "20757",
+    "result_url": "https://www.olympedia.org/results/20757"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Luge",
+    "event_label": "Singles, Men",
+    "result_id": "178",
+    "result_url": "https://www.olympedia.org/results/178"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Luge",
+    "event_label": "Doubles, Open",
+    "result_id": "185",
+    "result_url": "https://www.olympedia.org/results/185"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Luge",
+    "event_label": "Singles, Women",
+    "result_id": "188",
+    "result_url": "https://www.olympedia.org/results/188"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Nordic Combined",
+    "event_label": "Team, Men",
+    "result_id": "2316",
+    "result_url": "https://www.olympedia.org/results/2316"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Nordic Combined",
+    "event_label": "Individual, Men",
+    "result_id": "2311",
+    "result_url": "https://www.olympedia.org/results/2311"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "627",
+    "result_url": "https://www.olympedia.org/results/627"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "647",
+    "result_url": "https://www.olympedia.org/results/647"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "5,000 metres Relay, Men",
+    "result_id": "667",
+    "result_url": "https://www.olympedia.org/results/667"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "673",
+    "result_url": "https://www.olympedia.org/results/673"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "693",
+    "result_url": "https://www.olympedia.org/results/693"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "3,000 metres Relay, Women",
+    "result_id": "713",
+    "result_url": "https://www.olympedia.org/results/713"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Men",
+    "result_id": "2439",
+    "result_url": "https://www.olympedia.org/results/2439"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Individual, Men",
+    "result_id": "2442",
+    "result_url": "https://www.olympedia.org/results/2442"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Team, Men",
+    "result_id": "2445",
+    "result_url": "https://www.olympedia.org/results/2445"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Snowboarding",
+    "event_label": "Giant Slalom, Men",
+    "result_id": "1616",
+    "result_url": "https://www.olympedia.org/results/1616"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Men",
+    "result_id": "1619",
+    "result_url": "https://www.olympedia.org/results/1619"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Snowboarding",
+    "event_label": "Giant Slalom, Women",
+    "result_id": "1626",
+    "result_url": "https://www.olympedia.org/results/1626"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Women",
+    "result_id": "1629",
+    "result_url": "https://www.olympedia.org/results/1629"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "1094",
+    "result_url": "https://www.olympedia.org/results/1094"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "1097",
+    "result_url": "https://www.olympedia.org/results/1097"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "1098",
+    "result_url": "https://www.olympedia.org/results/1098"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Men",
+    "result_id": "1099",
+    "result_url": "https://www.olympedia.org/results/1099"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "10,000 metres, Men",
+    "result_id": "1100",
+    "result_url": "https://www.olympedia.org/results/1100"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "1101",
+    "result_url": "https://www.olympedia.org/results/1101"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "1104",
+    "result_url": "https://www.olympedia.org/results/1104"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "1105",
+    "result_url": "https://www.olympedia.org/results/1105"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "3,000 metres, Women",
+    "result_id": "1106",
+    "result_url": "https://www.olympedia.org/results/1106"
+  },
+  {
+    "edition_id": 46,
+    "year": 1998,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Women",
+    "result_id": "1107",
+    "result_url": "https://www.olympedia.org/results/1107"
+  }
+]

@@ -1,6 +1,8 @@
 base_url: https://www.olympedia.org
-edition_ids: [47, 49, 57, 58, 60, 62]
+edition_ids: [45, 46, 47, 49, 57, 58, 60, 62]
 edition_year_map:
+  45: 1994
+  46: 1998
   47: 2002
   49: 2006
   57: 2010
