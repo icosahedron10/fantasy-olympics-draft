@@ -1,0 +1,2062 @@
+year,noc,sport,event,category,medal
+1994,RUS,Speed Skating,"500 metres, Men",Skating,Gold
+1994,RUS,Speed Skating,"500 metres, Men",Skating,Silver
+1994,JPN,Speed Skating,"500 metres, Men",Skating,Bronze
+1994,USA,Speed Skating,"1,000 metres, Men",Skating,Gold
+1994,BLR,Speed Skating,"1,000 metres, Men",Skating,Silver
+1994,RUS,Speed Skating,"1,000 metres, Men",Skating,Bronze
+1994,NOR,Speed Skating,"1,500 metres, Men",Skating,Gold
+1994,NED,Speed Skating,"1,500 metres, Men",Skating,Silver
+1994,NED,Speed Skating,"1,500 metres, Men",Skating,Bronze
+1994,NOR,Speed Skating,"5,000 metres, Men",Skating,Gold
+1994,NOR,Speed Skating,"5,000 metres, Men",Skating,Silver
+1994,NED,Speed Skating,"5,000 metres, Men",Skating,Bronze
+1994,NOR,Speed Skating,"10,000 metres, Men",Skating,Gold
+1994,NOR,Speed Skating,"10,000 metres, Men",Skating,Silver
+1994,NED,Speed Skating,"10,000 metres, Men",Skating,Bronze
+1994,USA,Speed Skating,"500 metres, Women",Skating,Gold
+1994,CAN,Speed Skating,"500 metres, Women",Skating,Silver
+1994,GER,Speed Skating,"500 metres, Women",Skating,Bronze
+1994,USA,Speed Skating,"1,000 metres, Women",Skating,Gold
+1994,GER,Speed Skating,"1,000 metres, Women",Skating,Silver
+1994,CHN,Speed Skating,"1,000 metres, Women",Skating,Bronze
+1994,AUT,Speed Skating,"1,500 metres, Women",Skating,Gold
+1994,RUS,Speed Skating,"1,500 metres, Women",Skating,Silver
+1994,GER,Speed Skating,"1,500 metres, Women",Skating,Bronze
+1994,RUS,Speed Skating,"3,000 metres, Women",Skating,Gold
+1994,AUT,Speed Skating,"3,000 metres, Women",Skating,Silver
+1994,GER,Speed Skating,"3,000 metres, Women",Skating,Bronze
+1994,GER,Speed Skating,"5,000 metres, Women",Skating,Gold
+1994,GER,Speed Skating,"5,000 metres, Women",Skating,Silver
+1994,JPN,Speed Skating,"5,000 metres, Women",Skating,Bronze
+1998,JPN,Speed Skating,"500 metres, Men",Skating,Gold
+1998,CAN,Speed Skating,"500 metres, Men",Skating,Silver
+1998,CAN,Speed Skating,"500 metres, Men",Skating,Bronze
+1998,NED,Speed Skating,"1,000 metres, Men",Skating,Gold
+1998,NED,Speed Skating,"1,000 metres, Men",Skating,Silver
+1998,JPN,Speed Skating,"1,000 metres, Men",Skating,Bronze
+1998,NOR,Speed Skating,"1,500 metres, Men",Skating,Gold
+1998,NED,Speed Skating,"1,500 metres, Men",Skating,Silver
+1998,NED,Speed Skating,"1,500 metres, Men",Skating,Bronze
+1998,NED,Speed Skating,"5,000 metres, Men",Skating,Gold
+1998,NED,Speed Skating,"5,000 metres, Men",Skating,Silver
+1998,BEL,Speed Skating,"5,000 metres, Men",Skating,Bronze
+1998,NED,Speed Skating,"10,000 metres, Men",Skating,Gold
+1998,NED,Speed Skating,"10,000 metres, Men",Skating,Silver
+1998,NED,Speed Skating,"10,000 metres, Men",Skating,Bronze
+1998,CAN,Speed Skating,"500 metres, Women",Skating,Gold
+1998,CAN,Speed Skating,"500 metres, Women",Skating,Silver
+1998,JPN,Speed Skating,"500 metres, Women",Skating,Bronze
+1998,NED,Speed Skating,"1,000 metres, Women",Skating,Gold
+1998,USA,Speed Skating,"1,000 metres, Women",Skating,Silver
+1998,CAN,Speed Skating,"1,000 metres, Women",Skating,Bronze
+1998,NED,Speed Skating,"1,500 metres, Women",Skating,Gold
+1998,GER,Speed Skating,"1,500 metres, Women",Skating,Silver
+1998,USA,Speed Skating,"1,500 metres, Women",Skating,Bronze
+1998,GER,Speed Skating,"3,000 metres, Women",Skating,Gold
+1998,GER,Speed Skating,"3,000 metres, Women",Skating,Silver
+1998,GER,Speed Skating,"3,000 metres, Women",Skating,Bronze
+1998,GER,Speed Skating,"5,000 metres, Women",Skating,Gold
+1998,GER,Speed Skating,"5,000 metres, Women",Skating,Silver
+1998,KAZ,Speed Skating,"5,000 metres, Women",Skating,Bronze
+2002,USA,Speed Skating,"500 metres, Men",Skating,Gold
+2002,JPN,Speed Skating,"500 metres, Men",Skating,Silver
+2002,USA,Speed Skating,"500 metres, Men",Skating,Bronze
+2002,NED,Speed Skating,"1,000 metres, Men",Skating,Gold
+2002,NED,Speed Skating,"1,000 metres, Men",Skating,Silver
+2002,USA,Speed Skating,"1,000 metres, Men",Skating,Bronze
+2002,USA,Speed Skating,"1,500 metres, Men",Skating,Gold
+2002,NED,Speed Skating,"1,500 metres, Men",Skating,Silver
+2002,NOR,Speed Skating,"1,500 metres, Men",Skating,Bronze
+2002,NED,Speed Skating,"5,000 metres, Men",Skating,Gold
+2002,USA,Speed Skating,"5,000 metres, Men",Skating,Silver
+2002,GER,Speed Skating,"5,000 metres, Men",Skating,Bronze
+2002,NED,Speed Skating,"10,000 metres, Men",Skating,Gold
+2002,NED,Speed Skating,"10,000 metres, Men",Skating,Silver
+2002,NOR,Speed Skating,"10,000 metres, Men",Skating,Bronze
+2002,CAN,Speed Skating,"500 metres, Women",Skating,Gold
+2002,GER,Speed Skating,"500 metres, Women",Skating,Silver
+2002,GER,Speed Skating,"500 metres, Women",Skating,Bronze
+2002,USA,Speed Skating,"1,000 metres, Women",Skating,Gold
+2002,GER,Speed Skating,"1,000 metres, Women",Skating,Silver
+2002,USA,Speed Skating,"1,000 metres, Women",Skating,Bronze
+2002,GER,Speed Skating,"1,500 metres, Women",Skating,Gold
+2002,GER,Speed Skating,"1,500 metres, Women",Skating,Silver
+2002,USA,Speed Skating,"1,500 metres, Women",Skating,Bronze
+2002,GER,Speed Skating,"3,000 metres, Women",Skating,Gold
+2002,NED,Speed Skating,"3,000 metres, Women",Skating,Silver
+2002,CAN,Speed Skating,"3,000 metres, Women",Skating,Bronze
+2002,GER,Speed Skating,"5,000 metres, Women",Skating,Gold
+2002,NED,Speed Skating,"5,000 metres, Women",Skating,Silver
+2002,CAN,Speed Skating,"5,000 metres, Women",Skating,Bronze
+2006,USA,Speed Skating,"500 metres, Men",Skating,Gold
+2006,RUS,Speed Skating,"500 metres, Men",Skating,Silver
+2006,KOR,Speed Skating,"500 metres, Men",Skating,Bronze
+2006,USA,Speed Skating,"1,000 metres, Men",Skating,Gold
+2006,USA,Speed Skating,"1,000 metres, Men",Skating,Silver
+2006,NED,Speed Skating,"1,000 metres, Men",Skating,Bronze
+2006,ITA,Speed Skating,"1,500 metres, Men",Skating,Gold
+2006,USA,Speed Skating,"1,500 metres, Men",Skating,Silver
+2006,USA,Speed Skating,"1,500 metres, Men",Skating,Bronze
+2006,USA,Speed Skating,"5,000 metres, Men",Skating,Gold
+2006,NED,Speed Skating,"5,000 metres, Men",Skating,Silver
+2006,ITA,Speed Skating,"5,000 metres, Men",Skating,Bronze
+2006,NED,Speed Skating,"10,000 metres, Men",Skating,Gold
+2006,USA,Speed Skating,"10,000 metres, Men",Skating,Silver
+2006,NED,Speed Skating,"10,000 metres, Men",Skating,Bronze
+2006,ITA,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Gold
+2006,CAN,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Silver
+2006,NED,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Bronze
+2006,RUS,Speed Skating,"500 metres, Women",Skating,Gold
+2006,CHN,Speed Skating,"500 metres, Women",Skating,Silver
+2006,CHN,Speed Skating,"500 metres, Women",Skating,Bronze
+2006,NED,Speed Skating,"1,000 metres, Women",Skating,Gold
+2006,CAN,Speed Skating,"1,000 metres, Women",Skating,Silver
+2006,GER,Speed Skating,"1,000 metres, Women",Skating,Bronze
+2006,CAN,Speed Skating,"1,500 metres, Women",Skating,Gold
+2006,CAN,Speed Skating,"1,500 metres, Women",Skating,Silver
+2006,NED,Speed Skating,"1,500 metres, Women",Skating,Bronze
+2006,NED,Speed Skating,"3,000 metres, Women",Skating,Gold
+2006,NED,Speed Skating,"3,000 metres, Women",Skating,Silver
+2006,CAN,Speed Skating,"3,000 metres, Women",Skating,Bronze
+2006,CAN,Speed Skating,"5,000 metres, Women",Skating,Gold
+2006,GER,Speed Skating,"5,000 metres, Women",Skating,Silver
+2006,CAN,Speed Skating,"5,000 metres, Women",Skating,Bronze
+2006,GER,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Gold
+2006,CAN,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Silver
+2006,RUS,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Bronze
+1994,RUS,Figure Skating,"Singles, Men",Skating,Gold
+1994,CAN,Figure Skating,"Singles, Men",Skating,Silver
+1994,FRA,Figure Skating,"Singles, Men",Skating,Bronze
+1994,USA,Alpine Skiing,"Downhill, Men",Alpine,Gold
+1994,NOR,Alpine Skiing,"Downhill, Men",Alpine,Silver
+1994,CAN,Alpine Skiing,"Downhill, Men",Alpine,Bronze
+1994,UKR,Figure Skating,"Singles, Women",Skating,Gold
+1994,USA,Figure Skating,"Singles, Women",Skating,Silver
+1994,CHN,Figure Skating,"Singles, Women",Skating,Bronze
+1994,GER,Alpine Skiing,"Super G, Men",Alpine,Gold
+1994,USA,Alpine Skiing,"Super G, Men",Alpine,Silver
+1994,NOR,Alpine Skiing,"Super G, Men",Alpine,Bronze
+1994,GER,Alpine Skiing,"Giant Slalom, Men",Alpine,Gold
+1994,SUI,Alpine Skiing,"Giant Slalom, Men",Alpine,Silver
+1994,AUT,Alpine Skiing,"Giant Slalom, Men",Alpine,Bronze
+1994,RUS,Figure Skating,"Pairs, Mixed",Skating,Gold
+1994,RUS,Figure Skating,"Pairs, Mixed",Skating,Silver
+1994,CAN,Figure Skating,"Pairs, Mixed",Skating,Bronze
+1994,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Gold
+1994,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Silver
+1994,GBR,Figure Skating,"Ice Dancing, Mixed",Skating,Bronze
+1994,AUT,Alpine Skiing,"Slalom, Men",Alpine,Gold
+1994,ITA,Alpine Skiing,"Slalom, Men",Alpine,Silver
+1994,SLO,Alpine Skiing,"Slalom, Men",Alpine,Bronze
+1994,NOR,Alpine Skiing,"Combined, Men",Alpine,Gold
+1994,NOR,Alpine Skiing,"Combined, Men",Alpine,Silver
+1994,NOR,Alpine Skiing,"Combined, Men",Alpine,Bronze
+1998,RUS,Figure Skating,"Singles, Men",Skating,Gold
+1998,CAN,Figure Skating,"Singles, Men",Skating,Silver
+1998,FRA,Figure Skating,"Singles, Men",Skating,Bronze
+1998,USA,Figure Skating,"Singles, Women",Skating,Gold
+1998,USA,Figure Skating,"Singles, Women",Skating,Silver
+1998,CHN,Figure Skating,"Singles, Women",Skating,Bronze
+1994,GER,Alpine Skiing,"Downhill, Women",Alpine,Gold
+1994,USA,Alpine Skiing,"Downhill, Women",Alpine,Silver
+1994,ITA,Alpine Skiing,"Downhill, Women",Alpine,Bronze
+1998,RUS,Figure Skating,"Pairs, Mixed",Skating,Gold
+1998,RUS,Figure Skating,"Pairs, Mixed",Skating,Silver
+1998,GER,Figure Skating,"Pairs, Mixed",Skating,Bronze
+1994,USA,Alpine Skiing,"Super G, Women",Alpine,Gold
+1994,RUS,Alpine Skiing,"Super G, Women",Alpine,Silver
+1994,ITA,Alpine Skiing,"Super G, Women",Alpine,Bronze
+1994,ITA,Alpine Skiing,"Giant Slalom, Women",Alpine,Gold
+1994,GER,Alpine Skiing,"Giant Slalom, Women",Alpine,Silver
+1994,SUI,Alpine Skiing,"Giant Slalom, Women",Alpine,Bronze
+1998,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Gold
+1998,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Silver
+1998,FRA,Figure Skating,"Ice Dancing, Mixed",Skating,Bronze
+1994,SUI,Alpine Skiing,"Slalom, Women",Alpine,Gold
+1994,AUT,Alpine Skiing,"Slalom, Women",Alpine,Silver
+1994,SLO,Alpine Skiing,"Slalom, Women",Alpine,Bronze
+2002,RUS,Figure Skating,"Singles, Men",Skating,Gold
+2002,RUS,Figure Skating,"Singles, Men",Skating,Silver
+2002,USA,Figure Skating,"Singles, Men",Skating,Bronze
+1994,SWE,Alpine Skiing,"Combined, Women",Alpine,Gold
+1994,SUI,Alpine Skiing,"Combined, Women",Alpine,Silver
+1994,SLO,Alpine Skiing,"Combined, Women",Alpine,Bronze
+2002,USA,Figure Skating,"Singles, Women",Skating,Gold
+2002,RUS,Figure Skating,"Singles, Women",Skating,Silver
+2002,USA,Figure Skating,"Singles, Women",Skating,Bronze
+2002,RUS,Figure Skating,"Pairs, Mixed",Skating,Gold
+2002,CAN,Figure Skating,"Pairs, Mixed",Skating,Gold
+2002,CHN,Figure Skating,"Pairs, Mixed",Skating,Bronze
+2002,FRA,Figure Skating,"Ice Dancing, Mixed",Skating,Gold
+2002,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Silver
+2002,ITA,Figure Skating,"Ice Dancing, Mixed",Skating,Bronze
+1998,FRA,Alpine Skiing,"Downhill, Men1",Alpine,Gold
+1998,NOR,Alpine Skiing,"Downhill, Men1",Alpine,Silver
+1998,AUT,Alpine Skiing,"Downhill, Men1",Alpine,Bronze
+1998,AUT,Alpine Skiing,"Super G, Men",Alpine,Gold
+1998,SUI,Alpine Skiing,"Super G, Men",Alpine,Silver
+1998,AUT,Alpine Skiing,"Super G, Men",Alpine,Silver
+1998,AUT,Alpine Skiing,"Giant Slalom, Men1",Alpine,Gold
+1998,AUT,Alpine Skiing,"Giant Slalom, Men1",Alpine,Silver
+1998,SUI,Alpine Skiing,"Giant Slalom, Men1",Alpine,Bronze
+2006,RUS,Figure Skating,"Singles, Men",Skating,Gold
+2006,SUI,Figure Skating,"Singles, Men",Skating,Silver
+2006,CAN,Figure Skating,"Singles, Men",Skating,Bronze
+2006,JPN,Figure Skating,"Singles, Women",Skating,Gold
+2006,USA,Figure Skating,"Singles, Women",Skating,Silver
+2006,RUS,Figure Skating,"Singles, Women",Skating,Bronze
+2006,RUS,Figure Skating,"Pairs, Mixed",Skating,Gold
+2006,CHN,Figure Skating,"Pairs, Mixed",Skating,Silver
+2006,CHN,Figure Skating,"Pairs, Mixed",Skating,Bronze
+2006,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Gold
+2006,USA,Figure Skating,"Ice Dancing, Mixed",Skating,Silver
+2006,UKR,Figure Skating,"Ice Dancing, Mixed",Skating,Bronze
+1998,NOR,Alpine Skiing,"Slalom, Men",Alpine,Gold
+1998,NOR,Alpine Skiing,"Slalom, Men",Alpine,Silver
+1998,AUT,Alpine Skiing,"Slalom, Men",Alpine,Bronze
+1998,AUT,Alpine Skiing,"Combined, Men",Alpine,Gold
+1998,NOR,Alpine Skiing,"Combined, Men",Alpine,Silver
+1998,AUT,Alpine Skiing,"Combined, Men",Alpine,Bronze
+1998,GER,Alpine Skiing,"Downhill, Women1",Alpine,Gold
+1998,SWE,Alpine Skiing,"Downhill, Women1",Alpine,Silver
+1998,FRA,Alpine Skiing,"Downhill, Women1",Alpine,Bronze
+1998,USA,Alpine Skiing,"Super G, Women1",Alpine,Gold
+1998,AUT,Alpine Skiing,"Super G, Women1",Alpine,Silver
+1998,AUT,Alpine Skiing,"Super G, Women1",Alpine,Bronze
+1998,ITA,Alpine Skiing,"Giant Slalom, Women",Alpine,Gold
+1998,AUT,Alpine Skiing,"Giant Slalom, Women",Alpine,Silver
+1998,GER,Alpine Skiing,"Giant Slalom, Women",Alpine,Bronze
+1998,GER,Alpine Skiing,"Slalom, Women",Alpine,Gold
+1998,ITA,Alpine Skiing,"Slalom, Women",Alpine,Silver
+1998,AUS,Alpine Skiing,"Slalom, Women",Alpine,Bronze
+1998,GER,Alpine Skiing,"Combined, Women",Alpine,Gold
+1998,GER,Alpine Skiing,"Combined, Women",Alpine,Silver
+1998,GER,Alpine Skiing,"Combined, Women",Alpine,Bronze
+2002,AUT,Alpine Skiing,"Downhill, Men",Alpine,Gold
+2002,NOR,Alpine Skiing,"Downhill, Men",Alpine,Silver
+2002,AUT,Alpine Skiing,"Downhill, Men",Alpine,Bronze
+2002,NOR,Alpine Skiing,"Super G, Men",Alpine,Gold
+2002,AUT,Alpine Skiing,"Super G, Men",Alpine,Silver
+2002,AUT,Alpine Skiing,"Super G, Men",Alpine,Bronze
+2002,AUT,Alpine Skiing,"Giant Slalom, Men",Alpine,Gold
+2002,USA,Alpine Skiing,"Giant Slalom, Men",Alpine,Silver
+2002,NOR,Alpine Skiing,"Giant Slalom, Men",Alpine,Bronze
+2002,FRA,Alpine Skiing,"Slalom, Men",Alpine,Gold
+2002,FRA,Alpine Skiing,"Slalom, Men",Alpine,Silver
+2002,AUT,Alpine Skiing,"Slalom, Men",Alpine,Bronze
+2002,NOR,Alpine Skiing,"Combined, Men",Alpine,Gold
+2002,USA,Alpine Skiing,"Combined, Men",Alpine,Silver
+2002,AUT,Alpine Skiing,"Combined, Men",Alpine,Bronze
+2002,FRA,Alpine Skiing,"Downhill, Women1",Alpine,Gold
+2002,ITA,Alpine Skiing,"Downhill, Women1",Alpine,Silver
+2002,AUT,Alpine Skiing,"Downhill, Women1",Alpine,Bronze
+2002,ITA,Alpine Skiing,"Super G, Women",Alpine,Gold
+2002,CRO,Alpine Skiing,"Super G, Women",Alpine,Silver
+2002,ITA,Alpine Skiing,"Super G, Women",Alpine,Bronze
+2002,CRO,Alpine Skiing,"Giant Slalom, Women",Alpine,Gold
+2002,SWE,Alpine Skiing,"Giant Slalom, Women",Alpine,Silver
+2002,SUI,Alpine Skiing,"Giant Slalom, Women",Alpine,Bronze
+2002,CRO,Alpine Skiing,"Slalom, Women",Alpine,Gold
+2002,FRA,Alpine Skiing,"Slalom, Women",Alpine,Silver
+2002,SWE,Alpine Skiing,"Slalom, Women",Alpine,Bronze
+2002,CRO,Alpine Skiing,"Combined, Women1",Alpine,Gold
+2002,AUT,Alpine Skiing,"Combined, Women1",Alpine,Silver
+2002,GER,Alpine Skiing,"Combined, Women1",Alpine,Bronze
+2006,FRA,Alpine Skiing,"Downhill, Men",Alpine,Gold
+2006,AUT,Alpine Skiing,"Downhill, Men",Alpine,Silver
+2006,SUI,Alpine Skiing,"Downhill, Men",Alpine,Bronze
+2006,NOR,Alpine Skiing,"Super G, Men1",Alpine,Gold
+2006,AUT,Alpine Skiing,"Super G, Men1",Alpine,Silver
+2006,SUI,Alpine Skiing,"Super G, Men1",Alpine,Bronze
+2006,AUT,Alpine Skiing,"Giant Slalom, Men",Alpine,Gold
+2006,FRA,Alpine Skiing,"Giant Slalom, Men",Alpine,Silver
+2006,AUT,Alpine Skiing,"Giant Slalom, Men",Alpine,Bronze
+2006,AUT,Alpine Skiing,"Slalom, Men",Alpine,Gold
+2006,AUT,Alpine Skiing,"Slalom, Men",Alpine,Silver
+2006,AUT,Alpine Skiing,"Slalom, Men",Alpine,Bronze
+2006,USA,Alpine Skiing,"Combined, Men",Alpine,Gold
+2006,CRO,Alpine Skiing,"Combined, Men",Alpine,Silver
+2006,AUT,Alpine Skiing,"Combined, Men",Alpine,Bronze
+2006,AUT,Alpine Skiing,"Downhill, Women",Alpine,Gold
+2006,SUI,Alpine Skiing,"Downhill, Women",Alpine,Silver
+2006,SWE,Alpine Skiing,"Downhill, Women",Alpine,Bronze
+2006,AUT,Alpine Skiing,"Super G, Women1",Alpine,Gold
+2006,CRO,Alpine Skiing,"Super G, Women1",Alpine,Silver
+2006,AUT,Alpine Skiing,"Super G, Women1",Alpine,Bronze
+2006,USA,Alpine Skiing,"Giant Slalom, Women",Alpine,Gold
+2006,FIN,Alpine Skiing,"Giant Slalom, Women",Alpine,Silver
+2006,SWE,Alpine Skiing,"Giant Slalom, Women",Alpine,Bronze
+2006,SWE,Alpine Skiing,"Slalom, Women",Alpine,Gold
+2006,AUT,Alpine Skiing,"Slalom, Women",Alpine,Silver
+2006,AUT,Alpine Skiing,"Slalom, Women",Alpine,Bronze
+2006,CRO,Alpine Skiing,"Combined, Women",Alpine,Gold
+2006,AUT,Alpine Skiing,"Combined, Women",Alpine,Silver
+2006,SWE,Alpine Skiing,"Combined, Women",Alpine,Bronze
+1994,RUS,Biathlon,"10 kilometres Sprint, Men",Nordic,Gold
+1994,GER,Biathlon,"10 kilometres Sprint, Men",Nordic,Silver
+1994,RUS,Biathlon,"10 kilometres Sprint, Men",Nordic,Bronze
+1994,RUS,Biathlon,"20 kilometres, Men",Nordic,Gold
+1994,GER,Biathlon,"20 kilometres, Men",Nordic,Silver
+1994,GER,Biathlon,"20 kilometres, Men",Nordic,Bronze
+1994,GER,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Gold
+1994,RUS,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Silver
+1994,FRA,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Bronze
+1994,CAN,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Gold
+1994,BLR,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Silver
+1994,UKR,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Bronze
+1994,CAN,Biathlon,"15 kilometres, Women",Nordic,Gold
+1994,FRA,Biathlon,"15 kilometres, Women",Nordic,Silver
+1994,GER,Biathlon,"15 kilometres, Women",Nordic,Bronze
+1994,RUS,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Gold
+1994,GER,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Silver
+1994,FRA,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Bronze
+1998,NOR,Biathlon,"10 kilometres Sprint, Men1",Nordic,Gold
+1998,NOR,Biathlon,"10 kilometres Sprint, Men1",Nordic,Silver
+1998,FIN,Biathlon,"10 kilometres Sprint, Men1",Nordic,Bronze
+1998,NOR,Biathlon,"20 kilometres, Men",Nordic,Gold
+1998,ITA,Biathlon,"20 kilometres, Men",Nordic,Silver
+1998,BLR,Biathlon,"20 kilometres, Men",Nordic,Bronze
+1998,GER,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Gold
+1998,NOR,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Silver
+1998,RUS,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Bronze
+1998,RUS,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Gold
+1998,GER,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Silver
+1998,GER,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Bronze
+1998,BUL,Biathlon,"15 kilometres, Women",Nordic,Gold
+1998,UKR,Biathlon,"15 kilometres, Women",Nordic,Silver
+1998,GER,Biathlon,"15 kilometres, Women",Nordic,Bronze
+1998,GER,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Gold
+1998,RUS,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Silver
+1998,NOR,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Bronze
+2002,NOR,Biathlon,"10 kilometres Sprint, Men",Nordic,Gold
+2002,GER,Biathlon,"10 kilometres Sprint, Men",Nordic,Silver
+2002,AUT,Biathlon,"10 kilometres Sprint, Men",Nordic,Bronze
+2002,NOR,Biathlon,"20 kilometres, Men",Nordic,Gold
+2002,GER,Biathlon,"20 kilometres, Men",Nordic,Silver
+2002,RUS,Biathlon,"20 kilometres, Men",Nordic,Bronze
+2002,NOR,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Gold
+2002,FRA,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Silver
+2002,GER,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Bronze
+2002,NOR,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Gold
+2002,GER,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Silver
+2002,FRA,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Bronze
+2002,GER,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Gold
+2002,GER,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Silver
+2002,SWE,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Bronze
+2002,GER,Biathlon,"15 kilometres, Women",Nordic,Gold
+2002,NOR,Biathlon,"15 kilometres, Women",Nordic,Silver
+2002,SWE,Biathlon,"15 kilometres, Women",Nordic,Bronze
+2002,RUS,Biathlon,"10 kilometres Pursuit, Women",Nordic,Gold
+2002,GER,Biathlon,"10 kilometres Pursuit, Women",Nordic,Silver
+2002,BUL,Biathlon,"10 kilometres Pursuit, Women",Nordic,Bronze
+2002,GER,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Gold
+2002,NOR,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Silver
+2002,RUS,Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic,Bronze
+2006,GER,Biathlon,"10 kilometres Sprint, Men",Nordic,Gold
+2006,NOR,Biathlon,"10 kilometres Sprint, Men",Nordic,Silver
+2006,NOR,Biathlon,"10 kilometres Sprint, Men",Nordic,Bronze
+2006,GER,Biathlon,"20 kilometres, Men",Nordic,Gold
+2006,NOR,Biathlon,"20 kilometres, Men",Nordic,Silver
+2006,NOR,Biathlon,"20 kilometres, Men",Nordic,Bronze
+2006,FRA,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Gold
+2006,NOR,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Silver
+2006,GER,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Bronze
+2006,GER,Biathlon,"15 kilometres Mass Start, Men",Nordic,Gold
+2006,POL,Biathlon,"15 kilometres Mass Start, Men",Nordic,Silver
+2006,NOR,Biathlon,"15 kilometres Mass Start, Men",Nordic,Bronze
+2006,GER,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Gold
+2006,RUS,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Silver
+2006,FRA,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Bronze
+2006,FRA,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Gold
+2006,SWE,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Silver
+2006,UKR,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Bronze
+2006,RUS,Biathlon,"15 kilometres, Women",Nordic,Gold
+2006,GER,Biathlon,"15 kilometres, Women",Nordic,Silver
+2006,RUS,Biathlon,"15 kilometres, Women",Nordic,Bronze
+2006,GER,Biathlon,"10 kilometres Pursuit, Women",Nordic,Gold
+2006,GER,Biathlon,"10 kilometres Pursuit, Women",Nordic,Silver
+2006,RUS,Biathlon,"10 kilometres Pursuit, Women",Nordic,Bronze
+1994,GER,Luge,"Singles, Men",Sliding,Gold
+1994,AUT,Luge,"Singles, Men",Sliding,Silver
+1994,ITA,Luge,"Singles, Men",Sliding,Bronze
+2006,SWE,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Gold
+2006,GER,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Silver
+2006,GER,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Bronze
+2006,RUS,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Gold
+2006,GER,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Silver
+2006,FRA,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Bronze
+1998,CAN,Snowboarding,"Giant Slalom, Men",Alpine,Gold
+1998,ITA,Snowboarding,"Giant Slalom, Men",Alpine,Silver
+1998,SUI,Snowboarding,"Giant Slalom, Men",Alpine,Bronze
+1998,SUI,Snowboarding,"Halfpipe, Men",Alpine,Gold
+1998,NOR,Snowboarding,"Halfpipe, Men",Alpine,Silver
+1998,USA,Snowboarding,"Halfpipe, Men",Alpine,Bronze
+1998,FRA,Snowboarding,"Giant Slalom, Women1",Alpine,Gold
+1998,GER,Snowboarding,"Giant Slalom, Women1",Alpine,Silver
+1998,AUT,Snowboarding,"Giant Slalom, Women1",Alpine,Bronze
+1998,GER,Snowboarding,"Halfpipe, Women",Alpine,Gold
+1998,NOR,Snowboarding,"Halfpipe, Women",Alpine,Silver
+1998,USA,Snowboarding,"Halfpipe, Women",Alpine,Bronze
+2002,SUI,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Gold
+2002,SWE,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Silver
+2002,USA,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Bronze
+2002,USA,Snowboarding,"Halfpipe, Men",Alpine,Gold
+2002,USA,Snowboarding,"Halfpipe, Men",Alpine,Silver
+2002,USA,Snowboarding,"Halfpipe, Men",Alpine,Bronze
+2002,FRA,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Gold
+2002,FRA,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Silver
+2002,ITA,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Bronze
+1994,ITA,Luge,"Doubles, Open",Sliding,Gold
+1994,ITA,Luge,"Doubles, Open",Sliding,Silver
+1994,GER,Luge,"Doubles, Open",Sliding,Bronze
+2002,USA,Snowboarding,"Halfpipe, Women",Alpine,Gold
+2002,FRA,Snowboarding,"Halfpipe, Women",Alpine,Silver
+2002,SUI,Snowboarding,"Halfpipe, Women",Alpine,Bronze
+2006,SUI,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Gold
+2006,SUI,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Silver
+2006,AUT,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Bronze
+2002,USA,Skeleton,"Skeleton, Men",Sliding,Gold
+2002,AUT,Skeleton,"Skeleton, Men",Sliding,Silver
+2002,SUI,Skeleton,"Skeleton, Men",Sliding,Bronze
+1994,ITA,Luge,"Singles, Women",Sliding,Gold
+1994,GER,Luge,"Singles, Women",Sliding,Silver
+1994,AUT,Luge,"Singles, Women",Sliding,Bronze
+2006,USA,Snowboarding,"Halfpipe, Men",Alpine,Gold
+2006,USA,Snowboarding,"Halfpipe, Men",Alpine,Silver
+2006,FIN,Snowboarding,"Halfpipe, Men",Alpine,Bronze
+2006,USA,Snowboarding,"Cross, Men",Alpine,Gold
+2006,SVK,Snowboarding,"Cross, Men",Alpine,Silver
+2006,FRA,Snowboarding,"Cross, Men",Alpine,Bronze
+2006,SUI,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Gold
+2006,GER,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Silver
+2006,USA,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Bronze
+2006,USA,Snowboarding,"Halfpipe, Women",Alpine,Gold
+2006,USA,Snowboarding,"Halfpipe, Women",Alpine,Silver
+2006,NOR,Snowboarding,"Halfpipe, Women",Alpine,Bronze
+1998,GER,Luge,"Singles, Men",Sliding,Gold
+1998,ITA,Luge,"Singles, Men",Sliding,Silver
+1998,GER,Luge,"Singles, Men",Sliding,Bronze
+2006,SUI,Snowboarding,"Cross, Women",Alpine,Gold
+2006,USA,Snowboarding,"Cross, Women",Alpine,Silver
+2006,CAN,Snowboarding,"Cross, Women",Alpine,Bronze
+1994,SUI,Freestyle Skiing,"Aerials, Men",Alpine,Gold
+1994,CAN,Freestyle Skiing,"Aerials, Men",Alpine,Silver
+1994,CAN,Freestyle Skiing,"Aerials, Men",Alpine,Bronze
+1994,CAN,Freestyle Skiing,"Moguls, Men",Alpine,Gold
+1994,RUS,Freestyle Skiing,"Moguls, Men",Alpine,Silver
+1994,FRA,Freestyle Skiing,"Moguls, Men",Alpine,Bronze
+1994,UZB,Freestyle Skiing,"Aerials, Women",Alpine,Gold
+1994,SWE,Freestyle Skiing,"Aerials, Women",Alpine,Silver
+1994,NOR,Freestyle Skiing,"Aerials, Women",Alpine,Bronze
+1994,NOR,Freestyle Skiing,"Moguls, Women",Alpine,Gold
+1994,USA,Freestyle Skiing,"Moguls, Women",Alpine,Silver
+1994,RUS,Freestyle Skiing,"Moguls, Women",Alpine,Bronze
+1998,USA,Freestyle Skiing,"Aerials, Men",Alpine,Gold
+1998,FRA,Freestyle Skiing,"Aerials, Men",Alpine,Silver
+1998,BLR,Freestyle Skiing,"Aerials, Men",Alpine,Bronze
+1998,USA,Freestyle Skiing,"Moguls, Men",Alpine,Gold
+1998,FIN,Freestyle Skiing,"Moguls, Men",Alpine,Silver
+1998,FIN,Freestyle Skiing,"Moguls, Men",Alpine,Bronze
+1998,USA,Freestyle Skiing,"Aerials, Women",Alpine,Gold
+1998,CHN,Freestyle Skiing,"Aerials, Women",Alpine,Silver
+1998,SUI,Freestyle Skiing,"Aerials, Women",Alpine,Bronze
+1998,JPN,Freestyle Skiing,"Moguls, Women",Alpine,Gold
+1998,GER,Freestyle Skiing,"Moguls, Women",Alpine,Silver
+1998,NOR,Freestyle Skiing,"Moguls, Women",Alpine,Bronze
+2002,CZE,Freestyle Skiing,"Aerials, Men",Alpine,Gold
+2002,USA,Freestyle Skiing,"Aerials, Men",Alpine,Silver
+2002,BLR,Freestyle Skiing,"Aerials, Men",Alpine,Bronze
+1998,GER,Luge,"Doubles, Open",Sliding,Gold
+1998,USA,Luge,"Doubles, Open",Sliding,Silver
+1998,USA,Luge,"Doubles, Open",Sliding,Bronze
+2002,FIN,Freestyle Skiing,"Moguls, Men",Alpine,Gold
+2002,USA,Freestyle Skiing,"Moguls, Men",Alpine,Silver
+2002,FRA,Freestyle Skiing,"Moguls, Men",Alpine,Bronze
+2002,AUS,Freestyle Skiing,"Aerials, Women",Alpine,Gold
+2002,CAN,Freestyle Skiing,"Aerials, Women",Alpine,Silver
+2002,CAN,Freestyle Skiing,"Aerials, Women",Alpine,Bronze
+2002,NOR,Freestyle Skiing,"Moguls, Women",Alpine,Gold
+2002,USA,Freestyle Skiing,"Moguls, Women",Alpine,Silver
+2002,JPN,Freestyle Skiing,"Moguls, Women",Alpine,Bronze
+2006,CHN,Freestyle Skiing,"Aerials, Men",Alpine,Gold
+2006,BLR,Freestyle Skiing,"Aerials, Men",Alpine,Silver
+2006,RUS,Freestyle Skiing,"Aerials, Men",Alpine,Bronze
+2006,AUS,Freestyle Skiing,"Moguls, Men",Alpine,Gold
+2006,FIN,Freestyle Skiing,"Moguls, Men",Alpine,Silver
+2006,USA,Freestyle Skiing,"Moguls, Men",Alpine,Bronze
+2006,SUI,Freestyle Skiing,"Aerials, Women",Alpine,Gold
+2006,CHN,Freestyle Skiing,"Aerials, Women",Alpine,Silver
+2006,AUS,Freestyle Skiing,"Aerials, Women",Alpine,Bronze
+1998,GER,Luge,"Singles, Women",Sliding,Gold
+1998,GER,Luge,"Singles, Women",Sliding,Silver
+1998,AUT,Luge,"Singles, Women",Sliding,Bronze
+2006,CAN,Freestyle Skiing,"Moguls, Women",Alpine,Gold
+2006,NOR,Freestyle Skiing,"Moguls, Women",Alpine,Silver
+2006,FRA,Freestyle Skiing,"Moguls, Women",Alpine,Bronze
+2022,SUI,Alpine Skiing,"Downhill, Men1",Alpine,Gold
+2022,FRA,Alpine Skiing,"Downhill, Men1",Alpine,Silver
+2022,AUT,Alpine Skiing,"Downhill, Men1",Alpine,Bronze
+2022,AUT,Alpine Skiing,"Super G, Men",Alpine,Gold
+2022,USA,Alpine Skiing,"Super G, Men",Alpine,Silver
+2022,NOR,Alpine Skiing,"Super G, Men",Alpine,Bronze
+2022,SUI,Alpine Skiing,"Giant Slalom, Men1",Alpine,Gold
+2022,SLO,Alpine Skiing,"Giant Slalom, Men1",Alpine,Silver
+2022,FRA,Alpine Skiing,"Giant Slalom, Men1",Alpine,Bronze
+2022,FRA,Alpine Skiing,"Slalom, Men",Alpine,Gold
+2022,AUT,Alpine Skiing,"Slalom, Men",Alpine,Silver
+2022,NOR,Alpine Skiing,"Slalom, Men",Alpine,Bronze
+2022,AUT,Alpine Skiing,"Combined, Men",Alpine,Gold
+2022,NOR,Alpine Skiing,"Combined, Men",Alpine,Silver
+2022,CAN,Alpine Skiing,"Combined, Men",Alpine,Bronze
+2022,SUI,Alpine Skiing,"Downhill, Women1",Alpine,Gold
+2022,ITA,Alpine Skiing,"Downhill, Women1",Alpine,Silver
+2022,ITA,Alpine Skiing,"Downhill, Women1",Alpine,Bronze
+2022,SUI,Alpine Skiing,"Super G, Women",Alpine,Gold
+2022,AUT,Alpine Skiing,"Super G, Women",Alpine,Silver
+2022,SUI,Alpine Skiing,"Super G, Women",Alpine,Bronze
+2022,SWE,Alpine Skiing,"Giant Slalom, Women1",Alpine,Gold
+2022,ITA,Alpine Skiing,"Giant Slalom, Women1",Alpine,Silver
+2022,SUI,Alpine Skiing,"Giant Slalom, Women1",Alpine,Bronze
+2022,SVK,Alpine Skiing,"Slalom, Women",Alpine,Gold
+2022,AUT,Alpine Skiing,"Slalom, Women",Alpine,Silver
+2022,SUI,Alpine Skiing,"Slalom, Women",Alpine,Bronze
+2022,SUI,Alpine Skiing,"Combined, Women",Alpine,Gold
+2022,SUI,Alpine Skiing,"Combined, Women",Alpine,Silver
+2022,ITA,Alpine Skiing,"Combined, Women",Alpine,Bronze
+2022,AUT,Alpine Skiing,"Team, Mixed1",Alpine,Gold
+2022,GER,Alpine Skiing,"Team, Mixed1",Alpine,Silver
+2022,NOR,Alpine Skiing,"Team, Mixed1",Alpine,Bronze
+2022,NOR,Biathlon,"10 kilometres Sprint, Men",Nordic,Gold
+2022,FRA,Biathlon,"10 kilometres Sprint, Men",Nordic,Silver
+2022,NOR,Biathlon,"10 kilometres Sprint, Men",Nordic,Bronze
+2022,FRA,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Gold
+2022,NOR,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Silver
+2022,RUS,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Bronze
+2022,NOR,Biathlon,"15 kilometres Mass Start, Men",Nordic,Gold
+2022,SWE,Biathlon,"15 kilometres Mass Start, Men",Nordic,Silver
+2022,NOR,Biathlon,"15 kilometres Mass Start, Men",Nordic,Bronze
+2022,FRA,Biathlon,"20 kilometres, Men",Nordic,Gold
+2022,BLR,Biathlon,"20 kilometres, Men",Nordic,Silver
+2022,NOR,Biathlon,"20 kilometres, Men",Nordic,Bronze
+2022,NOR,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Gold
+2022,FRA,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Silver
+2022,RUS,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Bronze
+2022,NOR,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Gold
+2022,SWE,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Silver
+2022,ITA,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Bronze
+2022,NOR,Biathlon,"10 kilometres Pursuit, Women",Nordic,Gold
+2022,SWE,Biathlon,"10 kilometres Pursuit, Women",Nordic,Silver
+2022,NOR,Biathlon,"10 kilometres Pursuit, Women",Nordic,Bronze
+2022,FRA,Biathlon,"12.5 kilometres Mass Start, Women1",Nordic,Gold
+2022,NOR,Biathlon,"12.5 kilometres Mass Start, Women1",Nordic,Silver
+2022,NOR,Biathlon,"12.5 kilometres Mass Start, Women1",Nordic,Bronze
+2022,GER,Biathlon,"15 kilometres, Women",Nordic,Gold
+2022,FRA,Biathlon,"15 kilometres, Women",Nordic,Silver
+2022,NOR,Biathlon,"15 kilometres, Women",Nordic,Bronze
+2022,SWE,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Gold
+2022,RUS,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Silver
+2022,GER,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Bronze
+2022,NOR,Biathlon,"4 × 6 kilometres Relay, Mixed",Nordic,Gold
+2022,FRA,Biathlon,"4 × 6 kilometres Relay, Mixed",Nordic,Silver
+2022,RUS,Biathlon,"4 × 6 kilometres Relay, Mixed",Nordic,Bronze
+2022,GER,Bobsleigh,"Two, Men",Sliding,Gold
+2022,GER,Bobsleigh,"Two, Men",Sliding,Silver
+2022,GER,Bobsleigh,"Two, Men",Sliding,Bronze
+2022,GER,Bobsleigh,"Four, Open",Sliding,Gold
+2022,GER,Bobsleigh,"Four, Open",Sliding,Silver
+2022,CAN,Bobsleigh,"Four, Open",Sliding,Bronze
+2022,GER,Bobsleigh,"Two, Women",Sliding,Gold
+2022,GER,Bobsleigh,"Two, Women",Sliding,Silver
+2022,USA,Bobsleigh,"Two, Women",Sliding,Bronze
+2022,USA,Bobsleigh,"Monobob, Women",Sliding,Gold
+2022,USA,Bobsleigh,"Monobob, Women",Sliding,Silver
+2022,CAN,Bobsleigh,"Monobob, Women",Sliding,Bronze
+2022,NOR,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Gold
+2022,ITA,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Silver
+2022,RUS,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Bronze
+2022,FIN,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Gold
+2022,RUS,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Silver
+2022,NOR,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Bronze
+2022,RUS,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men1",Nordic,Gold
+2022,RUS,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men1",Nordic,Silver
+2022,NOR,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men1",Nordic,Bronze
+2022,RUS,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Gold
+2022,RUS,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Silver
+2022,FIN,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Bronze
+2022,RUS,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Gold
+2022,NOR,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Silver
+2022,FRA,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Bronze
+2022,NOR,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Gold
+2022,FIN,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Silver
+2022,RUS,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Bronze
+2022,SWE,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Gold
+2022,SWE,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Silver
+2022,USA,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Bronze
+2022,NOR,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Gold
+2022,FIN,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Silver
+2022,FIN,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Bronze
+2022,NOR,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Gold
+2022,USA,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Silver
+2022,FIN,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Bronze
+2022,NOR,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Gold
+2022,RUS,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Silver
+2022,AUT,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Bronze
+2022,RUS,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Gold
+2022,GER,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Silver
+2022,SWE,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Bronze
+2022,GER,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Gold
+2022,SWE,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Silver
+2022,RUS,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Bronze
+2022,SWE,Curling,"Curling, Men",Team,Gold
+2022,GBR,Curling,"Curling, Men",Team,Silver
+2022,CAN,Curling,"Curling, Men",Team,Bronze
+2022,GBR,Curling,"Curling, Women",Team,Gold
+2022,JPN,Curling,"Curling, Women",Team,Silver
+2022,SWE,Curling,"Curling, Women",Team,Bronze
+2022,ITA,Curling,"Doubles, Mixed",Team,Gold
+2022,NOR,Curling,"Doubles, Mixed",Team,Silver
+2022,SWE,Curling,"Doubles, Mixed",Team,Bronze
+2022,USA,Figure Skating,"Singles, Men",Skating,Gold
+2022,JPN,Figure Skating,"Singles, Men",Skating,Silver
+2022,JPN,Figure Skating,"Singles, Men",Skating,Bronze
+2022,RUS,Figure Skating,"Singles, Women",Skating,Gold
+2022,RUS,Figure Skating,"Singles, Women",Skating,Silver
+2022,JPN,Figure Skating,"Singles, Women",Skating,Bronze
+2022,CHN,Figure Skating,"Pairs, Mixed",Skating,Gold
+2022,RUS,Figure Skating,"Pairs, Mixed",Skating,Silver
+2022,RUS,Figure Skating,"Pairs, Mixed",Skating,Bronze
+2022,FRA,Figure Skating,"Ice Dancing, Mixed",Skating,Gold
+2022,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Silver
+2022,USA,Figure Skating,"Ice Dancing, Mixed",Skating,Bronze
+2022,USA,Figure Skating,"Team, Mixed",Skating,Gold
+2022,JPN,Figure Skating,"Team, Mixed",Skating,Silver
+2022,RUS,Figure Skating,"Team, Mixed",Skating,Bronze
+2022,SWE,Freestyle Skiing,"Moguls, Men",Alpine,Gold
+2022,CAN,Freestyle Skiing,"Moguls, Men",Alpine,Silver
+2022,JPN,Freestyle Skiing,"Moguls, Men",Alpine,Bronze
+2022,CHN,Freestyle Skiing,"Aerials, Men",Alpine,Gold
+2022,UKR,Freestyle Skiing,"Aerials, Men",Alpine,Silver
+2022,RUS,Freestyle Skiing,"Aerials, Men",Alpine,Bronze
+2022,SUI,Freestyle Skiing,"Ski Cross, Men",Alpine,Gold
+2022,SUI,Freestyle Skiing,"Ski Cross, Men",Alpine,Silver
+2022,RUS,Freestyle Skiing,"Ski Cross, Men",Alpine,Bronze
+2022,NZL,Freestyle Skiing,"Halfpipe, Men",Alpine,Gold
+2022,USA,Freestyle Skiing,"Halfpipe, Men",Alpine,Silver
+2022,USA,Freestyle Skiing,"Halfpipe, Men",Alpine,Bronze
+2022,USA,Freestyle Skiing,"Slopestyle, Men1",Alpine,Gold
+2022,USA,Freestyle Skiing,"Slopestyle, Men1",Alpine,Silver
+2022,SWE,Freestyle Skiing,"Slopestyle, Men1",Alpine,Bronze
+2022,NOR,Freestyle Skiing,"Big Air, Men",Alpine,Gold
+2022,USA,Freestyle Skiing,"Big Air, Men",Alpine,Silver
+2022,SWE,Freestyle Skiing,"Big Air, Men",Alpine,Bronze
+2022,AUS,Freestyle Skiing,"Moguls, Women",Alpine,Gold
+2022,USA,Freestyle Skiing,"Moguls, Women",Alpine,Silver
+2022,RUS,Freestyle Skiing,"Moguls, Women",Alpine,Bronze
+2022,CHN,Freestyle Skiing,"Aerials, Women",Alpine,Gold
+2022,BLR,Freestyle Skiing,"Aerials, Women",Alpine,Silver
+2022,USA,Freestyle Skiing,"Aerials, Women",Alpine,Bronze
+2022,SWE,Freestyle Skiing,"Ski Cross, Women",Alpine,Gold
+2022,CAN,Freestyle Skiing,"Ski Cross, Women",Alpine,Silver
+2022,SUI,Freestyle Skiing,"Ski Cross, Women",Alpine,Bronze
+2022,GER,Freestyle Skiing,"Ski Cross, Women",Alpine,Bronze
+2022,CHN,Freestyle Skiing,"Halfpipe, Women",Alpine,Gold
+2022,CAN,Freestyle Skiing,"Halfpipe, Women",Alpine,Silver
+2022,CAN,Freestyle Skiing,"Halfpipe, Women",Alpine,Bronze
+2022,SUI,Freestyle Skiing,"Slopestyle, Women1",Alpine,Gold
+2022,CHN,Freestyle Skiing,"Slopestyle, Women1",Alpine,Silver
+2022,EST,Freestyle Skiing,"Slopestyle, Women1",Alpine,Bronze
+2022,CHN,Freestyle Skiing,"Big Air, Women",Alpine,Gold
+2022,FRA,Freestyle Skiing,"Big Air, Women",Alpine,Silver
+2022,SUI,Freestyle Skiing,"Big Air, Women",Alpine,Bronze
+2022,USA,Freestyle Skiing,"Team Aerials, Mixed",Alpine,Gold
+2022,CHN,Freestyle Skiing,"Team Aerials, Mixed",Alpine,Silver
+2022,CAN,Freestyle Skiing,"Team Aerials, Mixed",Alpine,Bronze
+2022,FIN,Ice Hockey,"Ice Hockey, Men",Team,Gold
+2022,RUS,Ice Hockey,"Ice Hockey, Men",Team,Silver
+2022,SVK,Ice Hockey,"Ice Hockey, Men",Team,Bronze
+2022,CAN,Ice Hockey,"Ice Hockey, Women",Team,Gold
+2022,USA,Ice Hockey,"Ice Hockey, Women",Team,Silver
+2022,FIN,Ice Hockey,"Ice Hockey, Women",Team,Bronze
+2022,GER,Luge,"Singles, Men",Sliding,Gold
+2022,AUT,Luge,"Singles, Men",Sliding,Silver
+2022,ITA,Luge,"Singles, Men",Sliding,Bronze
+2022,GER,Luge,"Doubles, Open",Sliding,Gold
+2022,GER,Luge,"Doubles, Open",Sliding,Silver
+2022,AUT,Luge,"Doubles, Open",Sliding,Bronze
+2022,GER,Luge,"Singles, Women",Sliding,Gold
+2022,GER,Luge,"Singles, Women",Sliding,Silver
+2022,RUS,Luge,"Singles, Women",Sliding,Bronze
+2022,GER,Luge,"Team Relay, Mixed",Sliding,Gold
+2022,AUT,Luge,"Team Relay, Mixed",Sliding,Silver
+2022,LAT,Luge,"Team Relay, Mixed",Sliding,Bronze
+2022,GER,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Gold
+2022,NOR,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Silver
+2022,AUT,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Bronze
+2022,NOR,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Gold
+2022,NOR,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Silver
+2022,JPN,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Bronze
+2022,NOR,Nordic Combined,"Team, Men",Nordic,Gold
+2022,GER,Nordic Combined,"Team, Men",Nordic,Silver
+2022,JPN,Nordic Combined,"Team, Men",Nordic,Bronze
+2022,GER,Skeleton,"Skeleton, Men",Sliding,Gold
+2022,GER,Skeleton,"Skeleton, Men",Sliding,Silver
+2022,CHN,Skeleton,"Skeleton, Men",Sliding,Bronze
+2022,GER,Skeleton,"Skeleton, Women",Sliding,Gold
+2022,AUS,Skeleton,"Skeleton, Women",Sliding,Silver
+2022,NED,Skeleton,"Skeleton, Women",Sliding,Bronze
+2022,CHN,Speed Skating,"500 metres, Men",Skating,Gold
+2022,KOR,Speed Skating,"500 metres, Men",Skating,Silver
+2022,JPN,Speed Skating,"500 metres, Men",Skating,Bronze
+2022,NED,Speed Skating,"1,000 metres, Men",Skating,Gold
+2022,CAN,Speed Skating,"1,000 metres, Men",Skating,Silver
+2022,NOR,Speed Skating,"1,000 metres, Men",Skating,Bronze
+2022,NED,Speed Skating,"1,500 metres, Men",Skating,Gold
+2022,NED,Speed Skating,"1,500 metres, Men",Skating,Silver
+2022,KOR,Speed Skating,"1,500 metres, Men",Skating,Bronze
+2022,SWE,Speed Skating,"5,000 metres, Men",Skating,Gold
+2022,NED,Speed Skating,"5,000 metres, Men",Skating,Silver
+2022,NOR,Speed Skating,"5,000 metres, Men",Skating,Bronze
+2022,SWE,Speed Skating,"10,000 metres, Men",Skating,Gold
+2022,NED,Speed Skating,"10,000 metres, Men",Skating,Silver
+2022,ITA,Speed Skating,"10,000 metres, Men",Skating,Bronze
+2022,BEL,Speed Skating,"Mass Start, Men",Skating,Gold
+2022,KOR,Speed Skating,"Mass Start, Men",Skating,Silver
+2022,KOR,Speed Skating,"Mass Start, Men",Skating,Bronze
+2022,NOR,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Gold
+2022,RUS,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Silver
+2022,USA,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Bronze
+2022,USA,Speed Skating,"500 metres, Women",Skating,Gold
+2022,JPN,Speed Skating,"500 metres, Women",Skating,Silver
+2022,RUS,Speed Skating,"500 metres, Women",Skating,Bronze
+2022,JPN,Speed Skating,"1,000 metres, Women",Skating,Gold
+2022,NED,Speed Skating,"1,000 metres, Women",Skating,Silver
+2022,USA,Speed Skating,"1,000 metres, Women",Skating,Bronze
+2022,NED,Speed Skating,"1,500 metres, Women",Skating,Gold
+2022,JPN,Speed Skating,"1,500 metres, Women",Skating,Silver
+2022,NED,Speed Skating,"1,500 metres, Women",Skating,Bronze
+2022,NED,Speed Skating,"3,000 metres, Women",Skating,Gold
+2022,ITA,Speed Skating,"3,000 metres, Women",Skating,Silver
+2022,CAN,Speed Skating,"3,000 metres, Women",Skating,Bronze
+2022,NED,Speed Skating,"5,000 metres, Women",Skating,Gold
+2022,CAN,Speed Skating,"5,000 metres, Women",Skating,Silver
+2022,CZE,Speed Skating,"5,000 metres, Women",Skating,Bronze
+2022,NED,Speed Skating,"Mass Start, Women",Skating,Gold
+2022,CAN,Speed Skating,"Mass Start, Women",Skating,Silver
+2022,ITA,Speed Skating,"Mass Start, Women",Skating,Bronze
+2022,CAN,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Gold
+2022,JPN,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Silver
+2022,NED,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Bronze
+2022,HUN,Short Track Speed Skating,"500 metres, Men",Skating,Gold
+2022,RUS,Short Track Speed Skating,"500 metres, Men",Skating,Silver
+2022,CAN,Short Track Speed Skating,"500 metres, Men",Skating,Bronze
+2022,CHN,Short Track Speed Skating,"1,000 metres, Men",Skating,Gold
+2022,CHN,Short Track Speed Skating,"1,000 metres, Men",Skating,Silver
+2022,HUN,Short Track Speed Skating,"1,000 metres, Men",Skating,Bronze
+2022,KOR,Short Track Speed Skating,"1,500 metres, Men",Skating,Gold
+2022,CAN,Short Track Speed Skating,"1,500 metres, Men",Skating,Silver
+2022,RUS,Short Track Speed Skating,"1,500 metres, Men",Skating,Bronze
+2022,CAN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Gold
+2022,KOR,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Silver
+2022,ITA,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Bronze
+2022,ITA,Short Track Speed Skating,"500 metres, Women",Skating,Gold
+2022,NED,Short Track Speed Skating,"500 metres, Women",Skating,Silver
+2022,CAN,Short Track Speed Skating,"500 metres, Women",Skating,Bronze
+2022,NED,Short Track Speed Skating,"1,000 metres, Women",Skating,Gold
+2022,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Silver
+2022,BEL,Short Track Speed Skating,"1,000 metres, Women",Skating,Bronze
+2022,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Gold
+2022,ITA,Short Track Speed Skating,"1,500 metres, Women",Skating,Silver
+2022,NED,Short Track Speed Skating,"1,500 metres, Women",Skating,Bronze
+2022,NED,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Gold
+2022,KOR,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Silver
+2022,CHN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Bronze
+2022,CHN,Short Track Speed Skating,"2,000 metres Relay, Mixed",Skating,Gold
+2022,ITA,Short Track Speed Skating,"2,000 metres Relay, Mixed",Skating,Silver
+2022,HUN,Short Track Speed Skating,"2,000 metres Relay, Mixed",Skating,Bronze
+2022,JPN,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Gold
+2022,AUT,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Silver
+2022,POL,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Bronze
+2022,NOR,Ski Jumping,"Large Hill, Individual, Men",Nordic,Gold
+2022,JPN,Ski Jumping,"Large Hill, Individual, Men",Nordic,Silver
+2022,GER,Ski Jumping,"Large Hill, Individual, Men",Nordic,Bronze
+2022,AUT,Ski Jumping,"Large Hill, Team, Men",Nordic,Gold
+2022,SLO,Ski Jumping,"Large Hill, Team, Men",Nordic,Silver
+2022,GER,Ski Jumping,"Large Hill, Team, Men",Nordic,Bronze
+2022,SLO,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Gold
+2022,GER,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Silver
+2022,SLO,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Bronze
+2022,SLO,Ski Jumping,"Normal Hill, Team, Mixed",Nordic,Gold
+2022,RUS,Ski Jumping,"Normal Hill, Team, Mixed",Nordic,Silver
+2022,CAN,Ski Jumping,"Normal Hill, Team, Mixed",Nordic,Bronze
+2022,AUT,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Gold
+2022,SLO,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Silver
+2022,RUS,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Bronze
+2022,CAN,Snowboarding,"Slopestyle, Men",Alpine,Gold
+2022,CHN,Snowboarding,"Slopestyle, Men",Alpine,Silver
+2022,CAN,Snowboarding,"Slopestyle, Men",Alpine,Bronze
+2022,JPN,Snowboarding,"Halfpipe, Men",Alpine,Gold
+2022,AUS,Snowboarding,"Halfpipe, Men",Alpine,Silver
+2022,SUI,Snowboarding,"Halfpipe, Men",Alpine,Bronze
+2022,AUT,Snowboarding,"Cross, Men",Alpine,Gold
+2022,CAN,Snowboarding,"Cross, Men",Alpine,Silver
+2022,ITA,Snowboarding,"Cross, Men",Alpine,Bronze
+2022,CHN,Snowboarding,"Big Air, Men",Alpine,Gold
+2022,NOR,Snowboarding,"Big Air, Men",Alpine,Silver
+2022,CAN,Snowboarding,"Big Air, Men",Alpine,Bronze
+2022,CZE,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Gold
+2022,AUT,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Silver
+2022,SLO,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Bronze
+2022,NZL,Snowboarding,"Slopestyle, Women",Alpine,Gold
+2022,USA,Snowboarding,"Slopestyle, Women",Alpine,Silver
+2022,AUS,Snowboarding,"Slopestyle, Women",Alpine,Bronze
+2022,USA,Snowboarding,"Halfpipe, Women",Alpine,Gold
+2022,ESP,Snowboarding,"Halfpipe, Women",Alpine,Silver
+2022,JPN,Snowboarding,"Halfpipe, Women",Alpine,Bronze
+2022,USA,Snowboarding,"Cross, Women",Alpine,Gold
+2022,FRA,Snowboarding,"Cross, Women",Alpine,Silver
+2022,CAN,Snowboarding,"Cross, Women",Alpine,Bronze
+2022,AUT,Snowboarding,"Big Air, Women",Alpine,Gold
+2022,NZL,Snowboarding,"Big Air, Women",Alpine,Silver
+2022,JPN,Snowboarding,"Big Air, Women",Alpine,Bronze
+2022,USA,Snowboarding,"Team Cross, Mixed",Alpine,Gold
+2022,ITA,Snowboarding,"Team Cross, Mixed",Alpine,Silver
+2022,CAN,Snowboarding,"Team Cross, Mixed",Alpine,Bronze
+2002,ITA,Luge,"Singles, Men",Sliding,Gold
+2002,GER,Luge,"Singles, Men",Sliding,Silver
+2002,AUT,Luge,"Singles, Men",Sliding,Bronze
+2002,USA,Skeleton,"Skeleton, Women",Sliding,Gold
+2002,USA,Skeleton,"Skeleton, Women",Sliding,Silver
+2002,GBR,Skeleton,"Skeleton, Women",Sliding,Bronze
+2002,GER,Luge,"Doubles, Open",Sliding,Gold
+2002,USA,Luge,"Doubles, Open",Sliding,Silver
+2002,USA,Luge,"Doubles, Open",Sliding,Bronze
+1994,NOR,Cross Country Skiing,"10 kilometres (Classical), Men",Nordic,Gold
+1994,KAZ,Cross Country Skiing,"10 kilometres (Classical), Men",Nordic,Silver
+1994,ITA,Cross Country Skiing,"10 kilometres (Classical), Men",Nordic,Bronze
+1994,NOR,Cross Country Skiing,"10/15 kilometres Pursuit, Men",Nordic,Gold
+1994,KAZ,Cross Country Skiing,"10/15 kilometres Pursuit, Men",Nordic,Silver
+1994,ITA,Cross Country Skiing,"10/15 kilometres Pursuit, Men",Nordic,Bronze
+2002,GER,Luge,"Singles, Women",Sliding,Gold
+2002,GER,Luge,"Singles, Women",Sliding,Silver
+2002,GER,Luge,"Singles, Women",Sliding,Bronze
+1994,NOR,Cross Country Skiing,"30 kilometres (Freestyle), Men",Nordic,Gold
+1994,NOR,Cross Country Skiing,"30 kilometres (Freestyle), Men",Nordic,Silver
+1994,FIN,Cross Country Skiing,"30 kilometres (Freestyle), Men",Nordic,Bronze
+1994,KAZ,Cross Country Skiing,"50 kilometres (Classical), Men",Nordic,Gold
+1994,FIN,Cross Country Skiing,"50 kilometres (Classical), Men",Nordic,Silver
+1994,NOR,Cross Country Skiing,"50 kilometres (Classical), Men",Nordic,Bronze
+1994,ITA,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Gold
+1994,NOR,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Silver
+1994,FIN,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Bronze
+1994,RUS,Cross Country Skiing,"5 kilometres (Classical), Women",Nordic,Gold
+1994,ITA,Cross Country Skiing,"5 kilometres (Classical), Women",Nordic,Silver
+1994,FIN,Cross Country Skiing,"5 kilometres (Classical), Women",Nordic,Bronze
+1994,RUS,Cross Country Skiing,"5/10 kilometres Pursuit, Women",Nordic,Gold
+1994,ITA,Cross Country Skiing,"5/10 kilometres Pursuit, Women",Nordic,Silver
+1994,ITA,Cross Country Skiing,"5/10 kilometres Pursuit, Women",Nordic,Bronze
+1994,ITA,Cross Country Skiing,"15 kilometres (Freestyle), Women",Nordic,Gold
+1994,RUS,Cross Country Skiing,"15 kilometres (Freestyle), Women",Nordic,Silver
+1994,RUS,Cross Country Skiing,"15 kilometres (Freestyle), Women",Nordic,Bronze
+1994,ITA,Cross Country Skiing,"30 kilometres (Classical), Women",Nordic,Gold
+1994,NOR,Cross Country Skiing,"30 kilometres (Classical), Women",Nordic,Silver
+1994,FIN,Cross Country Skiing,"30 kilometres (Classical), Women",Nordic,Bronze
+1994,RUS,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Gold
+1994,NOR,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Silver
+1994,ITA,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Bronze
+1994,SWE,Ice Hockey,"Ice Hockey, Men",Team,Gold
+1994,CAN,Ice Hockey,"Ice Hockey, Men",Team,Silver
+1994,FIN,Ice Hockey,"Ice Hockey, Men",Team,Bronze
+1998,NOR,Cross Country Skiing,"10 kilometres (Classical), Men",Nordic,Gold
+1998,AUT,Cross Country Skiing,"10 kilometres (Classical), Men",Nordic,Silver
+1998,FIN,Cross Country Skiing,"10 kilometres (Classical), Men",Nordic,Bronze
+1998,NOR,Cross Country Skiing,"10/15 kilometres Pursuit, Men",Nordic,Gold
+1998,NOR,Cross Country Skiing,"10/15 kilometres Pursuit, Men",Nordic,Silver
+1998,KAZ,Cross Country Skiing,"10/15 kilometres Pursuit, Men",Nordic,Bronze
+1998,FIN,Cross Country Skiing,"30 kilometres (Classical), Men",Nordic,Gold
+1998,NOR,Cross Country Skiing,"30 kilometres (Classical), Men",Nordic,Silver
+1998,ITA,Cross Country Skiing,"30 kilometres (Classical), Men",Nordic,Bronze
+1998,NOR,Cross Country Skiing,"50 kilometres (Freestyle), Men",Nordic,Gold
+1998,SWE,Cross Country Skiing,"50 kilometres (Freestyle), Men",Nordic,Silver
+1998,AUT,Cross Country Skiing,"50 kilometres (Freestyle), Men",Nordic,Bronze
+1998,CZE,Ice Hockey,"Ice Hockey, Men",Team,Gold
+1998,RUS,Ice Hockey,"Ice Hockey, Men",Team,Silver
+1998,FIN,Ice Hockey,"Ice Hockey, Men",Team,Bronze
+1998,NOR,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Gold
+1998,ITA,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Silver
+1998,FIN,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Bronze
+1998,USA,Ice Hockey,"Ice Hockey, Women",Team,Gold
+1998,CAN,Ice Hockey,"Ice Hockey, Women",Team,Silver
+1998,FIN,Ice Hockey,"Ice Hockey, Women",Team,Bronze
+1998,RUS,Cross Country Skiing,"5 kilometres (Classical), Women",Nordic,Gold
+1998,CZE,Cross Country Skiing,"5 kilometres (Classical), Women",Nordic,Silver
+1998,NOR,Cross Country Skiing,"5 kilometres (Classical), Women",Nordic,Bronze
+1998,RUS,Cross Country Skiing,"5/10 kilometres Pursuit, Women",Nordic,Gold
+1998,RUS,Cross Country Skiing,"5/10 kilometres Pursuit, Women",Nordic,Silver
+1998,CZE,Cross Country Skiing,"5/10 kilometres Pursuit, Women",Nordic,Bronze
+2002,CAN,Ice Hockey,"Ice Hockey, Men",Team,Gold
+2002,USA,Ice Hockey,"Ice Hockey, Men",Team,Silver
+2002,RUS,Ice Hockey,"Ice Hockey, Men",Team,Bronze
+1998,RUS,Cross Country Skiing,"15 kilometres (Classical), Women",Nordic,Gold
+1998,RUS,Cross Country Skiing,"15 kilometres (Classical), Women",Nordic,Silver
+1998,NOR,Cross Country Skiing,"15 kilometres (Classical), Women",Nordic,Bronze
+1998,RUS,Cross Country Skiing,"30 kilometres (Freestyle), Women",Nordic,Gold
+1998,ITA,Cross Country Skiing,"30 kilometres (Freestyle), Women",Nordic,Silver
+1998,RUS,Cross Country Skiing,"30 kilometres (Freestyle), Women",Nordic,Bronze
+1998,RUS,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Gold
+1998,NOR,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Silver
+1998,ITA,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Bronze
+2002,CAN,Ice Hockey,"Ice Hockey, Women",Team,Gold
+2002,USA,Ice Hockey,"Ice Hockey, Women",Team,Silver
+2002,SWE,Ice Hockey,"Ice Hockey, Women",Team,Bronze
+2006,SWE,Ice Hockey,"Ice Hockey, Men",Team,Gold
+2006,FIN,Ice Hockey,"Ice Hockey, Men",Team,Silver
+2006,CZE,Ice Hockey,"Ice Hockey, Men",Team,Bronze
+2002,EST,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Gold
+2002,NOR,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Silver
+2002,EST,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Bronze
+2002,NOR,Cross Country Skiing,"10/10 kilometres Pursuit, Men",Nordic,Gold
+2002,SWE,Cross Country Skiing,"10/10 kilometres Pursuit, Men",Nordic,Bronze
+2006,CAN,Ice Hockey,"Ice Hockey, Women",Team,Gold
+2006,SWE,Ice Hockey,"Ice Hockey, Women",Team,Silver
+2006,USA,Ice Hockey,"Ice Hockey, Women",Team,Bronze
+2002,AUT,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Men",Nordic,Gold
+2002,AUT,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Men",Nordic,Silver
+2002,NOR,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Men",Nordic,Bronze
+2002,RUS,Cross Country Skiing,"50 kilometres (Classical), Men",Nordic,Gold
+2002,EST,Cross Country Skiing,"50 kilometres (Classical), Men",Nordic,Silver
+2002,NOR,Cross Country Skiing,"50 kilometres (Classical), Men",Nordic,Bronze
+2002,NOR,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Gold
+2002,GER,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Silver
+2002,ITA,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Bronze
+2002,NOR,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Gold
+2002,ITA,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Silver
+2002,GER,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Bronze
+2002,NOR,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Gold
+2002,RUS,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Silver
+2002,ITA,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Bronze
+2002,CAN,Cross Country Skiing,"5/5 kilometres Pursuit, Women",Nordic,Gold
+2002,CZE,Cross Country Skiing,"5/5 kilometres Pursuit, Women",Nordic,Silver
+2002,GER,Cross Country Skiing,"5/5 kilometres Pursuit, Women",Nordic,Bronze
+2002,ITA,Cross Country Skiing,"15 kilometres (Mass Start, Freestyle), Women",Nordic,Gold
+2002,CZE,Cross Country Skiing,"15 kilometres (Mass Start, Freestyle), Women",Nordic,Silver
+2002,RUS,Cross Country Skiing,"15 kilometres (Mass Start, Freestyle), Women",Nordic,Bronze
+2002,ITA,Cross Country Skiing,"30 kilometres (Classical), Women",Nordic,Gold
+2002,ITA,Cross Country Skiing,"30 kilometres (Classical), Women",Nordic,Silver
+2002,NOR,Cross Country Skiing,"30 kilometres (Classical), Women",Nordic,Bronze
+2002,RUS,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Gold
+2002,GER,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Silver
+2002,NOR,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Bronze
+2006,ITA,Luge,"Singles, Men",Sliding,Gold
+2006,RUS,Luge,"Singles, Men",Sliding,Silver
+2006,LAT,Luge,"Singles, Men",Sliding,Bronze
+2002,GER,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Gold
+2002,NOR,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Silver
+2002,SUI,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Bronze
+2006,EST,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Gold
+2006,CZE,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Silver
+2006,GER,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Bronze
+2006,RUS,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Gold
+2006,NOR,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Silver
+2006,ITA,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Bronze
+2006,ITA,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men",Nordic,Gold
+2006,RUS,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men",Nordic,Silver
+2006,AUT,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men",Nordic,Bronze
+2006,SWE,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Gold
+2006,FRA,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Silver
+2006,SWE,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Bronze
+2006,ITA,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Gold
+2006,GER,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Silver
+2006,SWE,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Bronze
+2006,SWE,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Gold
+2006,NOR,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Silver
+2006,RUS,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Bronze
+2006,EST,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Gold
+2006,NOR,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Silver
+2006,NOR,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Bronze
+2006,EST,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Gold
+2006,CZE,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Silver
+2006,RUS,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Bronze
+2006,CZE,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Gold
+2006,RUS,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Silver
+2006,POL,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Bronze
+2006,CAN,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Gold
+2006,GER,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Silver
+2006,RUS,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Bronze
+2006,RUS,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Gold
+2006,GER,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Silver
+2006,ITA,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Bronze
+2006,SWE,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Gold
+2006,CAN,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Silver
+2006,FIN,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Bronze
+2006,AUT,Luge,"Doubles, Open",Sliding,Gold
+2006,GER,Luge,"Doubles, Open",Sliding,Silver
+2006,ITA,Luge,"Doubles, Open",Sliding,Bronze
+2006,GER,Luge,"Singles, Women",Sliding,Gold
+2006,GER,Luge,"Singles, Women",Sliding,Silver
+2006,GER,Luge,"Singles, Women",Sliding,Bronze
+2006,CAN,Skeleton,"Skeleton, Men",Sliding,Gold
+2006,CAN,Skeleton,"Skeleton, Men",Sliding,Silver
+2006,SUI,Skeleton,"Skeleton, Men",Sliding,Bronze
+1994,NOR,Nordic Combined,"Individual, Men",Nordic,Gold
+1994,JPN,Nordic Combined,"Individual, Men",Nordic,Silver
+1994,NOR,Nordic Combined,"Individual, Men",Nordic,Bronze
+1994,JPN,Nordic Combined,"Team, Men",Nordic,Gold
+1994,NOR,Nordic Combined,"Team, Men",Nordic,Silver
+1994,SUI,Nordic Combined,"Team, Men",Nordic,Bronze
+1998,NOR,Nordic Combined,"Individual, Men",Nordic,Gold
+1998,FIN,Nordic Combined,"Individual, Men",Nordic,Silver
+1998,RUS,Nordic Combined,"Individual, Men",Nordic,Bronze
+1998,NOR,Nordic Combined,"Team, Men",Nordic,Gold
+1998,FIN,Nordic Combined,"Team, Men",Nordic,Silver
+1998,FRA,Nordic Combined,"Team, Men",Nordic,Bronze
+2002,FIN,Nordic Combined,"Individual, Men",Nordic,Gold
+2002,FIN,Nordic Combined,"Individual, Men",Nordic,Silver
+2002,AUT,Nordic Combined,"Individual, Men",Nordic,Bronze
+2002,FIN,Nordic Combined,"Sprint, Men",Nordic,Gold
+2002,GER,Nordic Combined,"Sprint, Men",Nordic,Silver
+2002,AUT,Nordic Combined,"Sprint, Men",Nordic,Bronze
+2002,FIN,Nordic Combined,"Team, Men",Nordic,Gold
+2002,GER,Nordic Combined,"Team, Men",Nordic,Silver
+2002,AUT,Nordic Combined,"Team, Men",Nordic,Bronze
+2006,GER,Nordic Combined,"Individual, Men",Nordic,Gold
+2006,AUT,Nordic Combined,"Individual, Men",Nordic,Silver
+2006,NOR,Nordic Combined,"Individual, Men",Nordic,Bronze
+2006,AUT,Nordic Combined,"Sprint, Men",Nordic,Gold
+2006,NOR,Nordic Combined,"Sprint, Men",Nordic,Silver
+2006,GER,Nordic Combined,"Sprint, Men",Nordic,Bronze
+2006,AUT,Nordic Combined,"Team, Men1",Nordic,Gold
+2006,GER,Nordic Combined,"Team, Men1",Nordic,Silver
+2006,FIN,Nordic Combined,"Team, Men1",Nordic,Bronze
+1994,NOR,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Gold
+1994,NOR,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Silver
+1994,GER,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Bronze
+1994,GER,Ski Jumping,"Large Hill, Individual, Men",Nordic,Gold
+1994,NOR,Ski Jumping,"Large Hill, Individual, Men",Nordic,Silver
+1994,AUT,Ski Jumping,"Large Hill, Individual, Men",Nordic,Bronze
+1994,GER,Ski Jumping,"Large Hill, Team, Men",Nordic,Gold
+1994,JPN,Ski Jumping,"Large Hill, Team, Men",Nordic,Silver
+1994,AUT,Ski Jumping,"Large Hill, Team, Men",Nordic,Bronze
+1998,FIN,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Gold
+1998,JPN,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Silver
+1998,AUT,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Bronze
+1998,JPN,Ski Jumping,"Large Hill, Individual, Men",Nordic,Gold
+1998,FIN,Ski Jumping,"Large Hill, Individual, Men",Nordic,Silver
+1998,JPN,Ski Jumping,"Large Hill, Individual, Men",Nordic,Bronze
+1998,JPN,Ski Jumping,"Large Hill, Team, Men",Nordic,Gold
+1998,GER,Ski Jumping,"Large Hill, Team, Men",Nordic,Silver
+1998,AUT,Ski Jumping,"Large Hill, Team, Men",Nordic,Bronze
+2002,SUI,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Gold
+2002,GER,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Silver
+2002,POL,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Bronze
+2002,SUI,Ski Jumping,"Large Hill, Individual, Men",Nordic,Gold
+2002,POL,Ski Jumping,"Large Hill, Individual, Men",Nordic,Silver
+2002,FIN,Ski Jumping,"Large Hill, Individual, Men",Nordic,Bronze
+2002,GER,Ski Jumping,"Large Hill, Team, Men",Nordic,Gold
+2002,FIN,Ski Jumping,"Large Hill, Team, Men",Nordic,Silver
+2002,SLO,Ski Jumping,"Large Hill, Team, Men",Nordic,Bronze
+2006,NOR,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Gold
+2006,FIN,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Silver
+2006,NOR,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Bronze
+2006,AUT,Ski Jumping,"Large Hill, Individual, Men",Nordic,Gold
+2006,AUT,Ski Jumping,"Large Hill, Individual, Men",Nordic,Silver
+2006,NOR,Ski Jumping,"Large Hill, Individual, Men",Nordic,Bronze
+2006,AUT,Ski Jumping,"Large Hill, Team, Men",Nordic,Gold
+2006,FIN,Ski Jumping,"Large Hill, Team, Men",Nordic,Silver
+2006,NOR,Ski Jumping,"Large Hill, Team, Men",Nordic,Bronze
+1998,SUI,Curling,"Curling, Men",Team,Gold
+1998,CAN,Curling,"Curling, Men",Team,Silver
+1998,NOR,Curling,"Curling, Men",Team,Bronze
+1998,CAN,Curling,"Curling, Women",Team,Gold
+1998,DEN,Curling,"Curling, Women",Team,Silver
+1998,SWE,Curling,"Curling, Women",Team,Bronze
+2002,NOR,Curling,"Curling, Men",Team,Gold
+2002,CAN,Curling,"Curling, Men",Team,Silver
+2002,SUI,Curling,"Curling, Men",Team,Bronze
+2006,SUI,Skeleton,"Skeleton, Women",Sliding,Gold
+2006,GBR,Skeleton,"Skeleton, Women",Sliding,Silver
+2006,CAN,Skeleton,"Skeleton, Women",Sliding,Bronze
+2002,GBR,Curling,"Curling, Women",Team,Gold
+2002,SUI,Curling,"Curling, Women",Team,Silver
+2002,CAN,Curling,"Curling, Women",Team,Bronze
+2006,CAN,Curling,"Curling, Men",Team,Gold
+2006,FIN,Curling,"Curling, Men",Team,Silver
+2006,USA,Curling,"Curling, Men",Team,Bronze
+2006,SWE,Curling,"Curling, Women",Team,Gold
+2006,SUI,Curling,"Curling, Women",Team,Silver
+2006,CAN,Curling,"Curling, Women",Team,Bronze
+2014,AUT,Alpine Skiing,"Downhill, Men",Alpine,Gold
+2014,ITA,Alpine Skiing,"Downhill, Men",Alpine,Silver
+2014,NOR,Alpine Skiing,"Downhill, Men",Alpine,Bronze
+2014,NOR,Alpine Skiing,"Super G, Men1",Alpine,Gold
+2014,USA,Alpine Skiing,"Super G, Men1",Alpine,Silver
+2014,CAN,Alpine Skiing,"Super G, Men1",Alpine,Bronze
+2014,USA,Alpine Skiing,"Super G, Men1",Alpine,Bronze
+2014,USA,Alpine Skiing,"Giant Slalom, Men",Alpine,Gold
+2014,FRA,Alpine Skiing,"Giant Slalom, Men",Alpine,Silver
+2014,FRA,Alpine Skiing,"Giant Slalom, Men",Alpine,Bronze
+2014,AUT,Alpine Skiing,"Slalom, Men",Alpine,Gold
+2014,AUT,Alpine Skiing,"Slalom, Men",Alpine,Silver
+2014,NOR,Alpine Skiing,"Slalom, Men",Alpine,Bronze
+2014,SUI,Alpine Skiing,"Combined, Men",Alpine,Gold
+2014,CRO,Alpine Skiing,"Combined, Men",Alpine,Silver
+2014,ITA,Alpine Skiing,"Combined, Men",Alpine,Bronze
+2014,SLO,Alpine Skiing,"Downhill, Women",Alpine,Gold
+2014,SUI,Alpine Skiing,"Downhill, Women",Alpine,Gold
+2014,SUI,Alpine Skiing,"Downhill, Women",Alpine,Bronze
+2014,AUT,Alpine Skiing,"Super G, Women",Alpine,Gold
+2014,GER,Alpine Skiing,"Super G, Women",Alpine,Silver
+2014,AUT,Alpine Skiing,"Super G, Women",Alpine,Bronze
+2014,SLO,Alpine Skiing,"Giant Slalom, Women",Alpine,Gold
+2014,AUT,Alpine Skiing,"Giant Slalom, Women",Alpine,Silver
+2014,GER,Alpine Skiing,"Giant Slalom, Women",Alpine,Bronze
+2014,USA,Alpine Skiing,"Slalom, Women",Alpine,Gold
+2014,AUT,Alpine Skiing,"Slalom, Women",Alpine,Silver
+2014,AUT,Alpine Skiing,"Slalom, Women",Alpine,Bronze
+2014,GER,Alpine Skiing,"Combined, Women",Alpine,Gold
+2014,AUT,Alpine Skiing,"Combined, Women",Alpine,Silver
+2014,USA,Alpine Skiing,"Combined, Women",Alpine,Bronze
+2014,NOR,Biathlon,"10 kilometres Sprint, Men",Nordic,Gold
+2014,AUT,Biathlon,"10 kilometres Sprint, Men",Nordic,Silver
+2014,CZE,Biathlon,"10 kilometres Sprint, Men",Nordic,Bronze
+2014,FRA,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Gold
+2014,CZE,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Silver
+2014,FRA,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Bronze
+2014,NOR,Biathlon,"15 kilometres Mass Start, Men1",Nordic,Gold
+2014,FRA,Biathlon,"15 kilometres Mass Start, Men1",Nordic,Silver
+2014,CZE,Biathlon,"15 kilometres Mass Start, Men1",Nordic,Bronze
+2014,FRA,Biathlon,"20 kilometres, Men",Nordic,Gold
+2014,GER,Biathlon,"20 kilometres, Men",Nordic,Silver
+2014,RUS,Biathlon,"20 kilometres, Men",Nordic,Bronze
+2014,GER,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Gold
+2014,AUT,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Silver
+2014,NOR,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Bronze
+2014,SVK,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Gold
+2014,RUS,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Silver
+2014,UKR,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Bronze
+2014,BLR,Biathlon,"10 kilometres Pursuit, Women",Nordic,Gold
+2014,NOR,Biathlon,"10 kilometres Pursuit, Women",Nordic,Silver
+2014,SLO,Biathlon,"10 kilometres Pursuit, Women",Nordic,Bronze
+2014,BLR,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Gold
+2014,CZE,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Silver
+2014,NOR,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Bronze
+2014,BLR,Biathlon,"15 kilometres, Women",Nordic,Gold
+2014,SUI,Biathlon,"15 kilometres, Women",Nordic,Silver
+2014,BLR,Biathlon,"15 kilometres, Women",Nordic,Bronze
+2014,UKR,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Gold
+2014,NOR,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Silver
+2014,CZE,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Bronze
+2014,NOR,Biathlon,"2 × 6 kilometres and 2 × 7.5 kilometres Relay, Mixed",Nordic,Gold
+2014,CZE,Biathlon,"2 × 6 kilometres and 2 × 7.5 kilometres Relay, Mixed",Nordic,Silver
+2014,ITA,Biathlon,"2 × 6 kilometres and 2 × 7.5 kilometres Relay, Mixed",Nordic,Bronze
+2014,SUI,Bobsleigh,"Two, Men",Sliding,Gold
+2014,USA,Bobsleigh,"Two, Men",Sliding,Silver
+2014,LAT,Bobsleigh,"Two, Men",Sliding,Bronze
+2014,LAT,Bobsleigh,"Four, Men",Sliding,Gold
+2014,USA,Bobsleigh,"Four, Men",Sliding,Silver
+2014,GBR,Bobsleigh,"Four, Men",Sliding,Bronze
+2014,CAN,Bobsleigh,"Two, Women",Sliding,Gold
+2014,USA,Bobsleigh,"Two, Women",Sliding,Silver
+2014,USA,Bobsleigh,"Two, Women",Sliding,Bronze
+2014,NOR,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Gold
+2014,SWE,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Silver
+2014,SWE,Cross Country Skiing,"Sprint (Freestyle), Men",Nordic,Bronze
+2014,SUI,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Gold
+2014,SWE,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Silver
+2014,SWE,Cross Country Skiing,"15 kilometres (Classical), Men",Nordic,Bronze
+2014,RUS,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men",Nordic,Gold
+2014,RUS,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men",Nordic,Silver
+2014,RUS,Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men",Nordic,Bronze
+2014,SUI,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Gold
+2014,SWE,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Silver
+2014,NOR,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Bronze
+2014,SWE,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Gold
+2014,RUS,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Silver
+2014,FRA,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Bronze
+2014,FIN,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Gold
+2014,RUS,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Silver
+2014,SWE,Cross Country Skiing,"Team Sprint (Classical), Men",Nordic,Bronze
+2014,NOR,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Gold
+2014,NOR,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Silver
+2014,SLO,Cross Country Skiing,"Sprint (Freestyle), Women",Nordic,Bronze
+2014,POL,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Gold
+2014,SWE,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Silver
+2014,NOR,Cross Country Skiing,"10 kilometres (Classical), Women",Nordic,Bronze
+2014,NOR,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Gold
+2014,NOR,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Silver
+2014,NOR,Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic,Bronze
+2014,NOR,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Gold
+2014,SWE,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Silver
+2014,NOR,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Bronze
+2014,SWE,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Gold
+2014,FIN,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Silver
+2014,GER,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Bronze
+2014,NOR,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Gold
+2014,FIN,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Silver
+2014,SWE,Cross Country Skiing,"Team Sprint (Classical), Women",Nordic,Bronze
+2014,CAN,Curling,"Curling, Men",Team,Gold
+2014,GBR,Curling,"Curling, Men",Team,Silver
+2014,SWE,Curling,"Curling, Men",Team,Bronze
+2014,CAN,Curling,"Curling, Women",Team,Gold
+2014,SWE,Curling,"Curling, Women",Team,Silver
+2014,GBR,Curling,"Curling, Women",Team,Bronze
+2014,CAN,Freestyle Skiing,"Moguls, Men",Alpine,Gold
+2014,CAN,Freestyle Skiing,"Moguls, Men",Alpine,Silver
+2014,RUS,Freestyle Skiing,"Moguls, Men",Alpine,Bronze
+2014,BLR,Freestyle Skiing,"Aerials, Men",Alpine,Gold
+2014,AUS,Freestyle Skiing,"Aerials, Men",Alpine,Silver
+2014,CHN,Freestyle Skiing,"Aerials, Men",Alpine,Bronze
+2014,USA,Freestyle Skiing,"Halfpipe, Men",Alpine,Gold
+2014,CAN,Freestyle Skiing,"Halfpipe, Men",Alpine,Silver
+2014,FRA,Freestyle Skiing,"Halfpipe, Men",Alpine,Bronze
+2014,USA,Freestyle Skiing,"Slopestyle, Men",Alpine,Gold
+2014,USA,Freestyle Skiing,"Slopestyle, Men",Alpine,Silver
+2014,USA,Freestyle Skiing,"Slopestyle, Men",Alpine,Bronze
+2014,FRA,Freestyle Skiing,"Ski Cross, Men",Alpine,Gold
+2014,FRA,Freestyle Skiing,"Ski Cross, Men",Alpine,Silver
+2014,FRA,Freestyle Skiing,"Ski Cross, Men",Alpine,Bronze
+2014,CAN,Freestyle Skiing,"Moguls, Women",Alpine,Gold
+2014,CAN,Freestyle Skiing,"Moguls, Women",Alpine,Silver
+2014,USA,Freestyle Skiing,"Moguls, Women",Alpine,Bronze
+2014,BLR,Freestyle Skiing,"Aerials, Women",Alpine,Gold
+2014,CHN,Freestyle Skiing,"Aerials, Women",Alpine,Silver
+2014,AUS,Freestyle Skiing,"Aerials, Women",Alpine,Bronze
+2014,USA,Freestyle Skiing,"Halfpipe, Women",Alpine,Gold
+2014,FRA,Freestyle Skiing,"Halfpipe, Women",Alpine,Silver
+2014,JPN,Freestyle Skiing,"Halfpipe, Women",Alpine,Bronze
+2014,CAN,Freestyle Skiing,"Slopestyle, Women",Alpine,Gold
+2014,USA,Freestyle Skiing,"Slopestyle, Women",Alpine,Silver
+2014,CAN,Freestyle Skiing,"Slopestyle, Women",Alpine,Bronze
+2014,CAN,Freestyle Skiing,"Ski Cross, Women",Alpine,Gold
+2014,CAN,Freestyle Skiing,"Ski Cross, Women",Alpine,Silver
+2014,SWE,Freestyle Skiing,"Ski Cross, Women",Alpine,Bronze
+2014,JPN,Figure Skating,"Singles, Men",Skating,Gold
+2014,CAN,Figure Skating,"Singles, Men",Skating,Silver
+2014,KAZ,Figure Skating,"Singles, Men",Skating,Bronze
+2014,RUS,Figure Skating,"Singles, Women",Skating,Gold
+2014,KOR,Figure Skating,"Singles, Women",Skating,Silver
+2014,ITA,Figure Skating,"Singles, Women",Skating,Bronze
+2014,RUS,Figure Skating,"Pairs, Mixed",Skating,Gold
+2014,RUS,Figure Skating,"Pairs, Mixed",Skating,Silver
+2014,GER,Figure Skating,"Pairs, Mixed",Skating,Bronze
+2014,USA,Figure Skating,"Ice Dancing, Mixed",Skating,Gold
+2014,CAN,Figure Skating,"Ice Dancing, Mixed",Skating,Silver
+2014,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Bronze
+2014,RUS,Figure Skating,"Team, Mixed",Skating,Gold
+2014,CAN,Figure Skating,"Team, Mixed",Skating,Silver
+2014,USA,Figure Skating,"Team, Mixed",Skating,Bronze
+2014,CAN,Ice Hockey,"Ice Hockey, Men",Team,Gold
+2014,SWE,Ice Hockey,"Ice Hockey, Men",Team,Silver
+2014,FIN,Ice Hockey,"Ice Hockey, Men",Team,Bronze
+2014,CAN,Ice Hockey,"Ice Hockey, Women",Team,Gold
+2014,USA,Ice Hockey,"Ice Hockey, Women",Team,Silver
+2014,SUI,Ice Hockey,"Ice Hockey, Women",Team,Bronze
+2014,GER,Luge,"Singles, Men",Sliding,Gold
+2014,RUS,Luge,"Singles, Men",Sliding,Silver
+2014,ITA,Luge,"Singles, Men",Sliding,Bronze
+2014,GER,Luge,"Doubles, Open",Sliding,Gold
+2014,AUT,Luge,"Doubles, Open",Sliding,Silver
+2014,LAT,Luge,"Doubles, Open",Sliding,Bronze
+2014,GER,Luge,"Singles, Women",Sliding,Gold
+2014,GER,Luge,"Singles, Women",Sliding,Silver
+2014,USA,Luge,"Singles, Women",Sliding,Bronze
+2014,GER,Luge,"Team Relay, Mixed",Sliding,Gold
+2014,RUS,Luge,"Team Relay, Mixed",Sliding,Silver
+2014,LAT,Luge,"Team Relay, Mixed",Sliding,Bronze
+2014,GER,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Gold
+2014,JPN,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Silver
+2014,NOR,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Bronze
+2014,NOR,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Gold
+2014,NOR,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Silver
+2014,GER,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Bronze
+2014,NOR,Nordic Combined,"Team, Men",Nordic,Gold
+2014,GER,Nordic Combined,"Team, Men",Nordic,Silver
+2014,AUT,Nordic Combined,"Team, Men",Nordic,Bronze
+2014,RUS,Skeleton,"Skeleton, Men",Sliding,Gold
+2014,LAT,Skeleton,"Skeleton, Men",Sliding,Silver
+2014,USA,Skeleton,"Skeleton, Men",Sliding,Bronze
+2014,GBR,Skeleton,"Skeleton, Women",Sliding,Gold
+2014,USA,Skeleton,"Skeleton, Women",Sliding,Silver
+2014,RUS,Skeleton,"Skeleton, Women",Sliding,Bronze
+2014,POL,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Gold
+2014,SLO,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Silver
+2014,NOR,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Bronze
+2014,POL,Ski Jumping,"Large Hill, Individual, Men",Nordic,Gold
+2014,JPN,Ski Jumping,"Large Hill, Individual, Men",Nordic,Silver
+2014,SLO,Ski Jumping,"Large Hill, Individual, Men",Nordic,Bronze
+2014,GER,Ski Jumping,"Large Hill, Team, Men",Nordic,Gold
+2014,AUT,Ski Jumping,"Large Hill, Team, Men",Nordic,Silver
+2014,JPN,Ski Jumping,"Large Hill, Team, Men",Nordic,Bronze
+2014,GER,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Gold
+2014,AUT,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Silver
+2014,FRA,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Bronze
+2014,RUS,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Gold
+2014,SUI,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Silver
+2014,SLO,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Bronze
+2014,RUS,Snowboarding,"Parallel Slalom, Men",Alpine,Gold
+2014,SLO,Snowboarding,"Parallel Slalom, Men",Alpine,Silver
+2014,AUT,Snowboarding,"Parallel Slalom, Men",Alpine,Bronze
+2014,SUI,Snowboarding,"Halfpipe, Men",Alpine,Gold
+2014,JPN,Snowboarding,"Halfpipe, Men",Alpine,Silver
+2014,JPN,Snowboarding,"Halfpipe, Men",Alpine,Bronze
+2014,USA,Snowboarding,"Slopestyle, Men",Alpine,Gold
+2014,NOR,Snowboarding,"Slopestyle, Men",Alpine,Silver
+2014,CAN,Snowboarding,"Slopestyle, Men",Alpine,Bronze
+2014,FRA,Snowboarding,"Cross, Men1",Alpine,Gold
+2014,RUS,Snowboarding,"Cross, Men1",Alpine,Silver
+2014,USA,Snowboarding,"Cross, Men1",Alpine,Bronze
+2014,SUI,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Gold
+2014,JPN,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Silver
+2014,RUS,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Bronze
+2014,AUT,Snowboarding,"Parallel Slalom, Women",Alpine,Gold
+2014,GER,Snowboarding,"Parallel Slalom, Women",Alpine,Silver
+2014,GER,Snowboarding,"Parallel Slalom, Women",Alpine,Bronze
+2014,USA,Snowboarding,"Halfpipe, Women",Alpine,Gold
+2014,AUS,Snowboarding,"Halfpipe, Women",Alpine,Silver
+2014,USA,Snowboarding,"Halfpipe, Women",Alpine,Bronze
+2014,USA,Snowboarding,"Slopestyle, Women",Alpine,Gold
+2014,FIN,Snowboarding,"Slopestyle, Women",Alpine,Silver
+2014,GBR,Snowboarding,"Slopestyle, Women",Alpine,Bronze
+2014,CZE,Snowboarding,"Cross, Women",Alpine,Gold
+2014,CAN,Snowboarding,"Cross, Women",Alpine,Silver
+2014,FRA,Snowboarding,"Cross, Women",Alpine,Bronze
+2014,NED,Speed Skating,"500 metres, Men",Skating,Gold
+2014,NED,Speed Skating,"500 metres, Men",Skating,Silver
+2014,NED,Speed Skating,"500 metres, Men",Skating,Bronze
+2014,NED,Speed Skating,"1,000 metres, Men",Skating,Gold
+2014,CAN,Speed Skating,"1,000 metres, Men",Skating,Silver
+2014,NED,Speed Skating,"1,000 metres, Men",Skating,Bronze
+2014,POL,Speed Skating,"1,500 metres, Men",Skating,Gold
+2014,NED,Speed Skating,"1,500 metres, Men",Skating,Silver
+2014,CAN,Speed Skating,"1,500 metres, Men",Skating,Bronze
+2014,NED,Speed Skating,"5,000 metres, Men",Skating,Gold
+2014,NED,Speed Skating,"5,000 metres, Men",Skating,Silver
+2014,NED,Speed Skating,"5,000 metres, Men",Skating,Bronze
+2014,NED,Speed Skating,"10,000 metres, Men",Skating,Gold
+2014,NED,Speed Skating,"10,000 metres, Men",Skating,Silver
+2014,NED,Speed Skating,"10,000 metres, Men",Skating,Bronze
+2014,NED,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Gold
+2014,KOR,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Silver
+2014,POL,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Bronze
+2014,KOR,Speed Skating,"500 metres, Women",Skating,Gold
+2014,RUS,Speed Skating,"500 metres, Women",Skating,Silver
+2014,NED,Speed Skating,"500 metres, Women",Skating,Bronze
+2014,CHN,Speed Skating,"1,000 metres, Women",Skating,Gold
+2014,NED,Speed Skating,"1,000 metres, Women",Skating,Silver
+2014,NED,Speed Skating,"1,000 metres, Women",Skating,Bronze
+2014,NED,Speed Skating,"1,500 metres, Women",Skating,Gold
+2014,NED,Speed Skating,"1,500 metres, Women",Skating,Silver
+2014,NED,Speed Skating,"1,500 metres, Women",Skating,Bronze
+2014,NED,Speed Skating,"3,000 metres, Women",Skating,Gold
+2014,CZE,Speed Skating,"3,000 metres, Women",Skating,Silver
+2014,RUS,Speed Skating,"3,000 metres, Women",Skating,Bronze
+2014,CZE,Speed Skating,"5,000 metres, Women",Skating,Gold
+2014,NED,Speed Skating,"5,000 metres, Women",Skating,Silver
+2014,NED,Speed Skating,"5,000 metres, Women",Skating,Bronze
+2014,NED,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Gold
+2014,POL,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Silver
+2014,RUS,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Bronze
+2014,RUS,Short Track Speed Skating,"500 metres, Men",Skating,Gold
+2014,CHN,Short Track Speed Skating,"500 metres, Men",Skating,Silver
+2014,CAN,Short Track Speed Skating,"500 metres, Men",Skating,Bronze
+2014,RUS,Short Track Speed Skating,"1,000 metres, Men",Skating,Gold
+2014,RUS,Short Track Speed Skating,"1,000 metres, Men",Skating,Silver
+2014,NED,Short Track Speed Skating,"1,000 metres, Men",Skating,Bronze
+2014,CAN,Short Track Speed Skating,"1,500 metres, Men",Skating,Gold
+2014,CHN,Short Track Speed Skating,"1,500 metres, Men",Skating,Silver
+2014,RUS,Short Track Speed Skating,"1,500 metres, Men",Skating,Bronze
+2014,RUS,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Gold
+2014,USA,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Silver
+2014,CHN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Bronze
+2014,CHN,Short Track Speed Skating,"500 metres, Women",Skating,Gold
+2014,ITA,Short Track Speed Skating,"500 metres, Women",Skating,Silver
+2014,KOR,Short Track Speed Skating,"500 metres, Women",Skating,Bronze
+2014,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Gold
+2014,CHN,Short Track Speed Skating,"1,000 metres, Women",Skating,Silver
+2014,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Bronze
+2014,CHN,Short Track Speed Skating,"1,500 metres, Women",Skating,Gold
+2014,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Silver
+2014,ITA,Short Track Speed Skating,"1,500 metres, Women",Skating,Bronze
+2014,KOR,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Gold
+2014,CAN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Silver
+2014,ITA,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Bronze
+2018,AUT,Luge,"Singles, Men",Sliding,Gold
+2018,USA,Luge,"Singles, Men",Sliding,Silver
+2018,GER,Luge,"Singles, Men",Sliding,Bronze
+1994,SUI,Bobsleigh,"Two, Men",Sliding,Gold
+1994,SUI,Bobsleigh,"Two, Men",Sliding,Silver
+1994,ITA,Bobsleigh,"Two, Men",Sliding,Bronze
+1994,GER,Bobsleigh,"Four, Men",Sliding,Gold
+1994,SUI,Bobsleigh,"Four, Men",Sliding,Silver
+1994,GER,Bobsleigh,"Four, Men",Sliding,Bronze
+1998,ITA,Bobsleigh,"Two, Men",Sliding,Gold
+1998,CAN,Bobsleigh,"Two, Men",Sliding,Gold
+1998,GER,Bobsleigh,"Two, Men",Sliding,Bronze
+1998,GER,Bobsleigh,"Four, Men1",Sliding,Gold
+1998,SUI,Bobsleigh,"Four, Men1",Sliding,Silver
+1998,GBR,Bobsleigh,"Four, Men1",Sliding,Bronze
+1998,FRA,Bobsleigh,"Four, Men1",Sliding,Bronze
+2002,GER,Bobsleigh,"Two, Men",Sliding,Gold
+2002,SUI,Bobsleigh,"Two, Men",Sliding,Silver
+2002,SUI,Bobsleigh,"Two, Men",Sliding,Bronze
+2002,GER,Bobsleigh,"Four, Men",Sliding,Gold
+2002,USA,Bobsleigh,"Four, Men",Sliding,Silver
+2002,USA,Bobsleigh,"Four, Men",Sliding,Bronze
+2002,USA,Bobsleigh,"Two, Women",Sliding,Gold
+2002,GER,Bobsleigh,"Two, Women",Sliding,Silver
+2002,GER,Bobsleigh,"Two, Women",Sliding,Bronze
+2006,GER,Bobsleigh,"Two, Men",Sliding,Gold
+2006,CAN,Bobsleigh,"Two, Men",Sliding,Silver
+2006,SUI,Bobsleigh,"Two, Men",Sliding,Bronze
+2006,GER,Bobsleigh,"Four, Men",Sliding,Gold
+2006,RUS,Bobsleigh,"Four, Men",Sliding,Silver
+2006,SUI,Bobsleigh,"Four, Men",Sliding,Bronze
+2006,GER,Bobsleigh,"Two, Women",Sliding,Gold
+2006,USA,Bobsleigh,"Two, Women",Sliding,Silver
+2006,ITA,Bobsleigh,"Two, Women",Sliding,Bronze
+1994,KOR,Short Track Speed Skating,"500 metres, Men",Skating,Gold
+1994,ITA,Short Track Speed Skating,"500 metres, Men",Skating,Silver
+1994,GBR,Short Track Speed Skating,"500 metres, Men",Skating,Bronze
+1994,KOR,Short Track Speed Skating,"1,000 metres, Men",Skating,Gold
+1994,KOR,Short Track Speed Skating,"1,000 metres, Men",Skating,Silver
+1994,CAN,Short Track Speed Skating,"1,000 metres, Men",Skating,Bronze
+1994,ITA,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Gold
+1994,USA,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Silver
+1994,AUS,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Bronze
+1994,USA,Short Track Speed Skating,"500 metres, Women",Skating,Gold
+1994,CHN,Short Track Speed Skating,"500 metres, Women",Skating,Silver
+1994,USA,Short Track Speed Skating,"500 metres, Women",Skating,Bronze
+1994,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Gold
+1994,CAN,Short Track Speed Skating,"1,000 metres, Women",Skating,Silver
+1994,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Bronze
+1994,KOR,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Gold
+1994,CAN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Silver
+1994,USA,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Bronze
+1998,JPN,Short Track Speed Skating,"500 metres, Men",Skating,Gold
+1998,CHN,Short Track Speed Skating,"500 metres, Men",Skating,Silver
+1998,JPN,Short Track Speed Skating,"500 metres, Men",Skating,Bronze
+1998,KOR,Short Track Speed Skating,"1,000 metres, Men",Skating,Gold
+1998,CHN,Short Track Speed Skating,"1,000 metres, Men",Skating,Silver
+1998,CAN,Short Track Speed Skating,"1,000 metres, Men",Skating,Bronze
+1998,CAN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Gold
+1998,KOR,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Silver
+1998,CHN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Bronze
+1998,CAN,Short Track Speed Skating,"500 metres, Women",Skating,Gold
+1998,CHN,Short Track Speed Skating,"500 metres, Women",Skating,Silver
+1998,KOR,Short Track Speed Skating,"500 metres, Women",Skating,Bronze
+1998,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Gold
+1998,CHN,Short Track Speed Skating,"1,000 metres, Women",Skating,Silver
+1998,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Bronze
+1998,KOR,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Gold
+1998,CHN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Silver
+1998,CAN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Bronze
+2002,CAN,Short Track Speed Skating,"500 metres, Men",Skating,Gold
+2002,CAN,Short Track Speed Skating,"500 metres, Men",Skating,Silver
+2002,USA,Short Track Speed Skating,"500 metres, Men",Skating,Bronze
+2002,AUS,Short Track Speed Skating,"1,000 metres, Men",Skating,Gold
+2002,USA,Short Track Speed Skating,"1,000 metres, Men",Skating,Silver
+2002,CAN,Short Track Speed Skating,"1,000 metres, Men",Skating,Bronze
+2002,USA,Short Track Speed Skating,"1,500 metres, Men",Skating,Gold
+2002,CHN,Short Track Speed Skating,"1,500 metres, Men",Skating,Silver
+2002,CAN,Short Track Speed Skating,"1,500 metres, Men",Skating,Bronze
+2002,CAN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Gold
+2002,ITA,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Silver
+2002,CHN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Bronze
+2002,CHN,Short Track Speed Skating,"500 metres, Women",Skating,Gold
+2002,BUL,Short Track Speed Skating,"500 metres, Women",Skating,Silver
+2002,CHN,Short Track Speed Skating,"500 metres, Women",Skating,Bronze
+2002,CHN,Short Track Speed Skating,"1,000 metres, Women",Skating,Gold
+2002,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Silver
+2002,CHN,Short Track Speed Skating,"1,000 metres, Women",Skating,Bronze
+2002,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Gold
+2002,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Silver
+2002,BUL,Short Track Speed Skating,"1,500 metres, Women",Skating,Bronze
+2002,KOR,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Gold
+2002,CHN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Silver
+2002,CAN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Bronze
+2006,USA,Short Track Speed Skating,"500 metres, Men",Skating,Gold
+2006,CAN,Short Track Speed Skating,"500 metres, Men",Skating,Silver
+2006,KOR,Short Track Speed Skating,"500 metres, Men",Skating,Bronze
+2006,KOR,Short Track Speed Skating,"1,000 metres, Men",Skating,Gold
+2006,KOR,Short Track Speed Skating,"1,000 metres, Men",Skating,Silver
+2006,USA,Short Track Speed Skating,"1,000 metres, Men",Skating,Bronze
+2006,KOR,Short Track Speed Skating,"1,500 metres, Men",Skating,Gold
+2006,KOR,Short Track Speed Skating,"1,500 metres, Men",Skating,Silver
+2006,CHN,Short Track Speed Skating,"1,500 metres, Men",Skating,Bronze
+2006,KOR,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Gold
+2006,CAN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Silver
+2006,USA,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Bronze
+2006,CHN,Short Track Speed Skating,"500 metres, Women",Skating,Gold
+2006,BUL,Short Track Speed Skating,"500 metres, Women",Skating,Silver
+2006,CAN,Short Track Speed Skating,"500 metres, Women",Skating,Bronze
+2018,NOR,Alpine Skiing,"Downhill, Men1",Alpine,Gold
+2018,NOR,Alpine Skiing,"Downhill, Men1",Alpine,Silver
+2018,SUI,Alpine Skiing,"Downhill, Men1",Alpine,Bronze
+2018,AUT,Alpine Skiing,"Super G, Men1",Alpine,Gold
+2018,SUI,Alpine Skiing,"Super G, Men1",Alpine,Silver
+2018,NOR,Alpine Skiing,"Super G, Men1",Alpine,Bronze
+2018,AUT,Alpine Skiing,"Giant Slalom, Men",Alpine,Gold
+2018,NOR,Alpine Skiing,"Giant Slalom, Men",Alpine,Silver
+2018,FRA,Alpine Skiing,"Giant Slalom, Men",Alpine,Bronze
+2018,SWE,Alpine Skiing,"Slalom, Men",Alpine,Gold
+2018,SUI,Alpine Skiing,"Slalom, Men",Alpine,Silver
+2018,AUT,Alpine Skiing,"Slalom, Men",Alpine,Bronze
+2018,AUT,Alpine Skiing,"Combined, Men",Alpine,Gold
+2018,FRA,Alpine Skiing,"Combined, Men",Alpine,Silver
+2018,FRA,Alpine Skiing,"Combined, Men",Alpine,Bronze
+2018,ITA,Alpine Skiing,"Downhill, Women",Alpine,Gold
+2018,NOR,Alpine Skiing,"Downhill, Women",Alpine,Silver
+2018,USA,Alpine Skiing,"Downhill, Women",Alpine,Bronze
+2018,CZE,Alpine Skiing,"Super G, Women",Alpine,Gold
+2018,AUT,Alpine Skiing,"Super G, Women",Alpine,Silver
+2018,LIE,Alpine Skiing,"Super G, Women",Alpine,Bronze
+2018,USA,Alpine Skiing,"Giant Slalom, Women1",Alpine,Gold
+2018,NOR,Alpine Skiing,"Giant Slalom, Women1",Alpine,Silver
+2018,ITA,Alpine Skiing,"Giant Slalom, Women1",Alpine,Bronze
+2018,SWE,Alpine Skiing,"Slalom, Women1",Alpine,Gold
+2018,SUI,Alpine Skiing,"Slalom, Women1",Alpine,Silver
+2018,AUT,Alpine Skiing,"Slalom, Women1",Alpine,Bronze
+2018,SUI,Alpine Skiing,"Combined, Women",Alpine,Gold
+2018,USA,Alpine Skiing,"Combined, Women",Alpine,Silver
+2018,SUI,Alpine Skiing,"Combined, Women",Alpine,Bronze
+2018,SUI,Alpine Skiing,"Team, Mixed",Alpine,Gold
+2018,AUT,Alpine Skiing,"Team, Mixed",Alpine,Silver
+2018,NOR,Alpine Skiing,"Team, Mixed",Alpine,Bronze
+2018,GER,Biathlon,"10 kilometres Sprint, Men",Nordic,Gold
+2018,CZE,Biathlon,"10 kilometres Sprint, Men",Nordic,Silver
+2018,ITA,Biathlon,"10 kilometres Sprint, Men",Nordic,Bronze
+2018,FRA,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Gold
+2018,SWE,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Silver
+2018,GER,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Bronze
+2018,FRA,Biathlon,"15 kilometres Mass Start, Men",Nordic,Gold
+2018,GER,Biathlon,"15 kilometres Mass Start, Men",Nordic,Silver
+2018,NOR,Biathlon,"15 kilometres Mass Start, Men",Nordic,Bronze
+2018,NOR,Biathlon,"20 kilometres, Men",Nordic,Gold
+2018,SLO,Biathlon,"20 kilometres, Men",Nordic,Silver
+2018,AUT,Biathlon,"20 kilometres, Men",Nordic,Bronze
+2018,SWE,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Gold
+2018,NOR,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Silver
+2018,GER,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Bronze
+2018,GER,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Gold
+2018,NOR,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Silver
+2018,CZE,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Bronze
+2018,GER,Biathlon,"10 kilometres Pursuit, Women",Nordic,Gold
+2018,SVK,Biathlon,"10 kilometres Pursuit, Women",Nordic,Silver
+2018,FRA,Biathlon,"10 kilometres Pursuit, Women",Nordic,Bronze
+2018,SVK,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Gold
+2018,BLR,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Silver
+2018,NOR,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Bronze
+2018,SWE,Biathlon,"15 kilometres, Women",Nordic,Gold
+2018,SVK,Biathlon,"15 kilometres, Women",Nordic,Silver
+2018,GER,Biathlon,"15 kilometres, Women",Nordic,Bronze
+2018,BLR,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Gold
+2018,SWE,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Silver
+2018,FRA,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Bronze
+2018,FRA,Biathlon,"2 × 6 kilometres and 2 × 7.5 kilometres Relay, Mixed",Nordic,Gold
+2018,NOR,Biathlon,"2 × 6 kilometres and 2 × 7.5 kilometres Relay, Mixed",Nordic,Silver
+2018,ITA,Biathlon,"2 × 6 kilometres and 2 × 7.5 kilometres Relay, Mixed",Nordic,Bronze
+2018,CAN,Bobsleigh,"Two, Men",Sliding,Gold
+2018,GER,Bobsleigh,"Two, Men",Sliding,Gold
+2018,LAT,Bobsleigh,"Two, Men",Sliding,Bronze
+2018,GER,Bobsleigh,"Four, Open",Sliding,Gold
+2018,GER,Bobsleigh,"Four, Open",Sliding,Silver
+2018,KOR,Bobsleigh,"Four, Open",Sliding,Silver
+2018,GER,Bobsleigh,"Two, Women",Sliding,Gold
+2018,USA,Bobsleigh,"Two, Women",Sliding,Silver
+2018,CAN,Bobsleigh,"Two, Women",Sliding,Bronze
+2018,NOR,Cross Country Skiing,"Sprint (Classical), Men",Nordic,Gold
+2018,ITA,Cross Country Skiing,"Sprint (Classical), Men",Nordic,Silver
+2018,RUS,Cross Country Skiing,"Sprint (Classical), Men",Nordic,Bronze
+2018,SUI,Cross Country Skiing,"15 kilometres (Freestyle), Men",Nordic,Gold
+2018,NOR,Cross Country Skiing,"15 kilometres (Freestyle), Men",Nordic,Silver
+2018,RUS,Cross Country Skiing,"15 kilometres (Freestyle), Men",Nordic,Bronze
+2018,FIN,Cross Country Skiing,"50 kilometres (Mass Start, Classical), Men",Nordic,Gold
+2018,RUS,Cross Country Skiing,"50 kilometres (Mass Start, Classical), Men",Nordic,Silver
+2018,RUS,Cross Country Skiing,"50 kilometres (Mass Start, Classical), Men",Nordic,Bronze
+2018,NOR,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Gold
+2018,NOR,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Silver
+2018,NOR,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Bronze
+2018,NOR,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Gold
+2018,RUS,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Silver
+2018,FRA,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Bronze
+2018,NOR,Cross Country Skiing,"Team Sprint (Freestyle), Men",Nordic,Gold
+2018,RUS,Cross Country Skiing,"Team Sprint (Freestyle), Men",Nordic,Silver
+2018,FRA,Cross Country Skiing,"Team Sprint (Freestyle), Men",Nordic,Bronze
+2018,SWE,Cross Country Skiing,"Sprint (Classical), Women",Nordic,Gold
+2018,NOR,Cross Country Skiing,"Sprint (Classical), Women",Nordic,Silver
+2018,RUS,Cross Country Skiing,"Sprint (Classical), Women",Nordic,Bronze
+2018,NOR,Cross Country Skiing,"10 kilometres (Freestyle), Women",Nordic,Gold
+2018,SWE,Cross Country Skiing,"10 kilometres (Freestyle), Women",Nordic,Silver
+2018,NOR,Cross Country Skiing,"10 kilometres (Freestyle), Women",Nordic,Bronze
+2018,FIN,Cross Country Skiing,"10 kilometres (Freestyle), Women",Nordic,Bronze
+2018,NOR,Cross Country Skiing,"30 kilometres (Mass Start, Classical), Women",Nordic,Gold
+2018,FIN,Cross Country Skiing,"30 kilometres (Mass Start, Classical), Women",Nordic,Silver
+2018,SWE,Cross Country Skiing,"30 kilometres (Mass Start, Classical), Women",Nordic,Bronze
+2018,SWE,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Gold
+2018,NOR,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Silver
+2018,FIN,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Bronze
+2018,NOR,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Gold
+2018,SWE,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Silver
+2018,RUS,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Bronze
+2018,USA,Cross Country Skiing,"Team Sprint (Freestyle), Women",Nordic,Gold
+2018,SWE,Cross Country Skiing,"Team Sprint (Freestyle), Women",Nordic,Silver
+2018,NOR,Cross Country Skiing,"Team Sprint (Freestyle), Women",Nordic,Bronze
+2018,USA,Curling,"Curling, Men",Team,Gold
+2018,SWE,Curling,"Curling, Men",Team,Silver
+2018,SUI,Curling,"Curling, Men",Team,Bronze
+2018,SWE,Curling,"Curling, Women",Team,Gold
+2018,KOR,Curling,"Curling, Women",Team,Silver
+2018,JPN,Curling,"Curling, Women",Team,Bronze
+2018,CAN,Curling,"Doubles, Mixed",Team,Gold
+2018,SUI,Curling,"Doubles, Mixed",Team,Silver
+2018,NOR,Curling,"Doubles, Mixed",Team,Bronze
+2018,CAN,Freestyle Skiing,"Moguls, Men",Alpine,Gold
+2018,AUS,Freestyle Skiing,"Moguls, Men",Alpine,Silver
+2018,JPN,Freestyle Skiing,"Moguls, Men",Alpine,Bronze
+2018,UKR,Freestyle Skiing,"Aerials, Men",Alpine,Gold
+2018,CHN,Freestyle Skiing,"Aerials, Men",Alpine,Silver
+2018,RUS,Freestyle Skiing,"Aerials, Men",Alpine,Bronze
+2018,USA,Freestyle Skiing,"Halfpipe, Men",Alpine,Gold
+2018,USA,Freestyle Skiing,"Halfpipe, Men",Alpine,Silver
+2018,NZL,Freestyle Skiing,"Halfpipe, Men",Alpine,Bronze
+2018,NOR,Freestyle Skiing,"Slopestyle, Men",Alpine,Gold
+2018,USA,Freestyle Skiing,"Slopestyle, Men",Alpine,Silver
+2018,CAN,Freestyle Skiing,"Slopestyle, Men",Alpine,Bronze
+2018,CAN,Freestyle Skiing,"Ski Cross, Men",Alpine,Gold
+2018,SUI,Freestyle Skiing,"Ski Cross, Men",Alpine,Silver
+2018,RUS,Freestyle Skiing,"Ski Cross, Men",Alpine,Bronze
+2018,FRA,Freestyle Skiing,"Moguls, Women",Alpine,Gold
+2018,CAN,Freestyle Skiing,"Moguls, Women",Alpine,Silver
+2018,KAZ,Freestyle Skiing,"Moguls, Women",Alpine,Bronze
+2018,BLR,Freestyle Skiing,"Aerials, Women",Alpine,Gold
+2018,CHN,Freestyle Skiing,"Aerials, Women",Alpine,Silver
+2018,CHN,Freestyle Skiing,"Aerials, Women",Alpine,Bronze
+2018,CAN,Freestyle Skiing,"Halfpipe, Women",Alpine,Gold
+2018,FRA,Freestyle Skiing,"Halfpipe, Women",Alpine,Silver
+2018,USA,Freestyle Skiing,"Halfpipe, Women",Alpine,Bronze
+2018,SUI,Freestyle Skiing,"Slopestyle, Women",Alpine,Gold
+2018,SUI,Freestyle Skiing,"Slopestyle, Women",Alpine,Silver
+2018,GBR,Freestyle Skiing,"Slopestyle, Women",Alpine,Bronze
+2018,CAN,Freestyle Skiing,"Ski Cross, Women",Alpine,Gold
+2018,CAN,Freestyle Skiing,"Ski Cross, Women",Alpine,Silver
+2018,SUI,Freestyle Skiing,"Ski Cross, Women",Alpine,Bronze
+2018,JPN,Figure Skating,"Singles, Men",Skating,Gold
+2018,JPN,Figure Skating,"Singles, Men",Skating,Silver
+2018,ESP,Figure Skating,"Singles, Men",Skating,Bronze
+2018,RUS,Figure Skating,"Singles, Women",Skating,Gold
+2018,RUS,Figure Skating,"Singles, Women",Skating,Silver
+2018,CAN,Figure Skating,"Singles, Women",Skating,Bronze
+2018,GER,Figure Skating,"Pairs, Mixed",Skating,Gold
+2018,CHN,Figure Skating,"Pairs, Mixed",Skating,Silver
+2018,CAN,Figure Skating,"Pairs, Mixed",Skating,Bronze
+2018,CAN,Figure Skating,"Ice Dancing, Mixed",Skating,Gold
+2018,FRA,Figure Skating,"Ice Dancing, Mixed",Skating,Silver
+2018,USA,Figure Skating,"Ice Dancing, Mixed",Skating,Bronze
+2018,CAN,Figure Skating,"Team, Mixed",Skating,Gold
+2018,RUS,Figure Skating,"Team, Mixed",Skating,Silver
+2018,USA,Figure Skating,"Team, Mixed",Skating,Bronze
+2018,RUS,Ice Hockey,"Ice Hockey, Men",Team,Gold
+2018,GER,Ice Hockey,"Ice Hockey, Men",Team,Silver
+2018,CAN,Ice Hockey,"Ice Hockey, Men",Team,Bronze
+2018,USA,Ice Hockey,"Ice Hockey, Women",Team,Gold
+2018,CAN,Ice Hockey,"Ice Hockey, Women",Team,Silver
+2018,FIN,Ice Hockey,"Ice Hockey, Women",Team,Bronze
+2018,GER,Luge,"Doubles, Open",Sliding,Gold
+2018,AUT,Luge,"Doubles, Open",Sliding,Silver
+2018,GER,Luge,"Doubles, Open",Sliding,Bronze
+2018,GER,Luge,"Singles, Women",Sliding,Gold
+2018,GER,Luge,"Singles, Women",Sliding,Silver
+2018,CAN,Luge,"Singles, Women",Sliding,Bronze
+2018,GER,Luge,"Team Relay, Mixed",Sliding,Gold
+2018,CAN,Luge,"Team Relay, Mixed",Sliding,Silver
+2018,AUT,Luge,"Team Relay, Mixed",Sliding,Bronze
+2018,GER,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Gold
+2018,JPN,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Silver
+2018,AUT,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Bronze
+2018,GER,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Gold
+2018,GER,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Silver
+2018,GER,Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic,Bronze
+2018,GER,Nordic Combined,"Team, Men",Nordic,Gold
+2018,NOR,Nordic Combined,"Team, Men",Nordic,Silver
+2018,AUT,Nordic Combined,"Team, Men",Nordic,Bronze
+2018,KOR,Skeleton,"Skeleton, Men",Sliding,Gold
+2018,RUS,Skeleton,"Skeleton, Men",Sliding,Silver
+2018,GBR,Skeleton,"Skeleton, Men",Sliding,Bronze
+2018,GBR,Skeleton,"Skeleton, Women",Sliding,Gold
+2018,GER,Skeleton,"Skeleton, Women",Sliding,Silver
+2018,GBR,Skeleton,"Skeleton, Women",Sliding,Bronze
+2018,GER,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Gold
+2018,NOR,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Silver
+2018,NOR,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Bronze
+2018,POL,Ski Jumping,"Large Hill, Individual, Men",Nordic,Gold
+2018,GER,Ski Jumping,"Large Hill, Individual, Men",Nordic,Silver
+2018,NOR,Ski Jumping,"Large Hill, Individual, Men",Nordic,Bronze
+2018,NOR,Ski Jumping,"Large Hill, Team, Men",Nordic,Gold
+2018,GER,Ski Jumping,"Large Hill, Team, Men",Nordic,Silver
+2018,POL,Ski Jumping,"Large Hill, Team, Men",Nordic,Bronze
+2018,NOR,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Gold
+2018,GER,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Silver
+2018,JPN,Ski Jumping,"Normal Hill, Individual, Women",Nordic,Bronze
+2018,SUI,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Gold
+2018,KOR,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Silver
+2018,SLO,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Bronze
+2018,USA,Snowboarding,"Halfpipe, Men",Alpine,Gold
+2018,JPN,Snowboarding,"Halfpipe, Men",Alpine,Silver
+2018,AUS,Snowboarding,"Halfpipe, Men",Alpine,Bronze
+2018,CAN,Snowboarding,"Big Air, Men",Alpine,Gold
+2018,USA,Snowboarding,"Big Air, Men",Alpine,Silver
+2018,GBR,Snowboarding,"Big Air, Men",Alpine,Bronze
+2018,USA,Snowboarding,"Slopestyle, Men",Alpine,Gold
+2018,CAN,Snowboarding,"Slopestyle, Men",Alpine,Silver
+2018,CAN,Snowboarding,"Slopestyle, Men",Alpine,Bronze
+2018,FRA,Snowboarding,"Cross, Men",Alpine,Gold
+2018,AUS,Snowboarding,"Cross, Men",Alpine,Silver
+2018,ESP,Snowboarding,"Cross, Men",Alpine,Bronze
+2018,CZE,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Gold
+2018,GER,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Silver
+2018,GER,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Bronze
+2018,USA,Snowboarding,"Halfpipe, Women",Alpine,Gold
+2018,CHN,Snowboarding,"Halfpipe, Women",Alpine,Silver
+2018,USA,Snowboarding,"Halfpipe, Women",Alpine,Bronze
+2018,AUT,Snowboarding,"Big Air, Women",Alpine,Gold
+2018,USA,Snowboarding,"Big Air, Women",Alpine,Silver
+2018,NZL,Snowboarding,"Big Air, Women",Alpine,Bronze
+2018,USA,Snowboarding,"Slopestyle, Women",Alpine,Gold
+2018,CAN,Snowboarding,"Slopestyle, Women",Alpine,Silver
+2018,FIN,Snowboarding,"Slopestyle, Women",Alpine,Bronze
+2018,ITA,Snowboarding,"Cross, Women",Alpine,Gold
+2018,FRA,Snowboarding,"Cross, Women",Alpine,Silver
+2018,CZE,Snowboarding,"Cross, Women",Alpine,Bronze
+2018,NOR,Speed Skating,"500 metres, Men",Skating,Gold
+2018,KOR,Speed Skating,"500 metres, Men",Skating,Silver
+2018,CHN,Speed Skating,"500 metres, Men",Skating,Bronze
+2018,NED,Speed Skating,"1,000 metres, Men",Skating,Gold
+2018,NOR,Speed Skating,"1,000 metres, Men",Skating,Silver
+2018,KOR,Speed Skating,"1,000 metres, Men",Skating,Bronze
+2018,NED,Speed Skating,"1,500 metres, Men",Skating,Gold
+2018,NED,Speed Skating,"1,500 metres, Men",Skating,Silver
+2018,KOR,Speed Skating,"1,500 metres, Men",Skating,Bronze
+2018,NED,Speed Skating,"5,000 metres, Men",Skating,Gold
+2018,CAN,Speed Skating,"5,000 metres, Men",Skating,Silver
+2018,NOR,Speed Skating,"5,000 metres, Men",Skating,Bronze
+2018,CAN,Speed Skating,"10,000 metres, Men",Skating,Gold
+2018,NED,Speed Skating,"10,000 metres, Men",Skating,Silver
+2018,ITA,Speed Skating,"10,000 metres, Men",Skating,Bronze
+2018,NOR,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Gold
+2018,KOR,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Silver
+2018,NED,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Bronze
+2018,KOR,Speed Skating,"Mass Start, Men",Skating,Gold
+2018,BEL,Speed Skating,"Mass Start, Men",Skating,Silver
+2018,NED,Speed Skating,"Mass Start, Men",Skating,Bronze
+2018,JPN,Speed Skating,"500 metres, Women",Skating,Gold
+2018,KOR,Speed Skating,"500 metres, Women",Skating,Silver
+2018,CZE,Speed Skating,"500 metres, Women",Skating,Bronze
+2018,NED,Speed Skating,"1,000 metres, Women",Skating,Gold
+2018,JPN,Speed Skating,"1,000 metres, Women",Skating,Silver
+2018,JPN,Speed Skating,"1,000 metres, Women",Skating,Bronze
+2018,NED,Speed Skating,"1,500 metres, Women",Skating,Gold
+2018,JPN,Speed Skating,"1,500 metres, Women",Skating,Silver
+2018,NED,Speed Skating,"1,500 metres, Women",Skating,Bronze
+2018,NED,Speed Skating,"3,000 metres, Women",Skating,Gold
+2018,NED,Speed Skating,"3,000 metres, Women",Skating,Silver
+2018,NED,Speed Skating,"3,000 metres, Women",Skating,Bronze
+2018,NED,Speed Skating,"5,000 metres, Women",Skating,Gold
+2018,CZE,Speed Skating,"5,000 metres, Women",Skating,Silver
+2018,RUS,Speed Skating,"5,000 metres, Women",Skating,Bronze
+2018,JPN,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Gold
+2018,NED,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Silver
+2018,USA,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Bronze
+2018,JPN,Speed Skating,"Mass Start, Women",Skating,Gold
+2018,KOR,Speed Skating,"Mass Start, Women",Skating,Silver
+2018,NED,Speed Skating,"Mass Start, Women",Skating,Bronze
+2018,CHN,Short Track Speed Skating,"500 metres, Men",Skating,Gold
+2018,KOR,Short Track Speed Skating,"500 metres, Men",Skating,Silver
+2018,KOR,Short Track Speed Skating,"500 metres, Men",Skating,Bronze
+2018,CAN,Short Track Speed Skating,"1,000 metres, Men",Skating,Gold
+2018,USA,Short Track Speed Skating,"1,000 metres, Men",Skating,Silver
+2018,KOR,Short Track Speed Skating,"1,000 metres, Men",Skating,Bronze
+2018,KOR,Short Track Speed Skating,"1,500 metres, Men",Skating,Gold
+2018,NED,Short Track Speed Skating,"1,500 metres, Men",Skating,Silver
+2018,RUS,Short Track Speed Skating,"1,500 metres, Men",Skating,Bronze
+2018,HUN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Gold
+2018,CHN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Silver
+2018,CAN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Bronze
+2018,ITA,Short Track Speed Skating,"500 metres, Women",Skating,Gold
+2018,NED,Short Track Speed Skating,"500 metres, Women",Skating,Silver
+2018,CAN,Short Track Speed Skating,"500 metres, Women",Skating,Bronze
+2018,NED,Short Track Speed Skating,"1,000 metres, Women",Skating,Gold
+2018,CAN,Short Track Speed Skating,"1,000 metres, Women",Skating,Silver
+2018,ITA,Short Track Speed Skating,"1,000 metres, Women",Skating,Bronze
+2018,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Gold
+2018,CHN,Short Track Speed Skating,"1,500 metres, Women",Skating,Silver
+2018,CAN,Short Track Speed Skating,"1,500 metres, Women",Skating,Bronze
+2018,KOR,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Gold
+2018,ITA,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Silver
+2018,NED,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Bronze
+2006,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Gold
+2006,CHN,Short Track Speed Skating,"1,000 metres, Women",Skating,Silver
+2006,CHN,Short Track Speed Skating,"1,000 metres, Women",Skating,Bronze
+2010,FRA,Biathlon,"10 kilometres Sprint, Men",Nordic,Gold
+2010,NOR,Biathlon,"10 kilometres Sprint, Men",Nordic,Silver
+2010,CRO,Biathlon,"10 kilometres Sprint, Men",Nordic,Bronze
+2010,NOR,Biathlon,"20 kilometres, Men",Nordic,Gold
+2010,BLR,Biathlon,"20 kilometres, Men",Nordic,Silver
+2010,NOR,Biathlon,"20 kilometres, Men",Nordic,Silver
+2010,SWE,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Gold
+2010,AUT,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Silver
+2010,FRA,Biathlon,"12.5 kilometres Pursuit, Men",Nordic,Bronze
+2010,FRA,Biathlon,"15 kilometres Mass Start, Men",Nordic,Gold
+2010,SVK,Biathlon,"15 kilometres Mass Start, Men",Nordic,Silver
+2010,AUT,Biathlon,"15 kilometres Mass Start, Men",Nordic,Bronze
+2010,NOR,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Gold
+2010,AUT,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Silver
+2010,SWE,Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic,Bronze
+2010,SVK,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Gold
+2010,GER,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Silver
+2010,FRA,Biathlon,"7.5 kilometres Sprint, Women",Nordic,Bronze
+2010,NOR,Biathlon,"15 kilometres, Women",Nordic,Gold
+2010,KAZ,Biathlon,"15 kilometres, Women",Nordic,Silver
+2010,BLR,Biathlon,"15 kilometres, Women",Nordic,Bronze
+2010,GER,Biathlon,"10 kilometres Pursuit, Women",Nordic,Gold
+2010,SVK,Biathlon,"10 kilometres Pursuit, Women",Nordic,Silver
+2010,FRA,Biathlon,"10 kilometres Pursuit, Women",Nordic,Bronze
+2010,GER,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Gold
+2010,RUS,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Silver
+2010,GER,Biathlon,"12.5 kilometres Mass Start, Women",Nordic,Bronze
+2010,RUS,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Gold
+2010,FRA,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Silver
+2010,GER,Biathlon,"4 × 6 kilometres Relay, Women",Nordic,Bronze
+2010,SUI,Cross Country Skiing,"15 kilometres (Freestyle), Men",Nordic,Gold
+2010,ITA,Cross Country Skiing,"15 kilometres (Freestyle), Men",Nordic,Silver
+2010,CZE,Cross Country Skiing,"15 kilometres (Freestyle), Men",Nordic,Bronze
+2010,SWE,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Gold
+2010,GER,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Silver
+2010,SWE,Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic,Bronze
+2010,NOR,Cross Country Skiing,"50 kilometres (Mass Start, Classical), Men",Nordic,Gold
+2010,GER,Cross Country Skiing,"50 kilometres (Mass Start, Classical), Men",Nordic,Silver
+2010,SWE,Cross Country Skiing,"50 kilometres (Mass Start, Classical), Men",Nordic,Bronze
+2010,RUS,Cross Country Skiing,"Sprint (Classical), Men",Nordic,Gold
+2010,RUS,Cross Country Skiing,"Sprint (Classical), Men",Nordic,Silver
+2010,NOR,Cross Country Skiing,"Sprint (Classical), Men",Nordic,Bronze
+2010,SWE,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Gold
+2010,NOR,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Silver
+2010,CZE,Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic,Bronze
+2010,NOR,Cross Country Skiing,"Team Sprint (Freestyle), Men",Nordic,Gold
+2010,GER,Cross Country Skiing,"Team Sprint (Freestyle), Men",Nordic,Silver
+2010,RUS,Cross Country Skiing,"Team Sprint (Freestyle), Men",Nordic,Bronze
+2010,SWE,Cross Country Skiing,"10 kilometres (Freestyle), Women",Nordic,Gold
+2010,EST,Cross Country Skiing,"10 kilometres (Freestyle), Women",Nordic,Silver
+2010,NOR,Cross Country Skiing,"10 kilometres (Freestyle), Women",Nordic,Bronze
+2010,NOR,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Gold
+2010,SWE,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Silver
+2010,POL,Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic,Bronze
+2010,POL,Cross Country Skiing,"30 kilometres (Mass Start, Classical), Women",Nordic,Gold
+2010,NOR,Cross Country Skiing,"30 kilometres (Mass Start, Classical), Women",Nordic,Silver
+2010,FIN,Cross Country Skiing,"30 kilometres (Mass Start, Classical), Women",Nordic,Bronze
+2010,NOR,Cross Country Skiing,"Sprint (Classical), Women",Nordic,Gold
+2010,POL,Cross Country Skiing,"Sprint (Classical), Women",Nordic,Silver
+2010,SLO,Cross Country Skiing,"Sprint (Classical), Women",Nordic,Bronze
+2010,NOR,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Gold
+2010,GER,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Silver
+2010,FIN,Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic,Bronze
+2010,GER,Cross Country Skiing,"Team Sprint (Freestyle), Women",Nordic,Gold
+2010,SWE,Cross Country Skiing,"Team Sprint (Freestyle), Women",Nordic,Silver
+2010,RUS,Cross Country Skiing,"Team Sprint (Freestyle), Women",Nordic,Bronze
+2010,FRA,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Gold
+2010,USA,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Silver
+2010,ITA,Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic,Bronze
+2010,USA,Nordic Combined,"Large Hill / 10 km, Individual, Men1",Nordic,Gold
+2010,USA,Nordic Combined,"Large Hill / 10 km, Individual, Men1",Nordic,Silver
+2010,AUT,Nordic Combined,"Large Hill / 10 km, Individual, Men1",Nordic,Bronze
+2010,AUT,Nordic Combined,"Team, Men",Nordic,Gold
+2010,USA,Nordic Combined,"Team, Men",Nordic,Silver
+2010,GER,Nordic Combined,"Team, Men",Nordic,Bronze
+2010,SUI,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Gold
+2010,POL,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Silver
+2010,AUT,Ski Jumping,"Normal Hill, Individual, Men",Nordic,Bronze
+2010,SUI,Ski Jumping,"Large Hill, Individual, Men",Nordic,Gold
+2010,POL,Ski Jumping,"Large Hill, Individual, Men",Nordic,Silver
+2010,AUT,Ski Jumping,"Large Hill, Individual, Men",Nordic,Bronze
+2010,AUT,Ski Jumping,"Large Hill, Team, Men",Nordic,Gold
+2010,GER,Ski Jumping,"Large Hill, Team, Men",Nordic,Silver
+2010,NOR,Ski Jumping,"Large Hill, Team, Men",Nordic,Bronze
+2010,CAN,Short Track Speed Skating,"500 metres, Men",Skating,Gold
+2010,KOR,Short Track Speed Skating,"500 metres, Men",Skating,Silver
+2010,CAN,Short Track Speed Skating,"500 metres, Men",Skating,Bronze
+2010,KOR,Short Track Speed Skating,"1,000 metres, Men",Skating,Gold
+2010,KOR,Short Track Speed Skating,"1,000 metres, Men",Skating,Silver
+2010,USA,Short Track Speed Skating,"1,000 metres, Men",Skating,Bronze
+2010,KOR,Short Track Speed Skating,"1,500 metres, Men",Skating,Gold
+2010,USA,Short Track Speed Skating,"1,500 metres, Men",Skating,Silver
+2010,USA,Short Track Speed Skating,"1,500 metres, Men",Skating,Bronze
+2010,CAN,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Gold
+2010,KOR,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Silver
+2010,USA,Short Track Speed Skating,"5,000 metres Relay, Men",Skating,Bronze
+2010,CHN,Short Track Speed Skating,"500 metres, Women",Skating,Gold
+2010,CAN,Short Track Speed Skating,"500 metres, Women",Skating,Silver
+2010,ITA,Short Track Speed Skating,"500 metres, Women",Skating,Bronze
+2010,CHN,Short Track Speed Skating,"1,000 metres, Women",Skating,Gold
+2010,USA,Short Track Speed Skating,"1,000 metres, Women",Skating,Silver
+2010,KOR,Short Track Speed Skating,"1,000 metres, Women",Skating,Bronze
+2010,CHN,Short Track Speed Skating,"1,500 metres, Women",Skating,Gold
+2010,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Silver
+2010,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Bronze
+2010,CHN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Gold
+2010,CAN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Silver
+2010,USA,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Bronze
+2010,CAN,Ice Hockey,"Ice Hockey, Men",Team,Gold
+2010,USA,Ice Hockey,"Ice Hockey, Men",Team,Silver
+2010,FIN,Ice Hockey,"Ice Hockey, Men",Team,Bronze
+2010,CAN,Ice Hockey,"Ice Hockey, Women",Team,Gold
+2010,USA,Ice Hockey,"Ice Hockey, Women",Team,Silver
+2010,FIN,Ice Hockey,"Ice Hockey, Women",Team,Bronze
+2010,CAN,Curling,"Curling, Men",Team,Gold
+2010,NOR,Curling,"Curling, Men",Team,Silver
+2010,SUI,Curling,"Curling, Men",Team,Bronze
+2010,SWE,Curling,"Curling, Women",Team,Gold
+2010,CAN,Curling,"Curling, Women",Team,Silver
+2010,CHN,Curling,"Curling, Women",Team,Bronze
+2010,GER,Luge,"Singles, Men",Sliding,Gold
+2010,GER,Luge,"Singles, Men",Sliding,Silver
+2010,ITA,Luge,"Singles, Men",Sliding,Bronze
+2010,AUT,Luge,"Doubles, Open",Sliding,Gold
+2010,LAT,Luge,"Doubles, Open",Sliding,Silver
+2010,GER,Luge,"Doubles, Open",Sliding,Bronze
+2010,GER,Luge,"Singles, Women",Sliding,Gold
+2010,AUT,Luge,"Singles, Women",Sliding,Silver
+2010,GER,Luge,"Singles, Women",Sliding,Bronze
+2010,GER,Bobsleigh,"Two, Men",Sliding,Gold
+2010,GER,Bobsleigh,"Two, Men",Sliding,Silver
+2010,RUS,Bobsleigh,"Two, Men",Sliding,Bronze
+2010,USA,Bobsleigh,"Four, Men",Sliding,Gold
+2010,GER,Bobsleigh,"Four, Men",Sliding,Silver
+2010,CAN,Bobsleigh,"Four, Men",Sliding,Bronze
+2010,CAN,Bobsleigh,"Two, Women",Sliding,Gold
+2010,CAN,Bobsleigh,"Two, Women",Sliding,Silver
+2010,USA,Bobsleigh,"Two, Women",Sliding,Bronze
+2010,USA,Figure Skating,"Singles, Men",Skating,Gold
+2010,RUS,Figure Skating,"Singles, Men",Skating,Silver
+2010,JPN,Figure Skating,"Singles, Men",Skating,Bronze
+2010,KOR,Figure Skating,"Singles, Women",Skating,Gold
+2010,JPN,Figure Skating,"Singles, Women",Skating,Silver
+2010,CAN,Figure Skating,"Singles, Women",Skating,Bronze
+2010,CHN,Figure Skating,"Pairs, Mixed",Skating,Gold
+2010,CHN,Figure Skating,"Pairs, Mixed",Skating,Silver
+2010,GER,Figure Skating,"Pairs, Mixed",Skating,Bronze
+2010,CAN,Figure Skating,"Ice Dancing, Mixed",Skating,Gold
+2010,USA,Figure Skating,"Ice Dancing, Mixed",Skating,Silver
+2010,RUS,Figure Skating,"Ice Dancing, Mixed",Skating,Bronze
+2010,CAN,Freestyle Skiing,"Moguls, Men",Alpine,Gold
+2010,AUS,Freestyle Skiing,"Moguls, Men",Alpine,Silver
+2010,USA,Freestyle Skiing,"Moguls, Men",Alpine,Bronze
+2010,BLR,Freestyle Skiing,"Aerials, Men",Alpine,Gold
+2010,USA,Freestyle Skiing,"Aerials, Men",Alpine,Silver
+2010,CHN,Freestyle Skiing,"Aerials, Men",Alpine,Bronze
+2010,SUI,Freestyle Skiing,"Ski Cross, Men",Alpine,Gold
+2010,AUT,Freestyle Skiing,"Ski Cross, Men",Alpine,Silver
+2010,NOR,Freestyle Skiing,"Ski Cross, Men",Alpine,Bronze
+2010,USA,Freestyle Skiing,"Moguls, Women",Alpine,Gold
+2010,CAN,Freestyle Skiing,"Moguls, Women",Alpine,Silver
+2010,USA,Freestyle Skiing,"Moguls, Women",Alpine,Bronze
+2010,AUS,Freestyle Skiing,"Aerials, Women",Alpine,Gold
+2010,CHN,Freestyle Skiing,"Aerials, Women",Alpine,Silver
+2010,CHN,Freestyle Skiing,"Aerials, Women",Alpine,Bronze
+2010,CAN,Freestyle Skiing,"Ski Cross, Women",Alpine,Gold
+2010,NOR,Freestyle Skiing,"Ski Cross, Women",Alpine,Silver
+2010,FRA,Freestyle Skiing,"Ski Cross, Women",Alpine,Bronze
+2010,CAN,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Gold
+2010,AUT,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Silver
+2010,FRA,Snowboarding,"Parallel Giant Slalom, Men",Alpine,Bronze
+2010,USA,Snowboarding,"Halfpipe, Men",Alpine,Gold
+2010,FIN,Snowboarding,"Halfpipe, Men",Alpine,Silver
+2010,USA,Snowboarding,"Halfpipe, Men",Alpine,Bronze
+2010,USA,Snowboarding,"Cross, Men",Alpine,Gold
+2010,CAN,Snowboarding,"Cross, Men",Alpine,Silver
+2010,FRA,Snowboarding,"Cross, Men",Alpine,Bronze
+2010,NED,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Gold
+2010,RUS,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Silver
+2010,AUT,Snowboarding,"Parallel Giant Slalom, Women",Alpine,Bronze
+2010,AUS,Snowboarding,"Halfpipe, Women",Alpine,Gold
+2010,USA,Snowboarding,"Halfpipe, Women",Alpine,Silver
+2010,USA,Snowboarding,"Halfpipe, Women",Alpine,Bronze
+2010,CAN,Snowboarding,"Cross, Women",Alpine,Gold
+2010,FRA,Snowboarding,"Cross, Women",Alpine,Silver
+2010,SUI,Snowboarding,"Cross, Women",Alpine,Bronze
+2010,KOR,Speed Skating,"500 metres, Men",Skating,Gold
+2010,JPN,Speed Skating,"500 metres, Men",Skating,Silver
+2010,JPN,Speed Skating,"500 metres, Men",Skating,Bronze
+2010,USA,Speed Skating,"1,000 metres, Men",Skating,Gold
+2010,KOR,Speed Skating,"1,000 metres, Men",Skating,Silver
+2010,USA,Speed Skating,"1,000 metres, Men",Skating,Bronze
+2010,NED,Speed Skating,"1,500 metres, Men",Skating,Gold
+2010,USA,Speed Skating,"1,500 metres, Men",Skating,Silver
+2010,NOR,Speed Skating,"1,500 metres, Men",Skating,Bronze
+2010,NED,Speed Skating,"5,000 metres, Men",Skating,Gold
+2010,KOR,Speed Skating,"5,000 metres, Men",Skating,Silver
+2010,RUS,Speed Skating,"5,000 metres, Men",Skating,Bronze
+2010,KOR,Speed Skating,"10,000 metres, Men",Skating,Gold
+2010,RUS,Speed Skating,"10,000 metres, Men",Skating,Silver
+2010,NED,Speed Skating,"10,000 metres, Men",Skating,Bronze
+2010,CAN,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Gold
+2010,USA,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Silver
+2010,NED,Speed Skating,"Team Pursuit (8 laps), Men",Skating,Bronze
+2010,KOR,Speed Skating,"500 metres, Women",Skating,Gold
+2010,GER,Speed Skating,"500 metres, Women",Skating,Silver
+2010,CHN,Speed Skating,"500 metres, Women",Skating,Bronze
+2010,CAN,Speed Skating,"1,000 metres, Women",Skating,Gold
+2010,NED,Speed Skating,"1,000 metres, Women",Skating,Silver
+2010,NED,Speed Skating,"1,000 metres, Women",Skating,Bronze
+2010,NED,Speed Skating,"1,500 metres, Women",Skating,Gold
+2010,CAN,Speed Skating,"1,500 metres, Women",Skating,Silver
+2010,CZE,Speed Skating,"1,500 metres, Women",Skating,Bronze
+2010,CZE,Speed Skating,"3,000 metres, Women",Skating,Gold
+2010,GER,Speed Skating,"3,000 metres, Women",Skating,Silver
+2010,CAN,Speed Skating,"3,000 metres, Women",Skating,Bronze
+2010,CZE,Speed Skating,"5,000 metres, Women",Skating,Gold
+2010,GER,Speed Skating,"5,000 metres, Women",Skating,Silver
+2010,CAN,Speed Skating,"5,000 metres, Women",Skating,Bronze
+2010,GER,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Gold
+2010,JPN,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Silver
+2010,POL,Speed Skating,"Team Pursuit (6 laps), Women",Skating,Bronze
+2010,SUI,Alpine Skiing,"Downhill, Men1",Alpine,Gold
+2010,NOR,Alpine Skiing,"Downhill, Men1",Alpine,Silver
+2010,USA,Alpine Skiing,"Downhill, Men1",Alpine,Bronze
+2010,NOR,Alpine Skiing,"Super G, Men",Alpine,Gold
+2010,USA,Alpine Skiing,"Super G, Men",Alpine,Silver
+2010,USA,Alpine Skiing,"Super G, Men",Alpine,Bronze
+2010,SUI,Alpine Skiing,"Giant Slalom, Men1",Alpine,Gold
+2010,NOR,Alpine Skiing,"Giant Slalom, Men1",Alpine,Silver
+2010,NOR,Alpine Skiing,"Giant Slalom, Men1",Alpine,Bronze
+2010,ITA,Alpine Skiing,"Slalom, Men",Alpine,Gold
+2010,CRO,Alpine Skiing,"Slalom, Men",Alpine,Silver
+2010,SWE,Alpine Skiing,"Slalom, Men",Alpine,Bronze
+2010,USA,Alpine Skiing,"Combined, Men1",Alpine,Gold
+2010,CRO,Alpine Skiing,"Combined, Men1",Alpine,Silver
+2010,SUI,Alpine Skiing,"Combined, Men1",Alpine,Bronze
+2010,USA,Alpine Skiing,"Downhill, Women",Alpine,Gold
+2010,USA,Alpine Skiing,"Downhill, Women",Alpine,Silver
+2010,AUT,Alpine Skiing,"Downhill, Women",Alpine,Bronze
+2010,AUT,Alpine Skiing,"Super G, Women",Alpine,Gold
+2010,SLO,Alpine Skiing,"Super G, Women",Alpine,Silver
+2010,USA,Alpine Skiing,"Super G, Women",Alpine,Bronze
+2010,GER,Alpine Skiing,"Giant Slalom, Women1",Alpine,Gold
+2010,SLO,Alpine Skiing,"Giant Slalom, Women1",Alpine,Silver
+2010,AUT,Alpine Skiing,"Giant Slalom, Women1",Alpine,Bronze
+2010,GER,Alpine Skiing,"Slalom, Women",Alpine,Gold
+2010,AUT,Alpine Skiing,"Slalom, Women",Alpine,Silver
+2010,CZE,Alpine Skiing,"Slalom, Women",Alpine,Bronze
+2010,GER,Alpine Skiing,"Combined, Women1",Alpine,Gold
+2010,USA,Alpine Skiing,"Combined, Women1",Alpine,Silver
+2010,SWE,Alpine Skiing,"Combined, Women1",Alpine,Bronze
+2010,CAN,Skeleton,"Skeleton, Men",Sliding,Gold
+2010,LAT,Skeleton,"Skeleton, Men",Sliding,Silver
+2010,RUS,Skeleton,"Skeleton, Men",Sliding,Bronze
+2010,GBR,Skeleton,"Skeleton, Women",Sliding,Gold
+2010,GER,Skeleton,"Skeleton, Women",Sliding,Silver
+2010,GER,Skeleton,"Skeleton, Women",Sliding,Bronze
+2006,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Gold
+2006,KOR,Short Track Speed Skating,"1,500 metres, Women",Skating,Silver
+2006,CHN,Short Track Speed Skating,"1,500 metres, Women",Skating,Bronze
+2006,KOR,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Gold
+2006,CAN,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Silver
+2006,ITA,Short Track Speed Skating,"3,000 metres Relay, Women",Skating,Bronze

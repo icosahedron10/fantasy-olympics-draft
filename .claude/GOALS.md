@@ -5,30 +5,24 @@ Build a Winter Olympics fantasy draft system with XGBoost prediction and portfol
 
 ## Current goals: Track 2 (Fantasy Draft Model)
 
-1. Create stable category taxonomy
-	 - Deterministic mapping of all medal events to 15 categories
-	 - Categories: Alpine skiing, Biathlon, Bobsleigh, Cross-country skiing, Curling, Figure skating, Freestyle skiing, Ice hockey, Luge, Nordic combined, Short track speed skating, Skeleton, Ski jumping, Snowboard, Speed skating
-	 - Men/women/mixed events merged at category level
+1. ~~Create stable category taxonomy~~ ✓
+	 - 5 categories: Alpine, Nordic, Skating, Sliding, Team
+	 - 162 event mappings across 15 sports
 	 - Deliverable: data/raw/category_map.csv
 
-2. Acquire and normalize medal data
-	 - Event-level medal results for all 8 Olympics (1994-2022)
-	 - NOC normalization with geopolitical edge cases (ROC, OAR, EUN)
-	 - Deliverables: events table, costs table
+2. ~~Acquire and normalize medal data~~ ✓
+	 - 2,061 medal records across 8 Olympics
+	 - NOC normalization: ROC→RUS, SCG→SRB
+	 - Deliverables: events.csv (35 medal-winning NOCs), costs.csv (29 countries)
 
-3. Build aggregated medal panel
-	 - Panel per (year, noc, category): gold_count, silver_count, bronze_count
-	 - Fantasy points: 3*gold + 2*silver + 1*bronze
-	 - Dense panel with zeros for missing combinations
-	 - Deliverable: data/processed/panel.parquet
+3. ~~Build aggregated medal panel~~ ✓
+	 - 1,400 rows: 8 years × 35 NOCs × 5 categories
+	 - 483 non-zero entries (34.5% sparse)
+	 - Deliverable: panel.parquet
 
-4. Engineer predictive features
-	 - Lagged targets: points_lag1/2/3, medal counts
-	 - Rolling aggregates: points_roll2/3_mean/sum
-	 - Trend features: points_trend_12/23, points_accel
-	 - Country/category context features
-	 - Host indicator
-	 - Deliverable: data/processed/features.parquet
+4. ~~Engineer predictive features~~ ✓
+	 - 33 columns: lags, rolling stats, trends, participation, country/category context, host indicator
+	 - Deliverable: features.parquet
 
 5. Train XGBoost regression model
 	 - Rolling-origin validation (train on past, validate on held-out year)

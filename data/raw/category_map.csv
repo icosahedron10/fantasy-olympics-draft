@@ -1,0 +1,163 @@
+sport,event,category
+Alpine Skiing,"Combined, Men",Alpine
+Alpine Skiing,"Combined, Men1",Alpine
+Alpine Skiing,"Combined, Women",Alpine
+Alpine Skiing,"Combined, Women1",Alpine
+Alpine Skiing,"Downhill, Men",Alpine
+Alpine Skiing,"Downhill, Men1",Alpine
+Alpine Skiing,"Downhill, Women",Alpine
+Alpine Skiing,"Downhill, Women1",Alpine
+Alpine Skiing,"Giant Slalom, Men",Alpine
+Alpine Skiing,"Giant Slalom, Men1",Alpine
+Alpine Skiing,"Giant Slalom, Women",Alpine
+Alpine Skiing,"Giant Slalom, Women1",Alpine
+Alpine Skiing,"Slalom, Men",Alpine
+Alpine Skiing,"Slalom, Women",Alpine
+Alpine Skiing,"Slalom, Women1",Alpine
+Alpine Skiing,"Super G, Men",Alpine
+Alpine Skiing,"Super G, Men1",Alpine
+Alpine Skiing,"Super G, Women",Alpine
+Alpine Skiing,"Super G, Women1",Alpine
+Alpine Skiing,"Team, Mixed",Alpine
+Alpine Skiing,"Team, Mixed1",Alpine
+Biathlon,"10 kilometres Pursuit, Women",Nordic
+Biathlon,"10 kilometres Sprint, Men",Nordic
+Biathlon,"10 kilometres Sprint, Men1",Nordic
+Biathlon,"12.5 kilometres Mass Start, Women",Nordic
+Biathlon,"12.5 kilometres Mass Start, Women1",Nordic
+Biathlon,"12.5 kilometres Pursuit, Men",Nordic
+Biathlon,"15 kilometres Mass Start, Men",Nordic
+Biathlon,"15 kilometres Mass Start, Men1",Nordic
+Biathlon,"15 kilometres, Women",Nordic
+Biathlon,"2 × 6 kilometres and 2 × 7.5 kilometres Relay, Mixed",Nordic
+Biathlon,"20 kilometres, Men",Nordic
+Biathlon,"4 × 6 kilometres Relay, Mixed",Nordic
+Biathlon,"4 × 6 kilometres Relay, Women",Nordic
+Biathlon,"4 × 7.5 kilometres Relay, Men",Nordic
+Biathlon,"4 × 7.5 kilometres Relay, Women",Nordic
+Biathlon,"7.5 kilometres Sprint, Women",Nordic
+Bobsleigh,"Four, Men",Sliding
+Bobsleigh,"Four, Men1",Sliding
+Bobsleigh,"Four, Open",Sliding
+Bobsleigh,"Monobob, Women",Sliding
+Bobsleigh,"Two, Men",Sliding
+Bobsleigh,"Two, Women",Sliding
+Cross Country Skiing,"10 kilometres (Classical), Men",Nordic
+Cross Country Skiing,"10 kilometres (Classical), Women",Nordic
+Cross Country Skiing,"10 kilometres (Freestyle), Women",Nordic
+Cross Country Skiing,"10/10 kilometres Pursuit, Men",Nordic
+Cross Country Skiing,"10/15 kilometres Pursuit, Men",Nordic
+Cross Country Skiing,"15 kilometres (Classical), Men",Nordic
+Cross Country Skiing,"15 kilometres (Classical), Women",Nordic
+Cross Country Skiing,"15 kilometres (Freestyle), Men",Nordic
+Cross Country Skiing,"15 kilometres (Freestyle), Women",Nordic
+Cross Country Skiing,"15 kilometres (Mass Start, Freestyle), Women",Nordic
+Cross Country Skiing,"15 kilometres Skiathlon, Women",Nordic
+Cross Country Skiing,"30 kilometres (Classical), Men",Nordic
+Cross Country Skiing,"30 kilometres (Classical), Women",Nordic
+Cross Country Skiing,"30 kilometres (Freestyle), Men",Nordic
+Cross Country Skiing,"30 kilometres (Freestyle), Women",Nordic
+Cross Country Skiing,"30 kilometres (Mass Start, Classical), Women",Nordic
+Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Men",Nordic
+Cross Country Skiing,"30 kilometres (Mass Start, Freestyle), Women",Nordic
+Cross Country Skiing,"30 kilometres Skiathlon, Men",Nordic
+Cross Country Skiing,"4 × 10 kilometres Relay, Men",Nordic
+Cross Country Skiing,"4 × 5 kilometres Relay, Women",Nordic
+Cross Country Skiing,"5 kilometres (Classical), Women",Nordic
+Cross Country Skiing,"5/10 kilometres Pursuit, Women",Nordic
+Cross Country Skiing,"5/5 kilometres Pursuit, Women",Nordic
+Cross Country Skiing,"50 kilometres (Classical), Men",Nordic
+Cross Country Skiing,"50 kilometres (Freestyle), Men",Nordic
+Cross Country Skiing,"50 kilometres (Mass Start, Classical), Men",Nordic
+Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men",Nordic
+Cross Country Skiing,"50 kilometres (Mass Start, Freestyle), Men1",Nordic
+Cross Country Skiing,"Sprint (Classical), Men",Nordic
+Cross Country Skiing,"Sprint (Classical), Women",Nordic
+Cross Country Skiing,"Sprint (Freestyle), Men",Nordic
+Cross Country Skiing,"Sprint (Freestyle), Women",Nordic
+Cross Country Skiing,"Team Sprint (Classical), Men",Nordic
+Cross Country Skiing,"Team Sprint (Classical), Women",Nordic
+Cross Country Skiing,"Team Sprint (Freestyle), Men",Nordic
+Cross Country Skiing,"Team Sprint (Freestyle), Women",Nordic
+Curling,"Curling, Men",Team
+Curling,"Curling, Women",Team
+Curling,"Doubles, Mixed",Team
+Figure Skating,"Ice Dancing, Mixed",Skating
+Figure Skating,"Pairs, Mixed",Skating
+Figure Skating,"Singles, Men",Skating
+Figure Skating,"Singles, Women",Skating
+Figure Skating,"Team, Mixed",Skating
+Freestyle Skiing,"Aerials, Men",Alpine
+Freestyle Skiing,"Aerials, Women",Alpine
+Freestyle Skiing,"Big Air, Men",Alpine
+Freestyle Skiing,"Big Air, Women",Alpine
+Freestyle Skiing,"Halfpipe, Men",Alpine
+Freestyle Skiing,"Halfpipe, Women",Alpine
+Freestyle Skiing,"Moguls, Men",Alpine
+Freestyle Skiing,"Moguls, Women",Alpine
+Freestyle Skiing,"Ski Cross, Men",Alpine
+Freestyle Skiing,"Ski Cross, Women",Alpine
+Freestyle Skiing,"Slopestyle, Men",Alpine
+Freestyle Skiing,"Slopestyle, Men1",Alpine
+Freestyle Skiing,"Slopestyle, Women",Alpine
+Freestyle Skiing,"Slopestyle, Women1",Alpine
+Freestyle Skiing,"Team Aerials, Mixed",Alpine
+Ice Hockey,"Ice Hockey, Men",Team
+Ice Hockey,"Ice Hockey, Women",Team
+Luge,"Doubles, Open",Sliding
+Luge,"Singles, Men",Sliding
+Luge,"Singles, Women",Sliding
+Luge,"Team Relay, Mixed",Sliding
+Nordic Combined,"Individual, Men",Nordic
+Nordic Combined,"Large Hill / 10 km, Individual, Men",Nordic
+Nordic Combined,"Large Hill / 10 km, Individual, Men1",Nordic
+Nordic Combined,"Normal Hill / 10 km, Individual, Men",Nordic
+Nordic Combined,"Sprint, Men",Nordic
+Nordic Combined,"Team, Men",Nordic
+Nordic Combined,"Team, Men1",Nordic
+Short Track Speed Skating,"1,000 metres, Men",Skating
+Short Track Speed Skating,"1,000 metres, Women",Skating
+Short Track Speed Skating,"1,500 metres, Men",Skating
+Short Track Speed Skating,"1,500 metres, Women",Skating
+Short Track Speed Skating,"2,000 metres Relay, Mixed",Skating
+Short Track Speed Skating,"3,000 metres Relay, Women",Skating
+Short Track Speed Skating,"5,000 metres Relay, Men",Skating
+Short Track Speed Skating,"500 metres, Men",Skating
+Short Track Speed Skating,"500 metres, Women",Skating
+Skeleton,"Skeleton, Men",Sliding
+Skeleton,"Skeleton, Women",Sliding
+Ski Jumping,"Large Hill, Individual, Men",Nordic
+Ski Jumping,"Large Hill, Team, Men",Nordic
+Ski Jumping,"Normal Hill, Individual, Men",Nordic
+Ski Jumping,"Normal Hill, Individual, Women",Nordic
+Ski Jumping,"Normal Hill, Team, Mixed",Nordic
+Snowboarding,"Big Air, Men",Alpine
+Snowboarding,"Big Air, Women",Alpine
+Snowboarding,"Cross, Men",Alpine
+Snowboarding,"Cross, Men1",Alpine
+Snowboarding,"Cross, Women",Alpine
+Snowboarding,"Giant Slalom, Men",Alpine
+Snowboarding,"Giant Slalom, Women1",Alpine
+Snowboarding,"Halfpipe, Men",Alpine
+Snowboarding,"Halfpipe, Women",Alpine
+Snowboarding,"Parallel Giant Slalom, Men",Alpine
+Snowboarding,"Parallel Giant Slalom, Women",Alpine
+Snowboarding,"Parallel Slalom, Men",Alpine
+Snowboarding,"Parallel Slalom, Women",Alpine
+Snowboarding,"Slopestyle, Men",Alpine
+Snowboarding,"Slopestyle, Women",Alpine
+Snowboarding,"Team Cross, Mixed",Alpine
+Speed Skating,"1,000 metres, Men",Skating
+Speed Skating,"1,000 metres, Women",Skating
+Speed Skating,"1,500 metres, Men",Skating
+Speed Skating,"1,500 metres, Women",Skating
+Speed Skating,"10,000 metres, Men",Skating
+Speed Skating,"3,000 metres, Women",Skating
+Speed Skating,"5,000 metres, Men",Skating
+Speed Skating,"5,000 metres, Women",Skating
+Speed Skating,"500 metres, Men",Skating
+Speed Skating,"500 metres, Women",Skating
+Speed Skating,"Mass Start, Men",Skating
+Speed Skating,"Mass Start, Women",Skating
+Speed Skating,"Team Pursuit (6 laps), Women",Skating
+Speed Skating,"Team Pursuit (8 laps), Men",Skating

@@ -7,7 +7,7 @@
 ## Current status
 
 **Track 1: Olympedia Data Pipeline** - COMPLETE
-**Track 2: Fantasy Draft Model** - IN PROGRESS (Goal 1 of 10)
+**Track 2: Fantasy Draft Model** - IN PROGRESS (Goal 5 of 10)
 
 ## Dataset (Track 1 output)
 
@@ -42,10 +42,17 @@ All 13 tests passing (TestData, TestFeatureEngineer, TestPredictor, TestOptimize
 - Extended dataset from 6 to 8 Olympics (added 1994, 1998)
 - 686 event pages fetched/parsed (was 557)
 - Cleaned up GOALS.md, created PAST_GOALS.md archive
+- Created category taxonomy: 5 categories (Alpine, Nordic, Skating, Sliding, Team)
+- Built medal data pipeline: events.csv, costs.csv (29 countries)
+- Aggregated medal panel: 1,400 rows (8 years × 35 NOCs × 5 categories)
+- Engineered 33 predictive features with lags, trends, and context
 
 ## Next steps
 
 Track 2 goals (see GOALS.md):
-1. Create stable category taxonomy
-2. Acquire and normalize medal data
-3. Build aggregated medal panel
+1. ✓ Create stable category taxonomy
+2. ✓ Acquire and normalize medal data
+3. ✓ Build aggregated medal panel
+4. ✓ Engineer predictive features
+5. Train XGBoost regression model
+6. Generate outcome uncertainty estimates
