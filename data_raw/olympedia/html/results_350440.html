@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Olympedia – Skeleton, Women</title>
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="rL8lPar9miMFOFmNmTM38D0H1OBLjCAZETExLEPELUUzcP9EOLbkoEWK-ssv-77JAvnPZEBoXxBxW2vtJhWLAQ" />
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<meta content="EN" http-equiv="content-language">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<link rel="stylesheet" href="/assets/bootstrap.min-03423cd68c2bff228a73520e849f02d78d1236de443661f3f5dcd658dd9cbc46.css" media="all" />
+<link rel="stylesheet" href="/assets/bootstrap-sortable-515ee97c8b372ddae7796a36ec518e0785e0e3d3d266162ba2c44a3623540f7b.css" media="all" />
+<link rel="stylesheet" href="/assets/jquery-ui-1.11.4.min-35aebb4aa1818460c44d32da4f18101d34f332741a347654907911af0d145e88.css" media="all" />
+<link rel="stylesheet" href="/assets/lightbox-3afc0e08d652072ea73df78af7d454f122da80b9124d782fb609a7b4b05e0197.css" media="screen" />
+<link rel="stylesheet" href="/assets/application-4f84d527cff438ca091e50578c30f46bea0e80f407f0317732495990ae6f2d0f.css" media="all" data-turbolinks-track="true" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v10.0.0/ol.css" media="screen" />
+<script src="https://cdn.jsdelivr.net/npm/ol@v10.0.0/dist/ol.js"></script>
+<script src="/assets/omm-34ac1a3b4884461c87bafa8ec1c1c21bcc434c53c51d3b1f82d1dff57ad3856b.js"></script>
+<script src="/assets/jquery-1.11.2.min-224c81cc15edb399b9465fc371dffb02e6fe4c043716571b49b1a7b2bcc09ef1.js"></script>
+<script src="/assets/jquery-ui-1.11.4.min-96b45d6922993b35cca7b07ede8f0bf64353715e3729b9019eb2e46a8737dac8.js"></script>
+<script src="/assets/jquery-ujs-f09ebd8e2bbe3d80718935c572e83dbb10f72e7a2aec58b193ee1e2e2e8e373a.js"></script>
+<script src="/assets/bootstrap.min-2b9640a7175349197c70d8b752f484837518c6cbdce416dead60cdeebd875294.js"></script>
+<script src="/assets/moment-93e00e6729db142363a35d17328084c3bd3d62304ecd27f91e9c954550daa1ce.js"></script>
+<script src="/assets/bootstrap-sortable-e790a4de58d52fde6861014956b371ac860d665b62c23af929a33a9f39e84d04.js"></script>
+
+</head>
+
+<body>
+<div class="navbar navbar-default navbar-fixed-top" role="navigation">
+<div class="navbar-header">
+<div class="button navbar-toggle" data-target=".navbar-ex1-collapse" data-toggle="collapse" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar">
+<span class="icon-bar">
+<span class="icon-bar"></span>
+</span>
+</span>
+</div>
+<a class="navbar-brand" href="/" style="padding-top: 10px">
+<img height="30px" src="/images/olymadmen.png" width="30px">
+</a>
+<a class="navbar-brand" href="/">Olympedia</a>
+</div>
+<div class="collapse navbar-collapse navbar-ex1-collapse">
+<ul class="nav navbar-nav">
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Athletes
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/athletes/advanced_search">Advanced search</a></li>
+<li><a href="/horses">Horse search</a></li>
+<li><a href="/family_relations">Related Olympians</a></li>
+<li><a href="/counts">Counts</a></li>
+<li><a href="/athletes/doubles">Doubles</a></li>
+<li><a href="/athletes/lists">Lists</a></li>
+<li><a href="/athletes/country_representation">Country representation</a></li>
+<li class="divider"></li>
+<li><a href="/athletes">Athletes</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Countries
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/countries/head_to_head">Head-to-head</a></li>
+<li><a href="/countries/best_results">Best results</a></li>
+<li><a href="/countries/comparison">Results comparison</a></li>
+<li class="divider"></li>
+<li><a href="/countries">Countries</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Games
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/editions">Games</a></li>
+<li><a href="/editions/medals">Medals</a></li>
+<li><a href="/editions/results">Results</a></li>
+<li><a href="/ceremonies">Opening ceremony</a></li>
+<li><a href="/venues/menu">Venues</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Sports
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/sports">Disciplines &amp; Sports</a></li>
+<li><a href="/event_names">Events</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+IOC
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/organizations">Organizations</a></li>
+<li><a href="/definitions">Definitions</a></li>
+<li><a href="/awards">Awards</a></li>
+<li><a href="/meetings">Meetings</a></li>
+<li><a href="/ioc/host_cities">Host city selection</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Statistics
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li></li>
+<li><a href="/statistics/medal/country">Medals by country</a></li>
+<li><a href="/statistics/medal/athlete">Medals by athlete</a></li>
+<li><a href="/statistics/medal_table">Medal tables</a></li>
+<li><a href="/statistics/participation">Participations</a></li>
+<li><a href="/records">Olympic Records</a></li>
+<li><a href="/statistics/age">Age records</a></li>
+<li><a href="/statistics/age_at_death">Age at death</a></li>
+<li><a href="/lists">Lists</a></li>
+<li><a href="/today">Today</a></li>
+<li></li>
+<li class="divider"></li>
+<li><a href="/statistics">Statistics</a></li>
+</ul>
+</li>
+
+
+
+
+<li><a href="/feedbacks/new">Feedback</a></li>
+<form class="navbar-form navbar-left" role="search" action="/athletes/quick_search" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" autocomplete="off" /><input type="hidden" name="authenticity_token" value="j2BtMyR-BneUNPhrledq7i1oYd0MXDl6VWvefdlXY0zAw1YL7oLCNh-ilZ67Yc91cffnaGVDYPLolysoPl_lsw" autocomplete="off" /><div class="form-group">
+<input type="text" name="query" id="query" class="form-control" placeholder="Athlete search" />
+</div>
+<input type="submit" name="commit" value="Go" class="btn btn-default" data-disable-with="Go" />
+</form>
+</ul>
+</div>
+</div>
+<div class="container">
+<ol class="breadcrumb">
+<li>
+<a href="/">Home</a>
+</li>
+<li><a href="/editions">Games</a></li><li><a href="/editions/58">2014 Winter Olympics</a></li><li><a href="/editions/58/sports/SKN">Skeleton</a></li><li class="active">Skeleton, Women</li>
+</ol>
+<div><form class="form-inline form-inline-header"><select name="id" id="same_games_select" class="form-control"><option value="">Other 2014 skeleton events</option>
+<option value="350433">Skeleton, Men</option></select><script>$('#same_games_select').change(function(){location.href='/results/' + $('#same_games_select').val();})</script></form> | <form class="form-inline form-inline-header"><select name="id" id="other_games_select" class="form-control"><option value="">In other Games</option>
+<option value="20">2002</option>
+<option value="26">2006</option>
+<option value="924607">2010</option>
+<option value="9000797">2018</option>
+<option value="19020377">2022</option></select><script>$('#other_games_select').change(function(){location.href='/results/' + $('#other_games_select').val();})</script></form> | <a href="/event_names/517">Event type</a></div><h1 class="event_title">Skeleton, Women<small></small></h1><table class="biodata"><tr><th>Date</th><td>13 – 14 February 2014</td></tr><tr><th>Status</th><td>Olympic</td></tr><tr><th>Location</th><td><a href="/venues/893">Tsentr Sannogo Sporta Sanki, Mountain Cluster, Rzhanaya Polyana</a></td></tr><tr><th>Participants</th><td><a href="/events/350440">20 from 12 countries</a></td></tr><tr><th>Format</th><td colspan="2">Four runs, total time determined placement. Top 20 after three runs qualified for final run.</td></tr><tr><th valign="top">Details</th><td>Curves: 17<br>Length: 1500 m<br>Start Altitude: 837 m<br>Vertical Drop: 125.5 m</td></tr></table><div class="description"><p>The two main protagonists in the women’s skeleton both came into the sport from a track and field heptathlon background but America’s <a href="/athletes/119507">Noelle Pikus-Pace</a> and <a href="/athletes/127791">Lizzy Yarnold</a> of Great Britain had little else in common. Pikus-Pace was a veteran of 14 years of skeleton sliding whilst Yarnold only made her competitive début at the lowest level of international competition at the end of 2010. The two women had dominated the 2013-14 season and each had tasted victory in four of the eight World Cup races. The overall title had been decided when Yarnold had inherited victory at a race where the American had been disqualified for a minor technical offence.  Other contenders included Yarnold’s teammate, world champion <a href="/athletes/110427">Shelley Rudman</a>, Pikus-Pace’s teammate <a href="/athletes/110429">Katie Uhlaender</a> and top Russian hope <a href="/athletes/128384">Yelena Nikitina</a>.</p>
+
+<p>Although it wasn’t generally known until after the competition a turning point occurred six days before the event began. Pikus-Pace suffered a minor concussion during one of the training runs. It wasn’t serious but US team doctors advised her to pull out of a number of training runs. Whether this had an effect on the Olympic championship is hard to say as Yarnold would always have been hard to beat but it certainly did not help the American’s preparations.</p>
+
+<p>Yarnold held a small advantage over Nikitina after the 1st run and progressively stretched her lead over the rest of the two days. As Nikitina faltered Pikus-Pace was able to put herself into a solid 2nd place but neither could prevent the Briton following in the sled marks of fellow countrywoman <a href="/athletes/119490">Amy Williams</a> who had won the event in Vancouver. The margin of victory fell just short of a second with most of the interest on the final run centred on the chase for the final place on the podium.
+Nikitina bled time on her final run but just had enough in hand to hold off Uhlaender for the bronze.</p>
+
+<p>In May 2016 WADA (World Anti-Doping Agency) commissioned a report, the McLaren Report, to look into allegations of systematic Russian doping and a cover-up to avoid positives at the 2014 Sochi Winter Olympics. The report was released in two parts, in July and December 2016, and confirmed the allegations. In 2017 the IOC formed a commission to investigate this, headed by IOC Member <a href="/athletes/39778">Denis Oswald</a>, and usually referred to as the Oswald Commission. In late October 2017 the Oswald Commission began to release its findings.</p>
+
+<p>On 22 November 2017 the bronze medalist in this event, <a href="/athletes/128384">Yelena Nikitina</a> was disqualified based on findings from the Oswald Commission, along with the original fifth- and sixth-place finishers, <a href="/athletes/128386">Olga Potylitsyna</a> and <a href="/athletes/128385">Mariya Orlova</a>, respectively. Nikitina immediately appealed this decision to the Court of Arbitration for Sport (CAS), and about 10 days before the PyeongChang Winter Olympics began, the CAS reached a decision and Nikitina was exonerated and her bronze medal was restored.</p>
+</div><table class="table table-striped"><thead><tr><th>Pos</th><th>Competitor</th><th>NOC</th><th>Time</th><th>Run #1</th><th>Run #2</th><th>Run #3</th><th>Run #4</th><th></th><th></th><th></th></tr></thead><tr class="" style=""><td>1</td><td><a href="/athletes/127791">Lizzy Yarnold</a></td><td><a href="/countries/GBR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GBR.png" />GBR</a></td><td>3:52.89</td><td>58.43 (1)</td><td>58.46 (1)</td><td>57.91 (1)</td><td>58.09 (1)</td><td><span class="Gold">Gold</span></td><td></td><td></td></tr><tr class="" style=""><td>2</td><td><a href="/athletes/119507">Noelle Pikus-Pace</a></td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>3:53.86</td><td>58.68 (3)</td><td>58.65 (2)</td><td>58.25 (3)</td><td>58.28 (4)</td><td><span class="Silver">Silver</span></td><td></td><td></td></tr><tr class="" style=""><td>3</td><td><a href="/athletes/128384">Yelena Nikitina</a></td><td><a href="/countries/RUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/RUS.png" />RUS</a></td><td>3:54.30</td><td>58.48 (2)</td><td>58.96 (5)</td><td>58.33 (6)</td><td>58.53 (12)</td><td><span class="Bronze">Bronze</span></td><td></td><td><a class="footnote" href="#" title="Disqualified based on findings from Oswald Commission, but later exonerated by the CAS.." data-toggle="tooltip" data-placement="right">1</a></td></tr><tr class="" style=""><td>4</td><td><a href="/athletes/110429">Katie Uhlaender</a></td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>3:54.34</td><td>58.83 (4)</td><td>58.75 (3)</td><td>58.41 (7)</td><td>58.35 (6)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>5</td><td><a href="/athletes/128386">Olga Potylitsyna</a></td><td><a href="/countries/RUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/RUS.png" />RUS</a></td><td>3:54.40</td><td>59.00 (6)</td><td>58.75 (4)</td><td>58.13 (2)</td><td>58.52 (11)</td><td></td><td></td><td><a class="footnote" href="#" title="Disqualified based on findings from Oswald Commission, but later exonerated by the CAS.." data-toggle="tooltip" data-placement="right">2</a></td></tr><tr class="" style=""><td>6</td><td><a href="/athletes/128385">Mariya Orlova</a></td><td><a href="/countries/RUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/RUS.png" />RUS</a></td><td>3:54.72</td><td>58.97 (5)</td><td>59.02 (6)</td><td>58.30 (5)</td><td>58.43 (8)</td><td></td><td></td><td><a class="footnote" href="#" title="Disqualified based on findings from Oswald Commission, but later exonerated by the CAS.." data-toggle="tooltip" data-placement="right">3</a></td></tr><tr class="" style=""><td>7</td><td><a href="/athletes/127513">Sarah Reid</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>3:54.73</td><td>59.14 (7)</td><td>59.17 (8)</td><td>58.27 (4)</td><td>58.15 (=2)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>8</td><td><a href="/athletes/110423">Anja Huber</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>3:55.24</td><td>59.17 (8)</td><td>59.13 (7)</td><td>58.63 (9)</td><td>58.31 (5)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>9</td><td><a href="/athletes/127373">Janine Flock</a></td><td><a href="/countries/AUT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUT.png" />AUT</a></td><td>3:56.03</td><td>59.47 (13)</td><td>59.39 (13)</td><td>58.61 (8)</td><td>58.56 (14)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>10</td><td><a href="/athletes/127858">Sophia Griebel</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>3:56.12</td><td>59.43 (11)</td><td>59.20 (9)</td><td>58.74 (=13)</td><td>58.75 (17)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>=11</td><td><a href="/athletes/110426">Mellisa Hollingsworth</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>3:56.21</td><td>59.68 (15)</td><td>59.70 (17)</td><td>58.68 (10)</td><td>58.15 (=2)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>=11</td><td><a href="/athletes/128244">Katharine Eustace</a></td><td><a href="/countries/NZL"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/NZL.png" />NZL</a></td><td>3:56.21</td><td>59.52 (14)</td><td>59.46 (16)</td><td>58.69 (11)</td><td>58.54 (13)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>13</td><td><a href="/athletes/119502">Marion Thees</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>3:56.23</td><td>59.25 (9)</td><td>59.42 (15)</td><td>58.89 (18)</td><td>58.67 (15)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>=14</td><td><a href="/athletes/110428">Michelle Steele</a></td><td><a href="/countries/AUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUS.png" />AUS</a></td><td>3:56.28</td><td>59.42 (10)</td><td>59.41 (14)</td><td>58.76 (15)</td><td>58.69 (16)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>=14</td><td><a href="/athletes/128137">Lelde Priedulēna</a></td><td><a href="/countries/LAT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/LAT.png" />LAT</a></td><td>3:56.28</td><td>59.73 (16)</td><td>59.31 (11)</td><td>58.73 (12)</td><td>58.51 (10)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>16</td><td><a href="/athletes/110427">Shelley Rudman</a></td><td><a href="/countries/GBR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GBR.png" />GBR</a></td><td>3:56.47</td><td>59.46 (12)</td><td>59.33 (12)</td><td>58.82 (17)</td><td>58.86 (19)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>17</td><td><a href="/athletes/127309">Lucy Chaffer</a></td><td><a href="/countries/AUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUS.png" />AUS</a></td><td>3:56.64</td><td>1:00.16 (20)</td><td>59.25 (10)</td><td>58.74 (=13)</td><td>58.49 (9)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>18</td><td><a href="/athletes/128526">Marina Gilardoni</a></td><td><a href="/countries/SUI"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/SUI.png" />SUI</a></td><td>3:56.74</td><td>59.77 (17)</td><td>59.79 (18)</td><td>58.77 (16)</td><td>58.41 (7)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>19</td><td><a href="/athletes/119508">Nozomi Komuro</a></td><td><a href="/countries/JPN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/JPN.png" />JPN</a></td><td>3:57.76</td><td>59.94 (18)</td><td>59.82 (19)</td><td>59.24 (19)</td><td>58.76 (18)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>20</td><td><a href="/athletes/119501">Marinela Mazilu</a></td><td><a href="/countries/ROU"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROU.png" />ROU</a></td><td>3:58.62</td><td>59.99 (19)</td><td>59.89 (20)</td><td>59.63 (20)</td><td>59.11 (20)</td><td></td><td></td><td></td></tr></table><form class="form-inline"><select name="id" id="sub_select_for_350440_runs" class="form-control"><option value="">Parts</option>
+<option value="350441">Run #1</option>
+<option value="350442">Run #2</option>
+<option value="350443">Run #3</option>
+<option value="350444">Run #4</option></select><script>$('#sub_select_for_350440_runs').change(function() {location.href='/results/' + $('#sub_select_for_350440_runs').val()})</script></form><form class="form-inline"><select name="id" id="sub_select_for_350440_standings" class="form-control"><option value="">Standings</option>
+<option value="350445">Standings after Run 2</option>
+<option value="350446">Standings after Run 3</option></select><script>$('#sub_select_for_350440_standings').change(function() {location.href='/results/' + $('#sub_select_for_350440_standings').val()})</script></form>
+</div>
+</body>
+<footer class="footer">
+<br>
+<div class="panel panel-info">
+<div class="panel-heading">
+<h3 class="panel-title">
+<span class="glyphicon glyphicon-info-sign"></span>
+Did you know?
+</h3>
+</div>
+<div class="panel-body">
+<p>The first time an indoor skating arena was used at the Winter Olympics was in Lake Placid, 1932.</p>
+
+
+</div>
+</div>
+<div class="container">
+<p>
+<a href="/users/sign_in">Login</a>
+|
+<a href="/statistics/site">Statistics</a>
+|
+<a href="/static/about">About</a>
+|
+<a href="/static/faq">FAQ</a>
+|
+<a href="/feedbacks/new">Feedback</a>
+</p>
+<p>
+&copy; <a href="/static/about">OlyMADMen</a> 2006 — 2026
+</p>
+</div>
+</footer>
+
+<script src="/assets/lightbox.min-a06f7b5a37bdc88a78a48f95b9149ca917761a07bffb855a6d73c1a435e16552.js"></script>
+<script>
+  $('.footnote').tooltip();
+</script>
+</html>

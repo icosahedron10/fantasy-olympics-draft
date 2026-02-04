@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Olympedia – Skeleton, Men</title>
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="_d90uKtidUv7AxPATT8bG4sM7MjfMFULzCSsXPO6-ewTXzuWM7s0-iVLI97wMMiwqExii5J7slIJeXx8z4MA6g" />
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<meta content="EN" http-equiv="content-language">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<link rel="stylesheet" href="/assets/bootstrap.min-03423cd68c2bff228a73520e849f02d78d1236de443661f3f5dcd658dd9cbc46.css" media="all" />
+<link rel="stylesheet" href="/assets/bootstrap-sortable-515ee97c8b372ddae7796a36ec518e0785e0e3d3d266162ba2c44a3623540f7b.css" media="all" />
+<link rel="stylesheet" href="/assets/jquery-ui-1.11.4.min-35aebb4aa1818460c44d32da4f18101d34f332741a347654907911af0d145e88.css" media="all" />
+<link rel="stylesheet" href="/assets/lightbox-3afc0e08d652072ea73df78af7d454f122da80b9124d782fb609a7b4b05e0197.css" media="screen" />
+<link rel="stylesheet" href="/assets/application-4f84d527cff438ca091e50578c30f46bea0e80f407f0317732495990ae6f2d0f.css" media="all" data-turbolinks-track="true" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v10.0.0/ol.css" media="screen" />
+<script src="https://cdn.jsdelivr.net/npm/ol@v10.0.0/dist/ol.js"></script>
+<script src="/assets/omm-34ac1a3b4884461c87bafa8ec1c1c21bcc434c53c51d3b1f82d1dff57ad3856b.js"></script>
+<script src="/assets/jquery-1.11.2.min-224c81cc15edb399b9465fc371dffb02e6fe4c043716571b49b1a7b2bcc09ef1.js"></script>
+<script src="/assets/jquery-ui-1.11.4.min-96b45d6922993b35cca7b07ede8f0bf64353715e3729b9019eb2e46a8737dac8.js"></script>
+<script src="/assets/jquery-ujs-f09ebd8e2bbe3d80718935c572e83dbb10f72e7a2aec58b193ee1e2e2e8e373a.js"></script>
+<script src="/assets/bootstrap.min-2b9640a7175349197c70d8b752f484837518c6cbdce416dead60cdeebd875294.js"></script>
+<script src="/assets/moment-93e00e6729db142363a35d17328084c3bd3d62304ecd27f91e9c954550daa1ce.js"></script>
+<script src="/assets/bootstrap-sortable-e790a4de58d52fde6861014956b371ac860d665b62c23af929a33a9f39e84d04.js"></script>
+
+</head>
+
+<body>
+<div class="navbar navbar-default navbar-fixed-top" role="navigation">
+<div class="navbar-header">
+<div class="button navbar-toggle" data-target=".navbar-ex1-collapse" data-toggle="collapse" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar">
+<span class="icon-bar">
+<span class="icon-bar"></span>
+</span>
+</span>
+</div>
+<a class="navbar-brand" href="/" style="padding-top: 10px">
+<img height="30px" src="/images/olymadmen.png" width="30px">
+</a>
+<a class="navbar-brand" href="/">Olympedia</a>
+</div>
+<div class="collapse navbar-collapse navbar-ex1-collapse">
+<ul class="nav navbar-nav">
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Athletes
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/athletes/advanced_search">Advanced search</a></li>
+<li><a href="/horses">Horse search</a></li>
+<li><a href="/family_relations">Related Olympians</a></li>
+<li><a href="/counts">Counts</a></li>
+<li><a href="/athletes/doubles">Doubles</a></li>
+<li><a href="/athletes/lists">Lists</a></li>
+<li><a href="/athletes/country_representation">Country representation</a></li>
+<li class="divider"></li>
+<li><a href="/athletes">Athletes</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Countries
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/countries/head_to_head">Head-to-head</a></li>
+<li><a href="/countries/best_results">Best results</a></li>
+<li><a href="/countries/comparison">Results comparison</a></li>
+<li class="divider"></li>
+<li><a href="/countries">Countries</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Games
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/editions">Games</a></li>
+<li><a href="/editions/medals">Medals</a></li>
+<li><a href="/editions/results">Results</a></li>
+<li><a href="/ceremonies">Opening ceremony</a></li>
+<li><a href="/venues/menu">Venues</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Sports
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/sports">Disciplines &amp; Sports</a></li>
+<li><a href="/event_names">Events</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+IOC
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/organizations">Organizations</a></li>
+<li><a href="/definitions">Definitions</a></li>
+<li><a href="/awards">Awards</a></li>
+<li><a href="/meetings">Meetings</a></li>
+<li><a href="/ioc/host_cities">Host city selection</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Statistics
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li></li>
+<li><a href="/statistics/medal/country">Medals by country</a></li>
+<li><a href="/statistics/medal/athlete">Medals by athlete</a></li>
+<li><a href="/statistics/medal_table">Medal tables</a></li>
+<li><a href="/statistics/participation">Participations</a></li>
+<li><a href="/records">Olympic Records</a></li>
+<li><a href="/statistics/age">Age records</a></li>
+<li><a href="/statistics/age_at_death">Age at death</a></li>
+<li><a href="/lists">Lists</a></li>
+<li><a href="/today">Today</a></li>
+<li></li>
+<li class="divider"></li>
+<li><a href="/statistics">Statistics</a></li>
+</ul>
+</li>
+
+
+
+
+<li><a href="/feedbacks/new">Feedback</a></li>
+<form class="navbar-form navbar-left" role="search" action="/athletes/quick_search" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" autocomplete="off" /><input type="hidden" name="authenticity_token" value="GFyUg9cYXrMP4a-FCtcIchHy2ARgF6Az1L3zgWIBEnY4jsoMKxY3JP9yDEypbTy__tDis-Ba_EJCvCchZmTlxw" autocomplete="off" /><div class="form-group">
+<input type="text" name="query" id="query" class="form-control" placeholder="Athlete search" />
+</div>
+<input type="submit" name="commit" value="Go" class="btn btn-default" data-disable-with="Go" />
+</form>
+</ul>
+</div>
+</div>
+<div class="container">
+<ol class="breadcrumb">
+<li>
+<a href="/">Home</a>
+</li>
+<li><a href="/editions">Games</a></li><li><a href="/editions/62">2022 Winter Olympics</a></li><li><a href="/editions/62/sports/SKN">Skeleton</a></li><li class="active">Skeleton, Men</li>
+</ol>
+<div><form class="form-inline form-inline-header"><select name="id" id="same_games_select" class="form-control"><option value="">Other 2022 skeleton events</option>
+<option value="19020377">Skeleton, Women</option></select><script>$('#same_games_select').change(function(){location.href='/results/' + $('#same_games_select').val();})</script></form> | <form class="form-inline form-inline-header"><select name="id" id="other_games_select" class="form-control"><option value="">In other Games</option>
+<option value="1">1928</option>
+<option value="6">1948</option>
+<option value="17">2002</option>
+<option value="23">2006</option>
+<option value="924600">2010</option>
+<option value="350433">2014</option>
+<option value="9000790">2018</option></select><script>$('#other_games_select').change(function(){location.href='/results/' + $('#other_games_select').val();})</script></form> | <a href="/event_names/516">Event type</a></div><h1 class="event_title">Skeleton, Men<small></small></h1><table class="biodata"><tr><th>Date</th><td>10 – 11 February 2022</td></tr><tr><th>Status</th><td>Olympic</td></tr><tr><th>Location</th><td><a href="/venues/2144">Yanqing National Sliding Centre, West Dazhuangke, Zhangshanying, Yanqing District</a></td></tr><tr><th>Participants</th><td><a href="/events/19020370">25 from 15 countries</a></td></tr><tr><th>Format</th><td colspan="2">Four runs, total time determined placement. Top 20 after three runs qualified for final run.</td></tr><tr><th valign="top">Details</th><td>Curves: 16<br>Length: 1,615 m<br>Start Altitude: 1,017 m<br>Vertical Drop: 121 m</td></tr></table><div class="description"><p>Germany took the top two positions in the men’s skeleton at the National Sliding Centre, but it was the bronze medallist who stole the limelight.</p>
+
+<p>Germany’s <a href="/athletes/137322">Christopher Grotheer</a> lived up to his billing as champion at the last two world championships to take gold in a combined time of 4:01.01 while teammate <a href="/athletes/137323">Axel Jungk</a> won silver in 4:01.67.</p>
+
+<p>China, a relative novice in the sport compared to sliding powerhouse Germany, took bronze. <a href="/athletes/148122">Yan Wengang</a>’s time of 4:01.77 meant he took the bronze medal ahead of a field that contained multiple Olympic medallists and world champions. The bronze was China’s first medal in any sliding sport, and only the second time that a man from outside Europe or North America won an Olympic skeleton medal.</p>
+
+<p>Teammate <a href="/athletes/148123">Yin Zheng</a> also impressed with a fifth-place finish, and ended the Games as the start record holder on the Yanqing track. Six-time world champion <a href="/athletes/111080">Martins Dukurs</a>, who was chasing an elusive Olympic gold, finished a disappointing seventh.</p>
+
+<p>Grotheer agreed that China was an up-and-coming force in skeleton, with the women also having posted creditable results after two runs. <a href="/athletes/140093">Zhao Dan</a> was fourth going into Heat 3. Germany, which was so strong in the sliding sports of bobsleigh and luge, finally won its first medal in men’s skeleton when
+<a href="/athletes/137322">Christopher Grotheer</a> and <a href="/athletes/137323">Axel Jungk</a> finished 1-2 for gold and silver.</p>
+</div><table class="table table-striped"><thead><tr><th>Pos</th><th>Competitor</th><th>NOC</th><th>Time</th><th>Run #1</th><th>Run #2</th><th>Run #3</th><th>Run #4</th><th></th><th></th><th></th></tr></thead><tr class="" style=""><td>1</td><td><a href="/athletes/137322">Christopher Grotheer</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>4:01.01</td><td>1:00.00 (1)</td><td>1:00.33 (1)</td><td>1:00.16 (1)</td><td>1:00.52 (6)</td><td><span class="Gold">Gold</span></td><td></td><td></td></tr><tr class="" style=""><td>2</td><td><a href="/athletes/137323">Axel Jungk</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>4:01.67</td><td>1:00.50 (5)</td><td>1:00.53 (2)</td><td>1:00.31 (2)</td><td>1:00.33 (3)</td><td><span class="Silver">Silver</span></td><td></td><td></td></tr><tr class="" style=""><td>3</td><td><a href="/athletes/148122">Yan Wengang</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>4:01.77</td><td>1:00.43 (3)</td><td>1:00.65 (4)</td><td>1:00.54 (6)</td><td>1:00.15 (1)</td><td><span class="Bronze">Bronze</span></td><td></td><td></td></tr><tr class="" style=""><td>4</td><td><a href="/athletes/110442">Aleksandr Tretyakov</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>4:01.99</td><td>1:00.36 (2)</td><td>1:00.84 (8)</td><td>1:00.37 (3)</td><td>1:00.42 (4)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>5</td><td><a href="/athletes/148123">Yin Zheng</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>4:02.13</td><td>1:00.74 (7)</td><td>1:00.71 (5)</td><td>1:00.40 (=4)</td><td>1:00.28 (2)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>6</td><td><a href="/athletes/2301831">Yevgeny Rukosuyev</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>4:02.40</td><td>1:00.48 (4)</td><td>1:00.72 (6)</td><td>1:00.56 (7)</td><td>1:00.64 (8)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>7</td><td><a href="/athletes/111080">Martins Dukurs</a></td><td><a href="/countries/LAT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/LAT.png" />LAT</a></td><td>4:02.76</td><td>1:00.62 (6)</td><td>1:00.62 (3)</td><td>1:00.40 (=4)</td><td>1:01.12 (13)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>8</td><td><a href="/athletes/137321">Alexander Gassner</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>4:02.83</td><td>1:00.87 (9)</td><td>1:00.86 (9)</td><td>1:00.62 (8)</td><td>1:00.48 (5)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>9</td><td><a href="/athletes/101713">Tomass Dukurs</a></td><td><a href="/countries/LAT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/LAT.png" />LAT</a></td><td>4:03.21</td><td>1:00.76 (8)</td><td>1:00.79 (7)</td><td>1:00.74 (10)</td><td>1:00.92 (10)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>10</td><td><a href="/athletes/1800040">Jeong Seung-Gi</a></td><td><a href="/countries/KOR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/KOR.png" />KOR</a></td><td>4:03.74</td><td>1:01.18 (11)</td><td>1:01.04 (10)</td><td>1:00.69 (9)</td><td>1:00.83 (9)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>11</td><td><a href="/athletes/148505">Amedeo Bagnis</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>4:04.08</td><td>1:01.05 (10)</td><td>1:01.19 (14)</td><td>1:00.83 (11)</td><td>1:01.01 (12)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>12</td><td><a href="/athletes/128095">Yun Seong-Bin</a></td><td><a href="/countries/KOR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/KOR.png" />KOR</a></td><td>4:04.09</td><td>1:01.26 (13)</td><td>1:01.17 (13)</td><td>1:01.03 (12)</td><td>1:00.63 (7)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>13</td><td><a href="/athletes/2301180">Samuel Maier</a></td><td><a href="/countries/AUT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUT.png" />AUT</a></td><td>4:04.49</td><td>1:01.36 (15)</td><td>1:01.13 (11)</td><td>1:01.05 (13)</td><td>1:00.95 (11)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>14</td><td><a href="/athletes/148506">Mattia Gaspari</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>4:05.03</td><td>1:01.20 (12)</td><td>1:01.31 (15)</td><td>1:01.16 (15)</td><td>1:01.36 (16)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>15</td><td><a href="/athletes/148367">Matt Weston</a></td><td><a href="/countries/GBR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GBR.png" />GBR</a></td><td>4:05.24</td><td>1:01.34 (14)</td><td>1:01.15 (12)</td><td>1:01.12 (14)</td><td>1:01.63 (20)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>16</td><td><a href="/athletes/148368">Marcus Wyatt</a></td><td><a href="/countries/GBR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GBR.png" />GBR</a></td><td>4:05.91</td><td>1:01.56 (=16)</td><td>1:01.72 (18)</td><td>1:01.28 (16)</td><td>1:01.35 (15)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>17</td><td><a href="/athletes/147878">Alexander Schlintner</a></td><td><a href="/countries/AUT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUT.png" />AUT</a></td><td>4:06.19</td><td>1:01.56 (=16)</td><td>1:01.73 (19)</td><td>1:01.66 (19)</td><td>1:01.24 (14)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>18</td><td><a href="/athletes/138246">Vlad Heraskevych</a></td><td><a href="/countries/UKR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/UKR.png" />UKR</a></td><td>4:06.28</td><td>1:01.63 (18)</td><td>1:01.58 (16)</td><td>1:01.62 (18)</td><td>1:01.45 (17)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>19</td><td><a href="/athletes/140556">Nathan Crumpton</a></td><td><a href="/countries/ASA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ASA.png" />ASA</a></td><td>4:06.80</td><td>1:02.06 (22)</td><td>1:01.65 (17)</td><td>1:01.60 (17)</td><td>1:01.49 (18)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>20</td><td><a href="/athletes/148005">Blake Enzie</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>4:06.88</td><td>1:01.65 (19)</td><td>1:01.76 (20)</td><td>1:01.93 (21)</td><td>1:01.54 (19)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>21</td><td><a href="/athletes/149160">Andrew Blaser</a></td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>3:05.98</td><td>1:01.80 (20)</td><td>1:02.08 (21)</td><td>1:02.10 (22)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>22</td><td><a href="/athletes/148959">Basil Sieber</a></td><td><a href="/countries/SUI"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/SUI.png" />SUI</a></td><td>3:06.83</td><td>1:01.95 (21)</td><td>1:02.16 (22)</td><td>1:02.72 (25)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>23</td><td><a href="/athletes/148857">Daniil Romanov</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>3:07.27</td><td>1:02.47 (24)</td><td>1:02.60 (23)</td><td>1:02.20 (23)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>24</td><td><a href="/athletes/119491">Ander Mirambell</a></td><td><a href="/countries/ESP"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ESP.png" />ESP</a></td><td>3:08.15</td><td>1:02.45 (23)</td><td>1:03.36 (25)</td><td>1:02.34 (24)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>25</td><td><a href="/athletes/147834">Nicholas Timmings</a></td><td><a href="/countries/AUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUS.png" />AUS</a></td><td>3:08.37</td><td>1:03.76 (25)</td><td>1:02.83 (24)</td><td>1:01.78 (20)</td><td>–</td><td></td><td></td><td></td></tr></table><form class="form-inline"><select name="id" id="sub_select_for_19020370_runs" class="form-control"><option value="">Parts</option>
+<option value="19020371">Run #1</option>
+<option value="19020372">Run #2</option>
+<option value="19020373">Run #3</option>
+<option value="19020374">Run #4</option></select><script>$('#sub_select_for_19020370_runs').change(function() {location.href='/results/' + $('#sub_select_for_19020370_runs').val()})</script></form><form class="form-inline"><select name="id" id="sub_select_for_19020370_standings" class="form-control"><option value="">Standings</option>
+<option value="19020375">Standings after Run 2</option>
+<option value="19020376">Standings after Run 3</option></select><script>$('#sub_select_for_19020370_standings').change(function() {location.href='/results/' + $('#sub_select_for_19020370_standings').val()})</script></form>
+</div>
+</body>
+<footer class="footer">
+<br>
+<div class="panel panel-info">
+<div class="panel-heading">
+<h3 class="panel-title">
+<span class="glyphicon glyphicon-info-sign"></span>
+Did you know?
+</h3>
+</div>
+<div class="panel-body">
+<p>More than 100 Olympians <a href="/lists/5/manual">reached the age of 100</a>.</p>
+
+
+</div>
+</div>
+<div class="container">
+<p>
+<a href="/users/sign_in">Login</a>
+|
+<a href="/statistics/site">Statistics</a>
+|
+<a href="/static/about">About</a>
+|
+<a href="/static/faq">FAQ</a>
+|
+<a href="/feedbacks/new">Feedback</a>
+</p>
+<p>
+&copy; <a href="/static/about">OlyMADMen</a> 2006 — 2026
+</p>
+</div>
+</footer>
+
+<script src="/assets/lightbox.min-a06f7b5a37bdc88a78a48f95b9149ca917761a07bffb855a6d73c1a435e16552.js"></script>
+<script>
+  $('.footnote').tooltip();
+</script>
+</html>

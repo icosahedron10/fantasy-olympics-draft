@@ -1,0 +1,102 @@
+[
+  {
+    "year": 2022,
+    "noc": "USA",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "1|Gold",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "JPN",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "2|Silver",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "ROC",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "3|Bronze",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "CAN",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "4",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "CHN",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "5",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "GEO",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "6",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "ITA",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "7",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "CZE",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "8",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "GER",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "9",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  },
+  {
+    "year": 2022,
+    "noc": "UKR",
+    "sport": "Figure Skating",
+    "event": "Team, Mixed",
+    "medal_or_placement": "10",
+    "edition_id": 62,
+    "result_id": "19020012",
+    "source_url": "https://www.olympedia.org/results/19020012"
+  }
+]

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Olympedia – Pairs, Mixed</title>
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="qWLgQKvx7xVGLb0h4MO9mGogDCLoYvKUIaFxenGqONSlVP1ySpOzOlt3gN11TKZnNc_DanjzTPwryqdtoLk63w" />
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<meta content="EN" http-equiv="content-language">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<link rel="stylesheet" href="/assets/bootstrap.min-03423cd68c2bff228a73520e849f02d78d1236de443661f3f5dcd658dd9cbc46.css" media="all" />
+<link rel="stylesheet" href="/assets/bootstrap-sortable-515ee97c8b372ddae7796a36ec518e0785e0e3d3d266162ba2c44a3623540f7b.css" media="all" />
+<link rel="stylesheet" href="/assets/jquery-ui-1.11.4.min-35aebb4aa1818460c44d32da4f18101d34f332741a347654907911af0d145e88.css" media="all" />
+<link rel="stylesheet" href="/assets/lightbox-3afc0e08d652072ea73df78af7d454f122da80b9124d782fb609a7b4b05e0197.css" media="screen" />
+<link rel="stylesheet" href="/assets/application-4f84d527cff438ca091e50578c30f46bea0e80f407f0317732495990ae6f2d0f.css" media="all" data-turbolinks-track="true" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v10.0.0/ol.css" media="screen" />
+<script src="https://cdn.jsdelivr.net/npm/ol@v10.0.0/dist/ol.js"></script>
+<script src="/assets/omm-34ac1a3b4884461c87bafa8ec1c1c21bcc434c53c51d3b1f82d1dff57ad3856b.js"></script>
+<script src="/assets/jquery-1.11.2.min-224c81cc15edb399b9465fc371dffb02e6fe4c043716571b49b1a7b2bcc09ef1.js"></script>
+<script src="/assets/jquery-ui-1.11.4.min-96b45d6922993b35cca7b07ede8f0bf64353715e3729b9019eb2e46a8737dac8.js"></script>
+<script src="/assets/jquery-ujs-f09ebd8e2bbe3d80718935c572e83dbb10f72e7a2aec58b193ee1e2e2e8e373a.js"></script>
+<script src="/assets/bootstrap.min-2b9640a7175349197c70d8b752f484837518c6cbdce416dead60cdeebd875294.js"></script>
+<script src="/assets/moment-93e00e6729db142363a35d17328084c3bd3d62304ecd27f91e9c954550daa1ce.js"></script>
+<script src="/assets/bootstrap-sortable-e790a4de58d52fde6861014956b371ac860d665b62c23af929a33a9f39e84d04.js"></script>
+
+</head>
+
+<body>
+<div class="navbar navbar-default navbar-fixed-top" role="navigation">
+<div class="navbar-header">
+<div class="button navbar-toggle" data-target=".navbar-ex1-collapse" data-toggle="collapse" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar">
+<span class="icon-bar">
+<span class="icon-bar"></span>
+</span>
+</span>
+</div>
+<a class="navbar-brand" href="/" style="padding-top: 10px">
+<img height="30px" src="/images/olymadmen.png" width="30px">
+</a>
+<a class="navbar-brand" href="/">Olympedia</a>
+</div>
+<div class="collapse navbar-collapse navbar-ex1-collapse">
+<ul class="nav navbar-nav">
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Athletes
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/athletes/advanced_search">Advanced search</a></li>
+<li><a href="/horses">Horse search</a></li>
+<li><a href="/family_relations">Related Olympians</a></li>
+<li><a href="/counts">Counts</a></li>
+<li><a href="/athletes/doubles">Doubles</a></li>
+<li><a href="/athletes/lists">Lists</a></li>
+<li><a href="/athletes/country_representation">Country representation</a></li>
+<li class="divider"></li>
+<li><a href="/athletes">Athletes</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Countries
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/countries/head_to_head">Head-to-head</a></li>
+<li><a href="/countries/best_results">Best results</a></li>
+<li><a href="/countries/comparison">Results comparison</a></li>
+<li class="divider"></li>
+<li><a href="/countries">Countries</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Games
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/editions">Games</a></li>
+<li><a href="/editions/medals">Medals</a></li>
+<li><a href="/editions/results">Results</a></li>
+<li><a href="/ceremonies">Opening ceremony</a></li>
+<li><a href="/venues/menu">Venues</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Sports
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/sports">Disciplines &amp; Sports</a></li>
+<li><a href="/event_names">Events</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+IOC
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/organizations">Organizations</a></li>
+<li><a href="/definitions">Definitions</a></li>
+<li><a href="/awards">Awards</a></li>
+<li><a href="/meetings">Meetings</a></li>
+<li><a href="/ioc/host_cities">Host city selection</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Statistics
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li></li>
+<li><a href="/statistics/medal/country">Medals by country</a></li>
+<li><a href="/statistics/medal/athlete">Medals by athlete</a></li>
+<li><a href="/statistics/medal_table">Medal tables</a></li>
+<li><a href="/statistics/participation">Participations</a></li>
+<li><a href="/records">Olympic Records</a></li>
+<li><a href="/statistics/age">Age records</a></li>
+<li><a href="/statistics/age_at_death">Age at death</a></li>
+<li><a href="/lists">Lists</a></li>
+<li><a href="/today">Today</a></li>
+<li></li>
+<li class="divider"></li>
+<li><a href="/statistics">Statistics</a></li>
+</ul>
+</li>
+
+
+
+
+<li><a href="/feedbacks/new">Feedback</a></li>
+<form class="navbar-form navbar-left" role="search" action="/athletes/quick_search" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" autocomplete="off" /><input type="hidden" name="authenticity_token" value="w4XLCGIqxRpJ0WLcDImEZEhU4mByQk81rxeCU_avvFnUMZr5_JerMRcRdLdbpjfrFo0DPQMdsPKBeRVzCcqAzQ" autocomplete="off" /><div class="form-group">
+<input type="text" name="query" id="query" class="form-control" placeholder="Athlete search" />
+</div>
+<input type="submit" name="commit" value="Go" class="btn btn-default" data-disable-with="Go" />
+</form>
+</ul>
+</div>
+</div>
+<div class="container">
+<ol class="breadcrumb">
+<li>
+<a href="/">Home</a>
+</li>
+<li><a href="/editions">Games</a></li><li><a href="/editions/60">2018 Winter Olympics</a></li><li><a href="/editions/60/sports/FSK">Figure Skating</a></li><li class="active">Pairs, Mixed</li>
+</ol>
+<div><form class="form-inline form-inline-header"><select name="id" id="same_games_select" class="form-control"><option value="">Other 2018 figure skating events</option>
+<option value="9000630">Singles, Men</option>
+<option value="9000633">Singles, Women</option>
+<option value="9000639">Ice Dancing, Mixed</option>
+<option value="9000642">Team, Mixed</option></select><script>$('#same_games_select').change(function(){location.href='/results/' + $('#same_games_select').val();})</script></form> | <form class="form-inline form-inline-header"><select name="id" id="other_games_select" class="form-control"><option value="">In other Games</option>
+<option value="12542">1908</option>
+<option value="12590">1920</option>
+<option value="12646">1924</option>
+<option value="12702">1928</option>
+<option value="12760">1932</option>
+<option value="12816">1936</option>
+<option value="12886">1948</option>
+<option value="12958">1952</option>
+<option value="13034">1956</option>
+<option value="13104">1960</option>
+<option value="13172">1964</option>
+<option value="13242">1968</option>
+<option value="13332">1972</option>
+<option value="13462">1976</option>
+<option value="13642">1980</option>
+<option value="13786">1984</option>
+<option value="13903">1988</option>
+<option value="13998">1992</option>
+<option value="14104">1994</option>
+<option value="14210">1998</option>
+<option value="14316">2002</option>
+<option value="14386">2006</option>
+<option value="924271">2010</option>
+<option value="350313">2014</option>
+<option value="19020006">2022</option></select><script>$('#other_games_select').change(function(){location.href='/results/' + $('#other_games_select').val();})</script></form> | <a href="/event_names/301">Event type</a></div><h1 class="event_title">Pairs, Mixed<small></small></h1><table class="biodata"><tr><th>Date</th><td>14 – 15 February 2018 — 10:00</td></tr><tr><th>Status</th><td>Olympic</td></tr><tr><th>Location</th><td><a href="/venues/945">Gangneung Ice Arena, Gangneung Olympic Park, Coastal Cluster, Gangneung</a></td></tr><tr><th>Participants</th><td><a href="/events/9000636">44 from 14 countries</a></td></tr><tr><th>Format</th><td colspan="2">Total of points from short program and free skating.</td></tr></table><div class="description"><p>Originally only 20 spots were available at the 2018 Olympic Winter Games, with each country allowed to enter a maximum of three teams. With the invitation of the North and South Korean teams, the quota jumped to 22 teams – South Korea as hosts. Sixteen quotas were given at the 2017 World Figure Skating Championships and four were given at the 2017 CS Nebelhorn Trophy in Germany (where North Korea originally qualified, but did not register its athletes in time due to not knowing if they were even going to PyeongChang.) The Olympic competition was held at the Gangneung Ice Arena with the short program held on 14 February and the free skating on 15 February 2018.</p>
+
+<p>Entering PyeongChang 2018, it was going to be a two-pair race for gold with the emotional edge going to Germany’s <a href="/athletes/101243">Aljona Sawtchenko</a> and <a href="/athletes/137290">Bruno Massot</a>.
+Sawtchenko, the five-time World champion who, with her new partner of 3 ½ years and Olympic rookie Massot, was competing in her fifth Olympic Games and mining for gold, having won bronzes in Vancouver 2010 and Sochi 2014 with <a href="/athletes/109753">Robin Szolkowy</a>. PyeongChang was perhaps the best chance Sawtchenko ever had to win the gold. Interestingly, neither she nor Massot were originally from Germany. She made her Olympic début representing Ukraine in Salt Lake City 2002 with <a href="/athletes/101244">Stanislav Morozov</a>.  Massot was a native Frenchman who had to acquire German citizenship to compete at the Olympics with Sawtchenko.</p>
+
+<p><a href="/athletes/136958">Sui Wenjing</a> and <a href="/athletes/136961">Han Cong</a> of China arrived in PyeongChang as the reigning World champions and even after Sui’s surgeries on both feet in 2016, they won four events in a row, before having their streak snapped by Sawtchenko and Massot at the 2017 Grand Prix Final.  They would need two flawless skates to climb to the top of the Olympic podium. The difference between the German and Chinese teams would lie in the components, especially in the free skate.</p>
+
+<p>The team that could upset the two favourites were the Russians, or “Olympic Athletes from Russia” (OAR), <a href="/athletes/137826">Yevgeniya Tarasova</a> and <a href="/athletes/137834">Vladimir Morozov</a>, the 2017 World bronze medalists. They were turning heads, not only with their quadruple twist, but with their win in the pairs event in the 2018 Olympic team competition.</p>
+
+<p>Canadians <a href="/athletes/127477">Meagan Duhamel</a> and <a href="/athletes/127487">Eric Radford</a>, the two-time World champions (2015, 2016), were full of confidence having won Olympic gold in the 2018 team event (where Radford became the first openly gay man to win a gold medal in a Winter Olympics) and would make one last run at the Olympic podium after a season of soul-searching.</p>
+
+<p>After the short program, China’s reigning World champions Sui and Han scored 82.39 points for their flawless skate to k.d. lang’s version of “Hallelujah.” Tarasova and Morozov, the last team to go, bumped the Canadians down to third with an 81.68 points skate, and were sitting in second place, less than one point separating them from the Chinese. Unfortunately, Germany’s Massot doubled a planned triple salchow, landing them in fourth with 76.59 points.</p>
+
+<p>Entering the free skate long program, Savchenko and Massot set a record with their score of 159.31 for a total of 235.90 points, rising from fourth to first – and winning the first pairs medal for Germany since 1952. Savchenko tied the medal record in Olympic pairs skating with three medals (with two different partners).
+Sui and Han of China made a couple of mistakes in the free program, and won the silver – the first Olympic medal in pairs skating for China since the team’s coach, <a href="/athletes/100189">Zhao Hongbo</a>, won gold in Vancouver 2010 (with <a href="/athletes/100188">Shen Xue</a>.</p>
+
+<p>The Canadians Duhamel and Radford, who were seventh in Sochi 2014, remained solid and held on to their third position for the bronze medal.  They were the first Canadian pairs team to win an Olympic medal since <a href="/athletes/82259">Jamie Sale</a> and <a href="/athletes/101225">David Pelletier</a>, who shared gold with Russians <a href="/athletes/80636">Yelena Berezhnaya</a> and <a href="/athletes/100187">Anton Sikharulidze</a> in the 2002 Olympic Winter Games at Salt Lake City.</p>
+
+<p>Russians Tarasova and Morozov, skated last in the long program, and let their nerves get to them, committing two major errors dropping them to fourth and off the podium.
+This was the second Olympics since 1964 that a Soviet or Russian pair did not win a medal.</p>
+</div><table class="table table-striped"><thead><tr><th>Pos</th><th>Pair</th><th>NOC</th><th>Points</th><th>Short Program</th><th>Free Skating</th><th></th><th></th><th></th></tr></thead><tr class="" style=""><td>1</td><td><a href="/athletes/101243">Aljona Sawtchenko</a> / <a href="/athletes/137290">Bruno Massot</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>235.90</td><td>76.59 (4)</td><td>159.31 (1)</td><td><span class="Gold">Gold</span></td><td></td><td></td></tr><tr class="" style=""><td>2</td><td><a href="/athletes/136958">Sui Wenjing</a> / <a href="/athletes/136961">Han Cong</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>235.47</td><td>82.39 (1)</td><td>153.08 (3)</td><td><span class="Silver">Silver</span></td><td></td><td></td></tr><tr class="" style=""><td>3</td><td><a href="/athletes/127477">Meagan Duhamel</a> / <a href="/athletes/127487">Eric Radford</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>230.15</td><td>76.82 (3)</td><td>153.33 (2)</td><td><span class="Bronze">Bronze</span></td><td></td><td></td></tr><tr class="" style=""><td>4</td><td><a href="/athletes/137826">Yevgeniya Tarasova</a> / <a href="/athletes/137834">Vladimir Morozov</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>224.93</td><td>81.68 (2)</td><td>143.25 (4)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>5</td><td><a href="/athletes/119132">Vanessa James</a> / <a href="/athletes/127755">Morgan Ciprès</a></td><td><a href="/countries/FRA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/FRA.png" />FRA</a></td><td>218.53</td><td>75.34 (6)</td><td>143.19 (5)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>6</td><td><a href="/athletes/127939">Valentina Marchei</a> / <a href="/athletes/127942">Ondřej Hotárek</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>216.59</td><td>74.50 (7)</td><td>142.09 (6)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>7</td><td><a href="/athletes/137827">Nataliya Zabiyako</a> / <a href="/athletes/137831">Aleksandr Enbert</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>212.88</td><td>74.35 (8)</td><td>138.53 (7)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>8</td><td><a href="/athletes/136960">Yu Xiaoyu</a> / <a href="/athletes/101236">Zhang Hao</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>204.10</td><td>75.58 (5)</td><td>128.52 (11)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>9</td><td><a href="/athletes/136858">Julianne Séguin</a> / <a href="/athletes/136859">Charlie Bilodeau</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>204.02</td><td>67.52 (12)</td><td>136.50 (8)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>10</td><td><a href="/athletes/119109">Nicole Della Monica</a> / <a href="/athletes/127941">Matteo Guarise</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>202.74</td><td>74.00 (9)</td><td>128.74 (10)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>11</td><td><a href="/athletes/127479">Kirsten Moore-Towers</a> / <a href="/athletes/136860">Michael Marinaro</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>198.11</td><td>65.68 (13)</td><td>132.43 (9)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>12</td><td><a href="/athletes/137823">Kristina Astakhova</a> / <a href="/athletes/137835">Aleksey Rogonov</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>194.45</td><td>70.52 (10)</td><td>123.93 (13)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>13</td><td><a href="/athletes/137942">Ryom Tae-Ok</a> / <a href="/athletes/137943">Kim Ju-Sik</a></td><td><a href="/countries/PRK"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/PRK.png" />PRK</a></td><td>193.63</td><td>69.40 (11)</td><td>124.23 (12)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>14</td><td><a href="/athletes/137023">Anna Dušková</a> / <a href="/athletes/137025">Martin Bidař</a></td><td><a href="/countries/CZE"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CZE.png" />CZE</a></td><td>186.33</td><td>63.25 (15)</td><td>123.08 (14)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>15</td><td><a href="/athletes/138303">Alexa Scimeca Knierim</a> / <a href="/athletes/138307">Chris Knierim</a></td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>185.82</td><td>65.55 (14)</td><td>120.27 (15)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>16</td><td><a href="/athletes/137285">Annika Hocke</a> / <a href="/athletes/137288">Ruben Blommaert</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>171.98</td><td>63.04 (16)</td><td>108.94 (16)</td><td></td><td></td><td></td></tr><tr class="" style=""><td>17 r1/2</td><td><a href="/athletes/127561">Peng Cheng</a> / <a href="/athletes/136963">Jin Yang</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>62.61</td><td>62.61 (17)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>18 r1/2</td><td><a href="/athletes/136685">Ekaterina Alexandrovskaya</a> / <a href="/athletes/136687">Harley Windsor</a></td><td><a href="/countries/AUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUS.png" />AUS</a></td><td>61.55</td><td>61.55 (18)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>19 r1/2</td><td><a href="/athletes/137368">Paige Conners</a> / <a href="/athletes/127909">Evgeni Krasnopolski</a></td><td><a href="/countries/ISR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ISR.png" />ISR</a></td><td>60.35</td><td>60.35 (19)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>20 r1/2</td><td><a href="/athletes/119107">Miriam Ziegler</a> / <a href="/athletes/127347">Severin Kiefer</a></td><td><a href="/countries/AUT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUT.png" />AUT</a></td><td>58.80</td><td>58.80 (20)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>21 r1/2</td><td><a href="/athletes/137458">Miu Suzaki</a> / <a href="/athletes/127989">Ryuichi Kihara</a></td><td><a href="/countries/JPN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/JPN.png" />JPN</a></td><td>57.74</td><td>57.74 (21)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td>22 r1/2</td><td><a href="/athletes/137565">Kim Gyu-Eun</a> / <a href="/athletes/137569">Alex Gam</a></td><td><a href="/countries/KOR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/KOR.png" />KOR</a></td><td>42.93</td><td>42.93 (22)</td><td>–</td><td></td><td></td><td></td></tr></table><h2>Short Program</h2><table class="biodata"><tr><th>Date</th><td>14 February 2018 — 10:00</td></tr><tr class="referees" style=""><th>Judge #1</th><td style="width: 400px"><a href="/athletes/5001751">Deborah Noyes</a></td><td><a href="/countries/AUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUS.png" />AUS</a></td></tr><tr class="referees" style=""><th>Judge #2</th><td style="width: 400px"><a href="/athletes/5002532">Huang Feng</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td></tr><tr class="referees" style=""><th>Judge #3</th><td style="width: 400px"><a href="/athletes/5001263">Anthony Leroy</a></td><td><a href="/countries/FRA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/FRA.png" />FRA</a></td></tr><tr class="referees" style=""><th>Judge #4</th><td style="width: 400px"><a href="/athletes/5001239">Anna Kantor</a></td><td><a href="/countries/ISR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ISR.png" />ISR</a></td></tr><tr class="referees" style=""><th>Judge #5</th><td style="width: 400px"><a href="/athletes/5002770">Jeff Lukasik</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td></tr><tr class="referees" style=""><th>Judge #6</th><td style="width: 400px"><a href="/athletes/5005011">Zsuzsanna Vikarné-Homolya</a></td><td><a href="/countries/HUN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/HUN.png" />HUN</a></td></tr><tr class="referees" style=""><th>Judge #7</th><td style="width: 400px"><a href="/athletes/5001930">Elke Treitz</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td></tr><tr class="referees" style=""><th>Judge #8</th><td style="width: 400px"><a href="/athletes/5004848">Walter Toigo</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td></tr><tr class="referees" style=""><th>Judge #9</th><td style="width: 400px"><a href="/athletes/89578">Pekka Leskinen</a></td><td><a href="/countries/FIN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/FIN.png" />FIN</a></td></tr></table><table class="table table-striped"><thead><tr><th>Pos</th><th>Pair</th><th>NOC</th><th>Points</th><th>Technical Elements</th><th>Program Components</th><th>Deductions</th><th></th><th></th></tr></thead><tr class="" style=""><td>1</td><td><a href="/athletes/136958">Sui Wenjing</a> / <a href="/athletes/136961">Han Cong</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>82.39</td><td>44.49</td><td>37.90</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>2</td><td><a href="/athletes/137826">Yevgeniya Tarasova</a> / <a href="/athletes/137834">Vladimir Morozov</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>81.68</td><td>43.97</td><td>37.71</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>3</td><td><a href="/athletes/127477">Meagan Duhamel</a> / <a href="/athletes/127487">Eric Radford</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>76.82</td><td>41.26</td><td>35.56</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>4</td><td><a href="/athletes/101243">Aljona Sawtchenko</a> / <a href="/athletes/137290">Bruno Massot</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>76.59</td><td>39.16</td><td>37.43</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>5</td><td><a href="/athletes/136960">Yu Xiaoyu</a> / <a href="/athletes/101236">Zhang Hao</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>75.58</td><td>42.10</td><td>33.48</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>6</td><td><a href="/athletes/119132">Vanessa James</a> / <a href="/athletes/127755">Morgan Ciprès</a></td><td><a href="/countries/FRA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/FRA.png" />FRA</a></td><td>75.34</td><td>40.67</td><td>34.67</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>7</td><td><a href="/athletes/127939">Valentina Marchei</a> / <a href="/athletes/127942">Ondřej Hotárek</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>74.50</td><td>40.36</td><td>34.14</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>8</td><td><a href="/athletes/137827">Nataliya Zabiyako</a> / <a href="/athletes/137831">Aleksandr Enbert</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>74.35</td><td>40.13</td><td>34.22</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>9</td><td><a href="/athletes/119109">Nicole Della Monica</a> / <a href="/athletes/127941">Matteo Guarise</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>74.00</td><td>40.41</td><td>33.59</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>10</td><td><a href="/athletes/137823">Kristina Astakhova</a> / <a href="/athletes/137835">Aleksey Rogonov</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>70.52</td><td>38.93</td><td>31.59</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>11</td><td><a href="/athletes/137942">Ryom Tae-Ok</a> / <a href="/athletes/137943">Kim Ju-Sik</a></td><td><a href="/countries/PRK"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/PRK.png" />PRK</a></td><td>69.40</td><td>38.79</td><td>30.61</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>12</td><td><a href="/athletes/136858">Julianne Séguin</a> / <a href="/athletes/136859">Charlie Bilodeau</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>67.52</td><td>35.63</td><td>31.89</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>13</td><td><a href="/athletes/127479">Kirsten Moore-Towers</a> / <a href="/athletes/136860">Michael Marinaro</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>65.68</td><td>34.46</td><td>31.22</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>14</td><td><a href="/athletes/138303">Alexa Scimeca Knierim</a> / <a href="/athletes/138307">Chris Knierim</a></td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>65.55</td><td>34.18</td><td>31.37</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>15</td><td><a href="/athletes/137023">Anna Dušková</a> / <a href="/athletes/137025">Martin Bidař</a></td><td><a href="/countries/CZE"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CZE.png" />CZE</a></td><td>63.25</td><td>34.62</td><td>28.63</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>16</td><td><a href="/athletes/137285">Annika Hocke</a> / <a href="/athletes/137288">Ruben Blommaert</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>63.04</td><td>34.61</td><td>28.43</td><td>0.00</td><td><span class="label label-default"><abbrev title="Qualified">Q</abbrev></span></td><td></td></tr><tr class="" style=""><td>17</td><td><a href="/athletes/127561">Peng Cheng</a> / <a href="/athletes/136963">Jin Yang</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>62.61</td><td>33.50</td><td>30.11</td><td>-1.00</td><td></td><td></td></tr><tr class="" style=""><td>18</td><td><a href="/athletes/136685">Ekaterina Alexandrovskaya</a> / <a href="/athletes/136687">Harley Windsor</a></td><td><a href="/countries/AUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUS.png" />AUS</a></td><td>61.55</td><td>34.70</td><td>26.85</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>19</td><td><a href="/athletes/137368">Paige Conners</a> / <a href="/athletes/127909">Evgeni Krasnopolski</a></td><td><a href="/countries/ISR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ISR.png" />ISR</a></td><td>60.35</td><td>34.26</td><td>26.09</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>20</td><td><a href="/athletes/119107">Miriam Ziegler</a> / <a href="/athletes/127347">Severin Kiefer</a></td><td><a href="/countries/AUT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUT.png" />AUT</a></td><td>58.80</td><td>31.71</td><td>28.09</td><td>-1.00</td><td></td><td></td></tr><tr class="" style=""><td>21</td><td><a href="/athletes/137458">Miu Suzaki</a> / <a href="/athletes/127989">Ryuichi Kihara</a></td><td><a href="/countries/JPN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/JPN.png" />JPN</a></td><td>57.74</td><td>32.89</td><td>24.85</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>22</td><td><a href="/athletes/137565">Kim Gyu-Eun</a> / <a href="/athletes/137569">Alex Gam</a></td><td><a href="/countries/KOR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/KOR.png" />KOR</a></td><td>42.93</td><td>21.04</td><td>22.89</td><td>-1.00</td><td></td><td></td></tr></table><h2>Free Skating</h2><table class="biodata"><tr><th>Date</th><td>15 February 2018 — 10:30</td></tr><tr class="referees" style=""><th>Judge #1</th><td style="width: 400px"><a href="/athletes/89578">Pekka Leskinen</a></td><td><a href="/countries/FIN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/FIN.png" />FIN</a></td></tr><tr class="referees" style=""><th>Judge #2</th><td style="width: 400px"><a href="/athletes/5004939">Yelena Fomina</a></td><td><a href="/countries/RUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/RUS.png" />RUS</a></td></tr><tr class="referees" style=""><th>Judge #3</th><td style="width: 400px"><a href="/athletes/5002532">Huang Feng</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td></tr><tr class="referees" style=""><th>Judge #4</th><td style="width: 400px"><a href="/athletes/5001263">Anthony Leroy</a></td><td><a href="/countries/FRA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/FRA.png" />FRA</a></td></tr><tr class="referees" style=""><th>Judge #5</th><td style="width: 400px"><a href="/athletes/5004574">Tamie Campbell</a></td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td></tr><tr class="referees" style=""><th>Judge #6</th><td style="width: 400px"><a href="/athletes/5002707">Jana Baudyšová</a></td><td><a href="/countries/CZE"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CZE.png" />CZE</a></td></tr><tr class="referees" style=""><th>Judge #7</th><td style="width: 400px"><a href="/athletes/5005011">Zsuzsanna Vikarné-Homolya</a></td><td><a href="/countries/HUN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/HUN.png" />HUN</a></td></tr><tr class="referees" style=""><th>Judge #8</th><td style="width: 400px"><a href="/athletes/5001751">Deborah Noyes</a></td><td><a href="/countries/AUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUS.png" />AUS</a></td></tr></table><table class="table table-striped"><thead><tr><th>Pos</th><th>Pair</th><th>NOC</th><th>Points</th><th>Technical Elements</th><th>Program Components</th><th>Deductions</th><th></th><th></th></tr></thead><tr class="" style=""><td>1</td><td><a href="/athletes/101243">Aljona Sawtchenko</a> / <a href="/athletes/137290">Bruno Massot</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>159.31</td><td>82.07</td><td>77.24</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>2</td><td><a href="/athletes/127477">Meagan Duhamel</a> / <a href="/athletes/127487">Eric Radford</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>153.33</td><td>79.86</td><td>73.47</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>3</td><td><a href="/athletes/136958">Sui Wenjing</a> / <a href="/athletes/136961">Han Cong</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>153.08</td><td>76.29</td><td>76.79</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>4</td><td><a href="/athletes/137826">Yevgeniya Tarasova</a> / <a href="/athletes/137834">Vladimir Morozov</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>143.25</td><td>70.08</td><td>74.17</td><td>-1.00</td><td></td><td></td></tr><tr class="" style=""><td>5</td><td><a href="/athletes/119132">Vanessa James</a> / <a href="/athletes/127755">Morgan Ciprès</a></td><td><a href="/countries/FRA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/FRA.png" />FRA</a></td><td>143.19</td><td>71.59</td><td>71.60</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>6</td><td><a href="/athletes/127939">Valentina Marchei</a> / <a href="/athletes/127942">Ondřej Hotárek</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>142.09</td><td>73.94</td><td>68.15</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>7</td><td><a href="/athletes/137827">Nataliya Zabiyako</a> / <a href="/athletes/137831">Aleksandr Enbert</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>138.53</td><td>70.36</td><td>68.17</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>8</td><td><a href="/athletes/136858">Julianne Séguin</a> / <a href="/athletes/136859">Charlie Bilodeau</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>136.50</td><td>71.28</td><td>65.22</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>9</td><td><a href="/athletes/127479">Kirsten Moore-Towers</a> / <a href="/athletes/136860">Michael Marinaro</a></td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>132.43</td><td>70.42</td><td>62.01</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>10</td><td><a href="/athletes/119109">Nicole Della Monica</a> / <a href="/athletes/127941">Matteo Guarise</a></td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>128.74</td><td>64.60</td><td>65.14</td><td>-1.00</td><td></td><td></td></tr><tr class="" style=""><td>11</td><td><a href="/athletes/136960">Yu Xiaoyu</a> / <a href="/athletes/101236">Zhang Hao</a></td><td><a href="/countries/CHN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CHN.png" />CHN</a></td><td>128.52</td><td>62.98</td><td>67.54</td><td>-2.00</td><td></td><td></td></tr><tr class="" style=""><td>12</td><td><a href="/athletes/137942">Ryom Tae-Ok</a> / <a href="/athletes/137943">Kim Ju-Sik</a></td><td><a href="/countries/PRK"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/PRK.png" />PRK</a></td><td>124.23</td><td>63.65</td><td>60.58</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>13</td><td><a href="/athletes/137823">Kristina Astakhova</a> / <a href="/athletes/137835">Aleksey Rogonov</a></td><td><a href="/countries/ROC"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROC.png" />ROC</a></td><td>123.93</td><td>62.17</td><td>63.76</td><td>-2.00</td><td></td><td></td></tr><tr class="" style=""><td>14</td><td><a href="/athletes/137023">Anna Dušková</a> / <a href="/athletes/137025">Martin Bidař</a></td><td><a href="/countries/CZE"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CZE.png" />CZE</a></td><td>123.08</td><td>64.34</td><td>58.74</td><td>0.00</td><td></td><td></td></tr><tr class="" style=""><td>15</td><td><a href="/athletes/138303">Alexa Scimeca Knierim</a> / <a href="/athletes/138307">Chris Knierim</a></td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>120.27</td><td>60.57</td><td>60.70</td><td>-1.00</td><td></td><td></td></tr><tr class="" style=""><td>16</td><td><a href="/athletes/137285">Annika Hocke</a> / <a href="/athletes/137288">Ruben Blommaert</a></td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>108.94</td><td>53.79</td><td>55.15</td><td>0.00</td><td></td><td></td></tr></table>
+</div>
+</body>
+<footer class="footer">
+<br>
+<div class="panel panel-info">
+<div class="panel-heading">
+<h3 class="panel-title">
+<span class="glyphicon glyphicon-info-sign"></span>
+Did you know?
+</h3>
+</div>
+<div class="panel-body">
+<p>The first time the Olympic torch relay was held was for the 1936 Olympics. The idea was conceived by <a href="/athletes/921849">Carl Diem</a>, who proposed the flame would be lit in Ancient Olympia.</p>
+
+
+</div>
+</div>
+<div class="container">
+<p>
+<a href="/users/sign_in">Login</a>
+|
+<a href="/statistics/site">Statistics</a>
+|
+<a href="/static/about">About</a>
+|
+<a href="/static/faq">FAQ</a>
+|
+<a href="/feedbacks/new">Feedback</a>
+</p>
+<p>
+&copy; <a href="/static/about">OlyMADMen</a> 2006 — 2026
+</p>
+</div>
+</footer>
+
+<script src="/assets/lightbox.min-a06f7b5a37bdc88a78a48f95b9149ca917761a07bffb855a6d73c1a435e16552.js"></script>
+<script>
+  $('.footnote').tooltip();
+</script>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Olympedia – Four, Men</title>
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="c71BPRSJQIrbM1XrcQuZAVpmjMWQrcNqX8JuhovM9PYfhy6FMVCkHQphNeLUM9IhWX04qQkUHbQMVCXPhMhvKw" />
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<meta content="EN" http-equiv="content-language">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<link rel="stylesheet" href="/assets/bootstrap.min-03423cd68c2bff228a73520e849f02d78d1236de443661f3f5dcd658dd9cbc46.css" media="all" />
+<link rel="stylesheet" href="/assets/bootstrap-sortable-515ee97c8b372ddae7796a36ec518e0785e0e3d3d266162ba2c44a3623540f7b.css" media="all" />
+<link rel="stylesheet" href="/assets/jquery-ui-1.11.4.min-35aebb4aa1818460c44d32da4f18101d34f332741a347654907911af0d145e88.css" media="all" />
+<link rel="stylesheet" href="/assets/lightbox-3afc0e08d652072ea73df78af7d454f122da80b9124d782fb609a7b4b05e0197.css" media="screen" />
+<link rel="stylesheet" href="/assets/application-4f84d527cff438ca091e50578c30f46bea0e80f407f0317732495990ae6f2d0f.css" media="all" data-turbolinks-track="true" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v10.0.0/ol.css" media="screen" />
+<script src="https://cdn.jsdelivr.net/npm/ol@v10.0.0/dist/ol.js"></script>
+<script src="/assets/omm-34ac1a3b4884461c87bafa8ec1c1c21bcc434c53c51d3b1f82d1dff57ad3856b.js"></script>
+<script src="/assets/jquery-1.11.2.min-224c81cc15edb399b9465fc371dffb02e6fe4c043716571b49b1a7b2bcc09ef1.js"></script>
+<script src="/assets/jquery-ui-1.11.4.min-96b45d6922993b35cca7b07ede8f0bf64353715e3729b9019eb2e46a8737dac8.js"></script>
+<script src="/assets/jquery-ujs-f09ebd8e2bbe3d80718935c572e83dbb10f72e7a2aec58b193ee1e2e2e8e373a.js"></script>
+<script src="/assets/bootstrap.min-2b9640a7175349197c70d8b752f484837518c6cbdce416dead60cdeebd875294.js"></script>
+<script src="/assets/moment-93e00e6729db142363a35d17328084c3bd3d62304ecd27f91e9c954550daa1ce.js"></script>
+<script src="/assets/bootstrap-sortable-e790a4de58d52fde6861014956b371ac860d665b62c23af929a33a9f39e84d04.js"></script>
+
+</head>
+
+<body>
+<div class="navbar navbar-default navbar-fixed-top" role="navigation">
+<div class="navbar-header">
+<div class="button navbar-toggle" data-target=".navbar-ex1-collapse" data-toggle="collapse" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar">
+<span class="icon-bar">
+<span class="icon-bar"></span>
+</span>
+</span>
+</div>
+<a class="navbar-brand" href="/" style="padding-top: 10px">
+<img height="30px" src="/images/olymadmen.png" width="30px">
+</a>
+<a class="navbar-brand" href="/">Olympedia</a>
+</div>
+<div class="collapse navbar-collapse navbar-ex1-collapse">
+<ul class="nav navbar-nav">
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Athletes
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/athletes/advanced_search">Advanced search</a></li>
+<li><a href="/horses">Horse search</a></li>
+<li><a href="/family_relations">Related Olympians</a></li>
+<li><a href="/counts">Counts</a></li>
+<li><a href="/athletes/doubles">Doubles</a></li>
+<li><a href="/athletes/lists">Lists</a></li>
+<li><a href="/athletes/country_representation">Country representation</a></li>
+<li class="divider"></li>
+<li><a href="/athletes">Athletes</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Countries
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/countries/head_to_head">Head-to-head</a></li>
+<li><a href="/countries/best_results">Best results</a></li>
+<li><a href="/countries/comparison">Results comparison</a></li>
+<li class="divider"></li>
+<li><a href="/countries">Countries</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Games
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/editions">Games</a></li>
+<li><a href="/editions/medals">Medals</a></li>
+<li><a href="/editions/results">Results</a></li>
+<li><a href="/ceremonies">Opening ceremony</a></li>
+<li><a href="/venues/menu">Venues</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Sports
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/sports">Disciplines &amp; Sports</a></li>
+<li><a href="/event_names">Events</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+IOC
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/organizations">Organizations</a></li>
+<li><a href="/definitions">Definitions</a></li>
+<li><a href="/awards">Awards</a></li>
+<li><a href="/meetings">Meetings</a></li>
+<li><a href="/ioc/host_cities">Host city selection</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Statistics
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li></li>
+<li><a href="/statistics/medal/country">Medals by country</a></li>
+<li><a href="/statistics/medal/athlete">Medals by athlete</a></li>
+<li><a href="/statistics/medal_table">Medal tables</a></li>
+<li><a href="/statistics/participation">Participations</a></li>
+<li><a href="/records">Olympic Records</a></li>
+<li><a href="/statistics/age">Age records</a></li>
+<li><a href="/statistics/age_at_death">Age at death</a></li>
+<li><a href="/lists">Lists</a></li>
+<li><a href="/today">Today</a></li>
+<li></li>
+<li class="divider"></li>
+<li><a href="/statistics">Statistics</a></li>
+</ul>
+</li>
+
+
+
+
+<li><a href="/feedbacks/new">Feedback</a></li>
+<form class="navbar-form navbar-left" role="search" action="/athletes/quick_search" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" autocomplete="off" /><input type="hidden" name="authenticity_token" value="tlC0PvEEun-E7KU1nr4_IWfOhZ3VYpZY0qG8JXFnKjZYTsDl-nsJvsbUmxdJwx0hhWbNKUd_PfCJZ4e7dicfsg" autocomplete="off" /><div class="form-group">
+<input type="text" name="query" id="query" class="form-control" placeholder="Athlete search" />
+</div>
+<input type="submit" name="commit" value="Go" class="btn btn-default" data-disable-with="Go" />
+</form>
+</ul>
+</div>
+</div>
+<div class="container">
+<ol class="breadcrumb">
+<li>
+<a href="/">Home</a>
+</li>
+<li><a href="/editions">Games</a></li><li><a href="/editions/57">2010 Winter Olympics</a></li><li><a href="/editions/57/sports/BOB">Bobsleigh</a></li><li class="active">Four, Men</li>
+</ol>
+<div><form class="form-inline form-inline-header"><select name="id" id="same_games_select" class="form-control"><option value="">Other 2010 bobsleigh events</option>
+<option value="924240">Two, Men</option>
+<option value="924254">Two, Women</option></select><script>$('#same_games_select').change(function(){location.href='/results/' + $('#same_games_select').val();})</script></form> | <form class="form-inline form-inline-header"><select name="id" id="other_games_select" class="form-control"><option value="">In other Games</option>
+<option value="246">1932</option>
+<option value="260">1936</option>
+<option value="274">1948</option>
+<option value="288">1952</option>
+<option value="302">1956</option>
+<option value="316">1964</option>
+<option value="330">1968</option>
+<option value="340">1972</option>
+<option value="354">1976</option>
+<option value="368">1980</option>
+<option value="382">1984</option>
+<option value="396">1988</option>
+<option value="410">1992</option>
+<option value="424">1994</option>
+<option value="438">1998</option>
+<option value="450">2002</option>
+<option value="467">2006</option>
+<option value="350040">2014</option></select><script>$('#other_games_select').change(function(){location.href='/results/' + $('#other_games_select').val();})</script></form> | <a href="/event_names/141">Event type</a></div><h1 class="event_title">Four, Men<small></small></h1><table class="biodata"><tr><th>Date</th><td>26 – 27 February 2010</td></tr><tr><th>Status</th><td>Olympic</td></tr><tr><th>Location</th><td><a href="/venues/182">Whistler Sliding Centre, Whistler</a></td></tr><tr><th>Participants</th><td><a href="/events/924247">101 from 17 countries</a></td></tr><tr><th>Format</th><td colspan="2">Four runs, total time determined placement. Only the best 20 teams contest the final run.</td></tr><tr><th valign="top">Details</th><td>Curves: 16<br>Length: 1450 m<br>Start Altitude: 928 m<br>Vertical Drop: 148 m</td></tr></table><div class="description"><p>The top performers of the 2009-2010 season had been the USA I crew piloted by <a href="/athletes/110656">Steve Holcomb</a> and the German crew of <a href="/athletes/101869">André Lange</a>. The Americans, 2009’s world champions, arrived at Vancouver as World Cup winners having dominated the first half of the season whilst Lange had swept the last four races of the series. The Latvian crew who placed between the USA and Germany in the standings did not compete in Vancouver as driver <a href="/athletes/110647">Jānis Miņins</a> had his appendix removed shortly before the Olympics began. <a href="/athletes/118682">Lyndon Rush</a> driving Canada I, the only other victor of the year’s World Cup besides Lange and Holcomb, was also expected to be a force to reckon with in his home country.</p>
+
+<p>Arguments over the course came to the fore again as the Netherlands crew pulled out of the event prior to the start citing issues over safety after the van Calker brothers had withdrawn from the team due to a crisis of confidence whilst Australia were forced to withdraw as they had simply ran out of athletes fit enough to compete. Nevertheless the event went ahead, and was dominated by the United States I crew driven by Steve Holcomb, who had the fastest time on each of the first three runs. Lyndon Rush, driving the Canada I bobsleigh was in second in each of the first three runs, and the Germany I bobsleigh, driven by Two Man bobsleigh gold medallist André Lange, was third in each of the first three runs. However, on the last run, Germany I put in a tremendous time, the fastest of the run. This put pressure on the Canadian crew and, although theirs was the second fastest time, their combined time of 3:24.85 was just 0.01 seconds behind Lange’s crew. Holcomb was only third fastest on the final run, but still maintained his overall lead to win by 0.38 seconds. Interestingly this was the first time Lange and his team mate <a href="/athletes/101871">Kevin Kuske</a> had not won the gold medal when entering an Olympic bobsleigh event!</p>
+
+<p>Holcomb’s USA I bob was a distinctive sight in the bobsleigh world. With a distinctive jet black paint job the bob and crew had become known as the “Night Train” and had even cashed in with a range of merchandising based around this image. Their victory was the first by a male American crew since the long ago days of the first post-war Winter Games in 1948. Holcomb’s victory was more remarkable as in 2007-08 he was having progressive loss of vision and was threatened with blindness due to a condition called keratoconus. It led him to contemplate suicide but a surgery restored his vision.</p>
+
+<p>In addition to a large number of accidents during training five teams crashed during competition though thankfully no serious injuries were caused.</p>
+</div><table class="table table-striped"><thead><tr><th>Pos</th><th>Competitors</th><th>NOC</th><th>Time</th><th>Run #1</th><th>Run #2</th><th>Run #3</th><th>Run #4</th><th></th><th></th><th></th></tr></thead><tr class="" style=""><td>1</td><td>United States 1</td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>3:24.46</td><td>50.89 (1)</td><td>50.86 (1)</td><td>51.19 (1)</td><td>51.52 (3)</td><td><span class="Gold">Gold</span></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/110656">Steve Holcomb</a> • <a href="/athletes/110987">Steve Mesler</a> • <a href="/athletes/110992">Curt Tomasevicz</a> • <a href="/athletes/118671">Justin Olsen</a></td></tr><tr class="" style=""><td>2</td><td>Germany 1</td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>3:24.84</td><td>51.14 (=3)</td><td>51.05 (3)</td><td>51.29 (3)</td><td>51.36 (1)</td><td><span class="Silver">Silver</span></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/101869">André Lange</a> • <a href="/athletes/101871">Kevin Kuske</a> • <a href="/athletes/118615">Alexander Rödiger</a> • <a href="/athletes/110998">Martin Putze</a></td></tr><tr class="" style=""><td>3</td><td>Canada 1</td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>3:24.85</td><td>51.12 (2)</td><td>51.03 (2)</td><td>51.24 (2)</td><td>51.46 (2)</td><td><span class="Bronze">Bronze</span></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/118682">Lyndon Rush</a> • <a href="/athletes/110650">David Bissett</a> • <a href="/athletes/101957">Lascelles Brown</a> • <a href="/athletes/118626">Chris le Bihan</a></td></tr><tr class="" style=""><td>4</td><td>Germany 2</td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>3:25.58</td><td>51.14 (=3)</td><td>51.36 (7)</td><td>51.45 (4)</td><td>51.63 (6)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/118714">Thomas Florschütz</a> • <a href="/athletes/118707">Ronny Listner</a> • <a href="/athletes/118617">Andreas Barucha</a> • <a href="/athletes/118704">Richy Adjei</a></td></tr><tr class="" style=""><td>5</td><td>Canada 2</td><td><a href="/countries/CAN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CAN.png" />CAN</a></td><td>3:25.60</td><td>51.27 (6)</td><td>51.29 (6)</td><td>51.50 (5)</td><td>51.54 (4)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/91934">Pierre Lueders</a> • <a href="/athletes/118670">Justin Kripps</a> • <a href="/athletes/118693">Neville Wright</a> • <a href="/athletes/118664">Jesse Lumsden</a></td></tr><tr class="" style=""><td>6</td><td>Switzerland</td><td><a href="/countries/SUI"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/SUI.png" />SUI</a></td><td>3:25.71</td><td>51.31 (8)</td><td>51.13 (4)</td><td>51.70 (=8)</td><td>51.57 (5)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/110642">Ivo Rüegg</a> • <a href="/athletes/110999">Thomas Lamparter</a> • <a href="/athletes/99898">Cédric Grand</a> • <a href="/athletes/101879">Beat Hefti</a></td></tr><tr class="" style=""><td>7</td><td>Germany 3</td><td><a href="/countries/GER"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GER.png" />GER</a></td><td>3:26.06</td><td>51.18 (5)</td><td>51.41 (10)</td><td>51.70 (=8)</td><td>51.77 (9)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/118674">Karl Angerer</a> • <a href="/athletes/119981">Andreas Bredau</a> • <a href="/athletes/118614">Alex Mann</a> • <a href="/athletes/118653">Gregor Bermbach</a></td></tr><tr class="" style=""><td>8</td><td>Russian Federation 3</td><td><a href="/countries/RUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/RUS.png" />RUS</a></td><td>3:26.13</td><td>51.49 (10)</td><td>51.16 (5)</td><td>51.67 (7)</td><td>51.81 (11)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/99962">Yevgeny Popov</a> • <a href="/athletes/119988">Denis Moiseychenkov</a> • <a href="/athletes/119987">Andrey Yurkov</a> • <a href="/athletes/118612">Aleksey Kireyev</a></td></tr><tr class="" style=""><td>=9</td><td>Russian Federation 1</td><td><a href="/countries/RUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/RUS.png" />RUS</a></td><td>3:26.25</td><td>51.32 (9)</td><td>51.40 (9)</td><td>51.78 (11)</td><td>51.75 (8)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/118637">Dmitry Abramovich</a> • <a href="/athletes/110655">Roman Oreshnikov</a> • <a href="/athletes/101887">Dmitry Styopushkin</a> • <a href="/athletes/118708">Sergey Prudnikov</a></td></tr><tr class="" style=""><td>=9</td><td>Italy</td><td><a href="/countries/ITA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ITA.png" />ITA</a></td><td>3:26.25</td><td>51.57 (13)</td><td>51.38 (8)</td><td>51.62 (6)</td><td>51.68 (7)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/110639">Simone Bertazzo</a> • <a href="/athletes/119986">Danilo Santarsiero</a> • <a href="/athletes/110652">Samuele Romanini</a> • <a href="/athletes/118692">Mirko Turri</a></td></tr><tr class="" style=""><td>11</td><td>Latvia</td><td><a href="/countries/LAT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/LAT.png" />LAT</a></td><td>3:26.65</td><td>51.60 (14)</td><td>51.42 (=11)</td><td>51.85 (12)</td><td>51.78 (10)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/118642">Edgars Maskalāns</a> • <a href="/athletes/111021">Mihails Arhipovs</a> • <a href="/athletes/118703">Raivis Broks</a> • <a href="/athletes/118700">Pāvels Tulubjevs</a></td></tr><tr class="" style=""><td>12</td><td>Czech Republic 1</td><td><a href="/countries/CZE"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CZE.png" />CZE</a></td><td>3:26.98</td><td>51.54 (12)</td><td>51.72 (13)</td><td>51.76 (10)</td><td>51.96 (12)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/101903">Ivo Danilevič</a> • <a href="/athletes/88075">Jan Kobián</a> • <a href="/athletes/118661">Jan Stokláska</a> • <a href="/athletes/118639">Dominik Suchý</a></td></tr><tr class="" style=""><td>13</td><td>United States 3</td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>3:27.32</td><td>51.69 (15)</td><td>51.42 (=11)</td><td>52.10 (13)</td><td>52.11 (13)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/101874">Mike Kohn</a> • <a href="/athletes/118694">Nick Cunningham</a> • <a href="/athletes/118660">Jamie Moriarty</a> • <a href="/athletes/101873">Bill Schuffenhauer</a></td></tr><tr class="" style=""><td>14</td><td>Poland</td><td><a href="/countries/POL"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/POL.png" />POL</a></td><td>3:28.53</td><td>51.94 (16)</td><td>51.96 (14)</td><td>52.35 (16)</td><td>52.28 (14)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/99933">Dawid Kupczyk</a> • <a href="/athletes/111002">Michał Zblewski</a> • <a href="/athletes/118701">Paweł Mróz</a> • <a href="/athletes/118684">Marcin Niewiara</a></td></tr><tr class="" style=""><td>15</td><td>Romania</td><td><a href="/countries/ROU"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/ROU.png" />ROU</a></td><td>3:28.89</td><td>52.05 (18)</td><td>52.00 (15)</td><td>52.34 (15)</td><td>52.50 (15)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/110659">Nicolae Istrate</a> • <a href="/athletes/111012">Ioan Dovalciuc</a> • <a href="/athletes/118659">Ionuț Andrei</a> • <a href="/athletes/118651">Florin Crăciun</a></td></tr><tr class="" style=""><td>16</td><td>Czech Republic 2</td><td><a href="/countries/CZE"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CZE.png" />CZE</a></td><td>3:29.13</td><td>52.00 (17)</td><td>52.09 (16)</td><td>52.43 (17)</td><td>52.61 (16)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/118662">Jan Vrba</a> • <a href="/athletes/118685">Martin Bohman</a> • <a href="/athletes/118696">Ondřej Kozlovský</a> • <a href="/athletes/110664">Miloš Veselý</a></td></tr><tr class="" style=""><td>17</td><td>Great Britain</td><td><a href="/countries/GBR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/GBR.png" />GBR</a></td><td>3:30.21</td><td>51.53 (11)</td><td>54.29 (22)</td><td>52.24 (14)</td><td>52.15 (20)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/118665">John Jackson</a> • <a href="/athletes/86912">Allyn Condon</a> • <a href="/athletes/118634">Dan Money</a> • <a href="/athletes/118655">Henry Nwume</a></td></tr><tr class="" style=""><td>18</td><td>Serbia</td><td><a href="/countries/SRB"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/SRB.png" />SRB</a></td><td>3:30.35</td><td>52.37 (20)</td><td>52.40 (17)</td><td>52.84 (19)</td><td>52.74 (17)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/101927">Vuk Rađenović</a> • <a href="/athletes/118691">Miloš Savić</a> • <a href="/athletes/118657">Igor Šarčević</a> • <a href="/athletes/118711">Slobodan Matijević</a></td></tr><tr class="" style=""><td>19</td><td>Republic of Korea</td><td><a href="/countries/KOR"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/KOR.png" />KOR</a></td><td>3:31.13</td><td>52.76 (23)</td><td>52.53 (18)</td><td>52.92 (20)</td><td>52.92 (18)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/100485">Gang Gwang-Bae</a> • <a href="/athletes/118680">Lee Jin-Hui</a> • <a href="/athletes/118676">Kim Dong-Hyeon</a> • <a href="/athletes/118677">Kim Jeong-Su</a></td></tr><tr class="" style=""><td>20</td><td>Croatia</td><td><a href="/countries/CRO"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/CRO.png" />CRO</a></td><td>3:31.53</td><td>52.58 (22)</td><td>52.69 (19)</td><td>53.15 (21)</td><td>53.11 (19)</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/101928">Ivan Šola</a> • <a href="/athletes/118656">Igor Marić</a> • <a href="/athletes/83461">Slaven Krajačić</a> • <a href="/athletes/83459">Andraš Haklić</a> • <a href="/athletes/118688">Mate Mezulić</a></td></tr><tr class="" style=""><td>21</td><td>Japan</td><td><a href="/countries/JPN"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/JPN.png" />JPN</a></td><td>2:38.78</td><td>52.09 (19)</td><td>54.16 (21)</td><td>52.53 (18)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/97995">Hiroshi Suzuki</a> • <a href="/athletes/110663">Ryuichi Kobayashi</a> • <a href="/athletes/101914">Shinji Doigawa</a> • <a href="/athletes/118687">Masaru Miyauchi</a></td></tr><tr class="" style=""><td><span class="label label-primary"><abbrev title="Did Not Finish">DNF</abbrev></span></td><td>Slovakia</td><td><a href="/countries/SVK"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/SVK.png" />SVK</a></td><td>–</td><td>55.25 (25)</td><td>– (<span class="label label-primary"><abbrev title="Did Not Start">DNS</abbrev></span>)</td><td>–</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/101920">Milan Jagnešák</a> • <a href="/athletes/88994">Marcel Lopuchovský</a> • <a href="/athletes/119949">Petr Narovec</a> • <a href="/athletes/56702">Martin Tešovič</a></td></tr><tr class="" style=""><td><span class="label label-primary"><abbrev title="Did Not Finish">DNF</abbrev></span></td><td>Austria</td><td><a href="/countries/AUT"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/AUT.png" />AUT</a></td><td>–</td><td>53.64 (24)</td><td>– (<span class="label label-primary"><abbrev title="Did Not Start">DNS</abbrev></span>)</td><td>–</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/101899">Wolfgang Stampfer</a> • <a href="/athletes/118627">Christian Hackl</a> • <a href="/athletes/118669">Jürgen Mayer</a> • <a href="/athletes/119985">Johannes Wipplinger</a></td></tr><tr class="" style=""><td><span class="label label-primary"><abbrev title="Did Not Finish">DNF</abbrev></span></td><td>Russian Federation 2</td><td><a href="/countries/RUS"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/RUS.png" />RUS</a></td><td>–</td><td>52.52 (21)</td><td>– (<span class="label label-primary"><abbrev title="Did Not Start">DNS</abbrev></span>)</td><td>–</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/100473">Aleksandr Zubkov</a> • <a href="/athletes/101906">Filipp Yegorov</a> • <a href="/athletes/118638">Dmitry Trunenkov</a> • <a href="/athletes/118702">Pyotr Moiseyev</a></td></tr><tr class="" style=""><td><span class="label label-primary"><abbrev title="Did Not Finish">DNF</abbrev></span></td><td>United States 2</td><td><a href="/countries/USA"><img style="padding-right: 2px; vertical-align: middle" src="https://olympedia-flags.s3.eu-central-1.amazonaws.com/USA.png" />USA</a></td><td>–</td><td>51.30 (7)</td><td>53.41 (20)</td><td>– (<span class="label label-primary"><abbrev title="Did Not Start">DNS</abbrev></span>)</td><td>–</td><td></td><td></td><td></td></tr><tr class="" style=""><td></td><td colspan="13"><a href="/athletes/118666">John Napier</a> • <a href="/athletes/118625">Chris Fogt</a> • <a href="/athletes/118712">Steve Langton</a> • <a href="/athletes/118630">Chuck Berkeley</a></td></tr></table><form class="form-inline"><select name="id" id="sub_select_for_924247_runs" class="form-control"><option value="">Parts</option>
+<option value="924248">Run #1</option>
+<option value="924249">Run #2</option>
+<option value="924250">Run #3</option>
+<option value="924251">Run #4</option></select><script>$('#sub_select_for_924247_runs').change(function() {location.href='/results/' + $('#sub_select_for_924247_runs').val()})</script></form><form class="form-inline"><select name="id" id="sub_select_for_924247_standings" class="form-control"><option value="">Standings</option>
+<option value="924252">Standings after Run #2</option>
+<option value="924253">Standings after Run #3</option></select><script>$('#sub_select_for_924247_standings').change(function() {location.href='/results/' + $('#sub_select_for_924247_standings').val()})</script></form>
+</div>
+</body>
+<footer class="footer">
+<br>
+<div class="panel panel-info">
+<div class="panel-heading">
+<h3 class="panel-title">
+<span class="glyphicon glyphicon-info-sign"></span>
+Did you know?
+</h3>
+</div>
+<div class="panel-body">
+<p>The sport of luge made its Olympic débute in Innsbruck, 1964. It was overshadowed by the death of one of the competitors, as British slider <a href="/athletes/1200042">Kazimierz Kay-Skrzypecki</a> was killed in a training run.</p>
+
+
+</div>
+</div>
+<div class="container">
+<p>
+<a href="/users/sign_in">Login</a>
+|
+<a href="/statistics/site">Statistics</a>
+|
+<a href="/static/about">About</a>
+|
+<a href="/static/faq">FAQ</a>
+|
+<a href="/feedbacks/new">Feedback</a>
+</p>
+<p>
+&copy; <a href="/static/about">OlyMADMen</a> 2006 — 2026
+</p>
+</div>
+</footer>
+
+<script src="/assets/lightbox.min-a06f7b5a37bdc88a78a48f95b9149ca917761a07bffb855a6d73c1a435e16552.js"></script>
+<script>
+  $('.footnote').tooltip();
+</script>
+</html>
