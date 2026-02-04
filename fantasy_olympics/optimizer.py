@@ -177,10 +177,10 @@ class DraftOptimizer:
         rosters.append(roster_max_return)
         
         # 2. Maximum Sharpe ratio (return per unit risk)
-        sharpe_pred = predictions_with_uncertainty.copy()
+        sharpe_pred = predictions_with_uncertainty.copy().reset_index(drop=True)
         sharpe_pred["Sharpe"] = (
-            sharpe_pred["Mean_Points"] / 
-            (sharpe_pred["Std_Points"] + EPSILON)  # Add small constant to avoid div by 0
+            sharpe_pred["Mean_Points"].values /
+            (sharpe_pred["Std_Points"].values + EPSILON)  # Add small constant to avoid div by 0
         )
         
         available_countries = []
@@ -221,25 +221,29 @@ class DraftOptimizer:
         }
         rosters.append(roster_sharpe)
         
-        # 3. Conservative (optimize P25)
-        conservative_pred = predictions_with_uncertainty[["Country", "P25_Points"]].copy()
-        conservative_pred = conservative_pred.rename(columns={"P25_Points": "Total_Points"})
-        roster_conservative = self.optimize(conservative_pred, country_costs)
-        roster_conservative["strategy"] = "Conservative (P25)"
-        rosters.append(roster_conservative)
-        
-        # 4. Aggressive (optimize P75)
-        aggressive_pred = predictions_with_uncertainty[["Country", "P75_Points"]].copy()
-        aggressive_pred = aggressive_pred.rename(columns={"P75_Points": "Total_Points"})
-        roster_aggressive = self.optimize(aggressive_pred, country_costs)
-        roster_aggressive["strategy"] = "Aggressive (P75)"
-        rosters.append(roster_aggressive)
+        # 3. Conservative (optimize P20 or P25)
+        conservative_col = "P20_Points" if "P20_Points" in predictions_with_uncertainty.columns else "P25_Points"
+        if conservative_col in predictions_with_uncertainty.columns:
+            conservative_pred = predictions_with_uncertainty[["Country", conservative_col]].copy()
+            conservative_pred = conservative_pred.rename(columns={conservative_col: "Total_Points"})
+            roster_conservative = self.optimize(conservative_pred, country_costs)
+            roster_conservative["strategy"] = f"Conservative ({conservative_col.replace('_Points', '')})"
+            rosters.append(roster_conservative)
+
+        # 4. Aggressive (optimize P80 or P75)
+        aggressive_col = "P80_Points" if "P80_Points" in predictions_with_uncertainty.columns else "P75_Points"
+        if aggressive_col in predictions_with_uncertainty.columns:
+            aggressive_pred = predictions_with_uncertainty[["Country", aggressive_col]].copy()
+            aggressive_pred = aggressive_pred.rename(columns={aggressive_col: "Total_Points"})
+            roster_aggressive = self.optimize(aggressive_pred, country_costs)
+            roster_aggressive["strategy"] = f"Aggressive ({aggressive_col.replace('_Points', '')})"
+            rosters.append(roster_aggressive)
         
         # 5. Minimum variance (risk-adjusted return)
-        min_var_pred = predictions_with_uncertainty.copy()
+        min_var_pred = predictions_with_uncertainty.copy().reset_index(drop=True)
         # Penalize expected return by half the standard deviation to favor lower volatility
         min_var_pred["Adjusted_Points"] = (
-            min_var_pred["Mean_Points"] - RISK_PENALTY * min_var_pred["Std_Points"]
+            min_var_pred["Mean_Points"].values - RISK_PENALTY * min_var_pred["Std_Points"].values
         )
         min_var_pred = min_var_pred[["Country", "Adjusted_Points"]].copy()
         min_var_pred = min_var_pred.rename(columns={"Adjusted_Points": "Total_Points"})

@@ -236,27 +236,112 @@ class Backtester:
     def generate_backtest_report(self, df, test_years=None):
         """
         Generate comprehensive backtest report.
-        
+
         Args:
             df: Full historical data
             test_years: List of years to test
-            
+
         Returns:
             dict: Complete backtest report
         """
         print("Running prediction backtest...")
         pred_results = self.backtest_predictions(df, test_years)
         pred_metrics = self.calculate_metrics(pred_results)
-        
+
         print("\nRunning optimizer backtest...")
         opt_results = self.backtest_optimizer(df, test_years)
         opt_metrics = self.calculate_optimizer_metrics(opt_results)
-        
+
+        print("\nRunning baseline comparison...")
+        baseline_results = self.backtest_baselines(df, test_years)
+
         report = {
             "prediction_metrics": pred_metrics,
             "optimizer_metrics": opt_metrics,
             "prediction_results": pred_results,
             "optimizer_results": opt_results,
+            "baseline_results": baseline_results,
         }
-        
+
         return report
+
+    def backtest_baselines(self, df, test_years=None):
+        """
+        Backtest baseline strategies for comparison.
+
+        Baselines:
+        - Lag-1: Use previous Olympics values
+        - Rolling-mean: Average of last 3 Olympics
+        - Greedy value-per-cost: Simple greedy without prediction
+
+        Args:
+            df: Full historical data
+            test_years: List of years to test
+
+        Returns:
+            list: Baseline results for each test year
+        """
+        all_years = sorted(df["Year"].unique())
+
+        if test_years is None:
+            test_years = [y for y in all_years
+                         if len([x for x in all_years if x < y]) >= 2]
+
+        country_costs = get_country_costs()
+        results = []
+
+        for test_year in test_years:
+            train_data = df[df["Year"] < test_year]
+            test_data = df[df["Year"] == test_year]
+
+            if len(train_data) == 0 or len(test_data) == 0:
+                continue
+
+            # Actual performance (oracle)
+            actual_totals = test_data.groupby("Country")["Points"].sum().reset_index()
+            actual_totals = actual_totals.rename(columns={"Points": "Total_Points"})
+
+            optimizer = DraftOptimizer(self.max_countries, self.max_budget)
+            oracle_roster = optimizer.optimize(actual_totals, country_costs)
+            oracle_points = oracle_roster["total_points"]
+
+            result = {
+                "year": test_year,
+                "oracle_points": oracle_points,
+            }
+
+            # Baseline 1: Lag-1
+            last_year = train_data["Year"].max()
+            lag1_totals = train_data[train_data["Year"] == last_year].groupby("Country")["Points"].sum().reset_index()
+            lag1_totals = lag1_totals.rename(columns={"Points": "Total_Points"})
+            lag1_roster = optimizer.optimize(lag1_totals, country_costs)
+            lag1_selected = [c["Country"] for c in lag1_roster["selected_countries"]]
+            lag1_actual = test_data[test_data["Country"].isin(lag1_selected)]["Points"].sum()
+
+            result["lag1_points"] = lag1_actual
+            result["lag1_efficiency"] = lag1_actual / oracle_points if oracle_points > 0 else 0
+
+            # Baseline 2: Rolling mean (last 3)
+            recent_years = sorted(train_data["Year"].unique())[-3:]
+            roll_totals = train_data[train_data["Year"].isin(recent_years)].groupby("Country")["Points"].mean().reset_index()
+            roll_totals = roll_totals.rename(columns={"Points": "Total_Points"})
+            roll_roster = optimizer.optimize(roll_totals, country_costs)
+            roll_selected = [c["Country"] for c in roll_roster["selected_countries"]]
+            roll_actual = test_data[test_data["Country"].isin(roll_selected)]["Points"].sum()
+
+            result["rolling_mean_points"] = roll_actual
+            result["rolling_mean_efficiency"] = roll_actual / oracle_points if oracle_points > 0 else 0
+
+            # Baseline 3: Greedy value-per-cost (using all historical average)
+            all_avg = train_data.groupby("Country")["Points"].mean().reset_index()
+            all_avg = all_avg.rename(columns={"Points": "Total_Points"})
+            greedy_roster = optimizer.optimize(all_avg, country_costs)
+            greedy_selected = [c["Country"] for c in greedy_roster["selected_countries"]]
+            greedy_actual = test_data[test_data["Country"].isin(greedy_selected)]["Points"].sum()
+
+            result["greedy_points"] = greedy_actual
+            result["greedy_efficiency"] = greedy_actual / oracle_points if oracle_points > 0 else 0
+
+            results.append(result)
+
+        return results

@@ -10,10 +10,11 @@ Winter Olympics fantasy draft optimization system.
 - Canonical dataset: `data_final/olympedia_winter_1994_2022_event_noc_placements.parquet`
 - 25,649 records | 8 Olympics (1994-2022) | 15 sports | 145 events | 117 NOCs
 
-**Track 2: Fantasy Draft Model** - IN PROGRESS
+**Track 2: Fantasy Draft Model** - COMPLETE
 - XGBoost prediction with portfolio optimization
 - Budget-constrained roster selection (max 10 countries, $100 budget)
-- See GOALS.md for current objectives
+- Hyperparameters tuned via time-series cross-validation
+- See GOALS.md for current status
 
 ## Coding Philosophy
 
@@ -32,8 +33,11 @@ source .claude/claude_env.sh
 # Data Pipeline (Track 1 - complete)
 make all              # Run complete pipeline
 
-# Fantasy Draft Model (Track 2)
-python example.py     # Full workflow demonstration
+# Fantasy Draft Model (Track 2 - complete)
+python -m fantasy_olympics.cli tune --model placement --iterations 50   # Tune hyperparameters
+python -m fantasy_olympics.cli train-placement                          # Train placement model
+python -m fantasy_olympics.cli predict-placement --year 2026            # Generate predictions
+python -m fantasy_olympics.cli draft                                     # Optimize roster
 
 # Tests
 python -m pytest tests/ -v
@@ -61,8 +65,10 @@ Data → Features → Predictor → Optimizer → Backtester
 - `data.py` - Historical data, fantasy scoring (Gold=3, Silver=2, Bronze=1)
 - `features.py` - Lagged features, rolling statistics
 - `predictor.py` - XGBoost regression with uncertainty (P25, P50, P75)
+- `placement_predictor.py` - Placement-based prediction (recommended)
 - `optimizer.py` - Greedy selection with 5 risk-aware strategies
 - `backtester.py` - Rolling-origin validation
+- `tuning.py` - Hyperparameter tuning with time-series CV
 
 ## Dependencies
 
