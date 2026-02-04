@@ -1,0 +1,786 @@
+[
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Men",
+    "result_id": "350000",
+    "result_url": "https://www.olympedia.org/results/350000"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Men",
+    "result_id": "350001",
+    "result_url": "https://www.olympedia.org/results/350001"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Men",
+    "result_id": "350002",
+    "result_url": "https://www.olympedia.org/results/350002"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Men",
+    "result_id": "350005",
+    "result_url": "https://www.olympedia.org/results/350005"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Men",
+    "result_id": "350008",
+    "result_url": "https://www.olympedia.org/results/350008"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Women",
+    "result_id": "350011",
+    "result_url": "https://www.olympedia.org/results/350011"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Women",
+    "result_id": "350012",
+    "result_url": "https://www.olympedia.org/results/350012"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Women",
+    "result_id": "350013",
+    "result_url": "https://www.olympedia.org/results/350013"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Women",
+    "result_id": "350016",
+    "result_url": "https://www.olympedia.org/results/350016"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Women",
+    "result_id": "350019",
+    "result_url": "https://www.olympedia.org/results/350019"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Sprint, Men",
+    "result_id": "350022",
+    "result_url": "https://www.olympedia.org/results/350022"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Pursuit, Men",
+    "result_id": "350023",
+    "result_url": "https://www.olympedia.org/results/350023"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres Mass Start, Men",
+    "result_id": "350024",
+    "result_url": "https://www.olympedia.org/results/350024"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "20 kilometres, Men",
+    "result_id": "350025",
+    "result_url": "https://www.olympedia.org/results/350025"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Men",
+    "result_id": "350026",
+    "result_url": "https://www.olympedia.org/results/350026"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "7.5 kilometres Sprint, Women",
+    "result_id": "350027",
+    "result_url": "https://www.olympedia.org/results/350027"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Pursuit, Women",
+    "result_id": "350028",
+    "result_url": "https://www.olympedia.org/results/350028"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Mass Start, Women",
+    "result_id": "350029",
+    "result_url": "https://www.olympedia.org/results/350029"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres, Women",
+    "result_id": "350030",
+    "result_url": "https://www.olympedia.org/results/350030"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 6 kilometres Relay, Women",
+    "result_id": "350031",
+    "result_url": "https://www.olympedia.org/results/350031"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Biathlon",
+    "event_label": "2 \u00d7 6 kilometres and 2 \u00d7 7.5 kilometres Relay, Mixed",
+    "result_id": "350032",
+    "result_url": "https://www.olympedia.org/results/350032"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Men",
+    "result_id": "350033",
+    "result_url": "https://www.olympedia.org/results/350033"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Bobsleigh",
+    "event_label": "Four, Men",
+    "result_id": "350040",
+    "result_url": "https://www.olympedia.org/results/350040"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Women",
+    "result_id": "350047",
+    "result_url": "https://www.olympedia.org/results/350047"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Freestyle), Men",
+    "result_id": "350054",
+    "result_url": "https://www.olympedia.org/results/350054"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres (Classical), Men",
+    "result_id": "350066",
+    "result_url": "https://www.olympedia.org/results/350066"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "50 kilometres (Mass Start, Freestyle), Men",
+    "result_id": "350067",
+    "result_url": "https://www.olympedia.org/results/350067"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres Skiathlon, Men",
+    "result_id": "350068",
+    "result_url": "https://www.olympedia.org/results/350068"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 10 kilometres Relay, Men",
+    "result_id": "350069",
+    "result_url": "https://www.olympedia.org/results/350069"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Team Sprint (Classical), Men",
+    "result_id": "350070",
+    "result_url": "https://www.olympedia.org/results/350070"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Freestyle), Women",
+    "result_id": "350075",
+    "result_url": "https://www.olympedia.org/results/350075"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10 kilometres (Classical), Women",
+    "result_id": "350087",
+    "result_url": "https://www.olympedia.org/results/350087"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Mass Start, Freestyle), Women",
+    "result_id": "350088",
+    "result_url": "https://www.olympedia.org/results/350088"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres Skiathlon, Women",
+    "result_id": "350089",
+    "result_url": "https://www.olympedia.org/results/350089"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 5 kilometres Relay, Women",
+    "result_id": "350090",
+    "result_url": "https://www.olympedia.org/results/350090"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Team Sprint (Classical), Women",
+    "result_id": "350091",
+    "result_url": "https://www.olympedia.org/results/350091"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Curling",
+    "event_label": "Curling, Men",
+    "result_id": "350096",
+    "result_url": "https://www.olympedia.org/results/350096"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Curling",
+    "event_label": "Curling, Women",
+    "result_id": "350152",
+    "result_url": "https://www.olympedia.org/results/350152"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Men",
+    "result_id": "350307",
+    "result_url": "https://www.olympedia.org/results/350307"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Women",
+    "result_id": "350310",
+    "result_url": "https://www.olympedia.org/results/350310"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Figure Skating",
+    "event_label": "Pairs, Mixed",
+    "result_id": "350313",
+    "result_url": "https://www.olympedia.org/results/350313"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Figure Skating",
+    "event_label": "Ice Dancing, Mixed",
+    "result_id": "350316",
+    "result_url": "https://www.olympedia.org/results/350316"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Figure Skating",
+    "event_label": "Team, Mixed",
+    "result_id": "350319",
+    "result_url": "https://www.olympedia.org/results/350319"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Men",
+    "result_id": "350206",
+    "result_url": "https://www.olympedia.org/results/350206"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Men",
+    "result_id": "350212",
+    "result_url": "https://www.olympedia.org/results/350212"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Ski Cross, Men",
+    "result_id": "350234",
+    "result_url": "https://www.olympedia.org/results/350234"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Halfpipe, Men",
+    "result_id": "350220",
+    "result_url": "https://www.olympedia.org/results/350220"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Slopestyle, Men",
+    "result_id": "350227",
+    "result_url": "https://www.olympedia.org/results/350227"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Women",
+    "result_id": "350256",
+    "result_url": "https://www.olympedia.org/results/350256"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Women",
+    "result_id": "350263",
+    "result_url": "https://www.olympedia.org/results/350263"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Ski Cross, Women",
+    "result_id": "350285",
+    "result_url": "https://www.olympedia.org/results/350285"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Halfpipe, Women",
+    "result_id": "350271",
+    "result_url": "https://www.olympedia.org/results/350271"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Slopestyle, Women",
+    "result_id": "350278",
+    "result_url": "https://www.olympedia.org/results/350278"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Men",
+    "result_id": "350334",
+    "result_url": "https://www.olympedia.org/results/350334"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Women",
+    "result_id": "350374",
+    "result_url": "https://www.olympedia.org/results/350374"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Luge",
+    "event_label": "Singles, Men",
+    "result_id": "350405",
+    "result_url": "https://www.olympedia.org/results/350405"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Luge",
+    "event_label": "Doubles, Open",
+    "result_id": "350412",
+    "result_url": "https://www.olympedia.org/results/350412"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Luge",
+    "event_label": "Singles, Women",
+    "result_id": "350415",
+    "result_url": "https://www.olympedia.org/results/350415"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Luge",
+    "event_label": "Team Relay, Mixed",
+    "result_id": "350422",
+    "result_url": "https://www.olympedia.org/results/350422"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Nordic Combined",
+    "event_label": "Normal Hill / 10 km, Individual, Men",
+    "result_id": "350424",
+    "result_url": "https://www.olympedia.org/results/350424"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Nordic Combined",
+    "event_label": "Large Hill / 10 km, Individual, Men",
+    "result_id": "350427",
+    "result_url": "https://www.olympedia.org/results/350427"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Nordic Combined",
+    "event_label": "Team, Men",
+    "result_id": "350430",
+    "result_url": "https://www.olympedia.org/results/350430"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "350686",
+    "result_url": "https://www.olympedia.org/results/350686"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "350707",
+    "result_url": "https://www.olympedia.org/results/350707"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "350728",
+    "result_url": "https://www.olympedia.org/results/350728"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "5,000 metres Relay, Men",
+    "result_id": "350743",
+    "result_url": "https://www.olympedia.org/results/350743"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "350750",
+    "result_url": "https://www.olympedia.org/results/350750"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "350771",
+    "result_url": "https://www.olympedia.org/results/350771"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "350792",
+    "result_url": "https://www.olympedia.org/results/350792"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "3,000 metres Relay, Women",
+    "result_id": "350807",
+    "result_url": "https://www.olympedia.org/results/350807"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Men",
+    "result_id": "350433",
+    "result_url": "https://www.olympedia.org/results/350433"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Women",
+    "result_id": "350440",
+    "result_url": "https://www.olympedia.org/results/350440"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Men",
+    "result_id": "350447",
+    "result_url": "https://www.olympedia.org/results/350447"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Individual, Men",
+    "result_id": "350452",
+    "result_url": "https://www.olympedia.org/results/350452"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Team, Men",
+    "result_id": "350457",
+    "result_url": "https://www.olympedia.org/results/350457"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Women",
+    "result_id": "350460",
+    "result_url": "https://www.olympedia.org/results/350460"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Men",
+    "result_id": "350464",
+    "result_url": "https://www.olympedia.org/results/350464"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Slalom, Men",
+    "result_id": "350488",
+    "result_url": "https://www.olympedia.org/results/350488"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Slopestyle, Men",
+    "result_id": "350522",
+    "result_url": "https://www.olympedia.org/results/350522"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Men",
+    "result_id": "350512",
+    "result_url": "https://www.olympedia.org/results/350512"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Cross, Men",
+    "result_id": "350536",
+    "result_url": "https://www.olympedia.org/results/350536"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Women",
+    "result_id": "350557",
+    "result_url": "https://www.olympedia.org/results/350557"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Slalom, Women",
+    "result_id": "350581",
+    "result_url": "https://www.olympedia.org/results/350581"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Slopestyle, Women",
+    "result_id": "350615",
+    "result_url": "https://www.olympedia.org/results/350615"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Women",
+    "result_id": "350605",
+    "result_url": "https://www.olympedia.org/results/350605"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Snowboarding",
+    "event_label": "Cross, Women",
+    "result_id": "350629",
+    "result_url": "https://www.olympedia.org/results/350629"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "350644",
+    "result_url": "https://www.olympedia.org/results/350644"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "350647",
+    "result_url": "https://www.olympedia.org/results/350647"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "350648",
+    "result_url": "https://www.olympedia.org/results/350648"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Men",
+    "result_id": "350649",
+    "result_url": "https://www.olympedia.org/results/350649"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "10,000 metres, Men",
+    "result_id": "350650",
+    "result_url": "https://www.olympedia.org/results/350650"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "Team Pursuit (8 laps), Men",
+    "result_id": "350651",
+    "result_url": "https://www.olympedia.org/results/350651"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "350665",
+    "result_url": "https://www.olympedia.org/results/350665"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "350668",
+    "result_url": "https://www.olympedia.org/results/350668"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "350669",
+    "result_url": "https://www.olympedia.org/results/350669"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "3,000 metres, Women",
+    "result_id": "350670",
+    "result_url": "https://www.olympedia.org/results/350670"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Women",
+    "result_id": "350671",
+    "result_url": "https://www.olympedia.org/results/350671"
+  },
+  {
+    "edition_id": 58,
+    "year": 2014,
+    "sport_label": "Speed Skating",
+    "event_label": "Team Pursuit (6 laps), Women",
+    "result_id": "350672",
+    "result_url": "https://www.olympedia.org/results/350672"
+  }
+]

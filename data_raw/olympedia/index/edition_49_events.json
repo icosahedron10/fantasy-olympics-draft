@@ -1,0 +1,674 @@
+[
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Men",
+    "result_id": "1487",
+    "result_url": "https://www.olympedia.org/results/1487"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Men",
+    "result_id": "1488",
+    "result_url": "https://www.olympedia.org/results/1488"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Men",
+    "result_id": "1490",
+    "result_url": "https://www.olympedia.org/results/1490"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Men",
+    "result_id": "1493",
+    "result_url": "https://www.olympedia.org/results/1493"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Men",
+    "result_id": "1496",
+    "result_url": "https://www.olympedia.org/results/1496"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Women",
+    "result_id": "1502",
+    "result_url": "https://www.olympedia.org/results/1502"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Women",
+    "result_id": "1503",
+    "result_url": "https://www.olympedia.org/results/1503"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Women",
+    "result_id": "1504",
+    "result_url": "https://www.olympedia.org/results/1504"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Women",
+    "result_id": "1507",
+    "result_url": "https://www.olympedia.org/results/1507"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Women",
+    "result_id": "1510",
+    "result_url": "https://www.olympedia.org/results/1510"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Sprint, Men",
+    "result_id": "1599",
+    "result_url": "https://www.olympedia.org/results/1599"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Pursuit, Men",
+    "result_id": "1601",
+    "result_url": "https://www.olympedia.org/results/1601"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres Mass Start, Men",
+    "result_id": "1602",
+    "result_url": "https://www.olympedia.org/results/1602"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "20 kilometres, Men",
+    "result_id": "1600",
+    "result_url": "https://www.olympedia.org/results/1600"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Men",
+    "result_id": "1603",
+    "result_url": "https://www.olympedia.org/results/1603"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "7.5 kilometres Sprint, Women",
+    "result_id": "1607",
+    "result_url": "https://www.olympedia.org/results/1607"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Pursuit, Women",
+    "result_id": "1609",
+    "result_url": "https://www.olympedia.org/results/1609"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Mass Start, Women",
+    "result_id": "1610",
+    "result_url": "https://www.olympedia.org/results/1610"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres, Women",
+    "result_id": "1608",
+    "result_url": "https://www.olympedia.org/results/1608"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 6 kilometres Relay, Women",
+    "result_id": "1611",
+    "result_url": "https://www.olympedia.org/results/1611"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Men",
+    "result_id": "460",
+    "result_url": "https://www.olympedia.org/results/460"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Bobsleigh",
+    "event_label": "Four, Men",
+    "result_id": "467",
+    "result_url": "https://www.olympedia.org/results/467"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Women",
+    "result_id": "474",
+    "result_url": "https://www.olympedia.org/results/474"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Freestyle), Men",
+    "result_id": "2135",
+    "result_url": "https://www.olympedia.org/results/2135"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres (Classical), Men",
+    "result_id": "2130",
+    "result_url": "https://www.olympedia.org/results/2130"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "50 kilometres (Mass Start, Freestyle), Men",
+    "result_id": "2134",
+    "result_url": "https://www.olympedia.org/results/2134"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres Skiathlon, Men",
+    "result_id": "2131",
+    "result_url": "https://www.olympedia.org/results/2131"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 10 kilometres Relay, Men",
+    "result_id": "2148",
+    "result_url": "https://www.olympedia.org/results/2148"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Team Sprint (Classical), Men",
+    "result_id": "2152",
+    "result_url": "https://www.olympedia.org/results/2152"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Freestyle), Women",
+    "result_id": "2162",
+    "result_url": "https://www.olympedia.org/results/2162"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10 kilometres (Classical), Women",
+    "result_id": "2157",
+    "result_url": "https://www.olympedia.org/results/2157"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Mass Start, Freestyle), Women",
+    "result_id": "2161",
+    "result_url": "https://www.olympedia.org/results/2161"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres Skiathlon, Women",
+    "result_id": "2158",
+    "result_url": "https://www.olympedia.org/results/2158"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 5 kilometres Relay, Women",
+    "result_id": "2175",
+    "result_url": "https://www.olympedia.org/results/2175"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Team Sprint (Classical), Women",
+    "result_id": "2179",
+    "result_url": "https://www.olympedia.org/results/2179"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Curling",
+    "event_label": "Curling, Men",
+    "result_id": "2667",
+    "result_url": "https://www.olympedia.org/results/2667"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Curling",
+    "event_label": "Curling, Women",
+    "result_id": "2721",
+    "result_url": "https://www.olympedia.org/results/2721"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Men",
+    "result_id": "14380",
+    "result_url": "https://www.olympedia.org/results/14380"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Women",
+    "result_id": "14383",
+    "result_url": "https://www.olympedia.org/results/14383"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Figure Skating",
+    "event_label": "Pairs, Mixed",
+    "result_id": "14386",
+    "result_url": "https://www.olympedia.org/results/14386"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Figure Skating",
+    "event_label": "Ice Dancing, Mixed",
+    "result_id": "14389",
+    "result_url": "https://www.olympedia.org/results/14389"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Men",
+    "result_id": "1876",
+    "result_url": "https://www.olympedia.org/results/1876"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Men",
+    "result_id": "1869",
+    "result_url": "https://www.olympedia.org/results/1869"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Women",
+    "result_id": "1886",
+    "result_url": "https://www.olympedia.org/results/1886"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Women",
+    "result_id": "1879",
+    "result_url": "https://www.olympedia.org/results/1879"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Men",
+    "result_id": "20848",
+    "result_url": "https://www.olympedia.org/results/20848"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Women",
+    "result_id": "20893",
+    "result_url": "https://www.olympedia.org/results/20893"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Luge",
+    "event_label": "Singles, Men",
+    "result_id": "212",
+    "result_url": "https://www.olympedia.org/results/212"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Luge",
+    "event_label": "Doubles, Open",
+    "result_id": "219",
+    "result_url": "https://www.olympedia.org/results/219"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Luge",
+    "event_label": "Singles, Women",
+    "result_id": "222",
+    "result_url": "https://www.olympedia.org/results/222"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Nordic Combined",
+    "event_label": "Team, Men",
+    "result_id": "2342",
+    "result_url": "https://www.olympedia.org/results/2342"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Nordic Combined",
+    "event_label": "Individual, Men",
+    "result_id": "2334",
+    "result_url": "https://www.olympedia.org/results/2334"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Nordic Combined",
+    "event_label": "Sprint, Men",
+    "result_id": "2339",
+    "result_url": "https://www.olympedia.org/results/2339"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "838",
+    "result_url": "https://www.olympedia.org/results/838"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "857",
+    "result_url": "https://www.olympedia.org/results/857"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "876",
+    "result_url": "https://www.olympedia.org/results/876"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "5,000 metres Relay, Men",
+    "result_id": "890",
+    "result_url": "https://www.olympedia.org/results/890"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "896",
+    "result_url": "https://www.olympedia.org/results/896"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "916",
+    "result_url": "https://www.olympedia.org/results/916"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "936",
+    "result_url": "https://www.olympedia.org/results/936"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "3,000 metres Relay, Women",
+    "result_id": "950",
+    "result_url": "https://www.olympedia.org/results/950"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Men",
+    "result_id": "23",
+    "result_url": "https://www.olympedia.org/results/23"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Women",
+    "result_id": "26",
+    "result_url": "https://www.olympedia.org/results/26"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Men",
+    "result_id": "2461",
+    "result_url": "https://www.olympedia.org/results/2461"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Individual, Men",
+    "result_id": "2466",
+    "result_url": "https://www.olympedia.org/results/2466"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Team, Men",
+    "result_id": "2471",
+    "result_url": "https://www.olympedia.org/results/2471"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Men",
+    "result_id": "1692",
+    "result_url": "https://www.olympedia.org/results/1692"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Men",
+    "result_id": "1719",
+    "result_url": "https://www.olympedia.org/results/1719"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Snowboarding",
+    "event_label": "Cross, Men",
+    "result_id": "1726",
+    "result_url": "https://www.olympedia.org/results/1726"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Women",
+    "result_id": "1752",
+    "result_url": "https://www.olympedia.org/results/1752"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Women",
+    "result_id": "1779",
+    "result_url": "https://www.olympedia.org/results/1779"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Snowboarding",
+    "event_label": "Cross, Women",
+    "result_id": "1786",
+    "result_url": "https://www.olympedia.org/results/1786"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "1122",
+    "result_url": "https://www.olympedia.org/results/1122"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "1125",
+    "result_url": "https://www.olympedia.org/results/1125"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "1126",
+    "result_url": "https://www.olympedia.org/results/1126"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Men",
+    "result_id": "1127",
+    "result_url": "https://www.olympedia.org/results/1127"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "10,000 metres, Men",
+    "result_id": "1128",
+    "result_url": "https://www.olympedia.org/results/1128"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "Team Pursuit (8 laps), Men",
+    "result_id": "1129",
+    "result_url": "https://www.olympedia.org/results/1129"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "1144",
+    "result_url": "https://www.olympedia.org/results/1144"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "1147",
+    "result_url": "https://www.olympedia.org/results/1147"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "1148",
+    "result_url": "https://www.olympedia.org/results/1148"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "3,000 metres, Women",
+    "result_id": "1149",
+    "result_url": "https://www.olympedia.org/results/1149"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Women",
+    "result_id": "1150",
+    "result_url": "https://www.olympedia.org/results/1150"
+  },
+  {
+    "edition_id": 49,
+    "year": 2006,
+    "sport_label": "Speed Skating",
+    "event_label": "Team Pursuit (6 laps), Women",
+    "result_id": "1151",
+    "result_url": "https://www.olympedia.org/results/1151"
+  }
+]

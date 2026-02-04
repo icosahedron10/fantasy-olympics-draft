@@ -1,0 +1,626 @@
+[
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Men",
+    "result_id": "1460",
+    "result_url": "https://www.olympedia.org/results/1460"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Men",
+    "result_id": "1461",
+    "result_url": "https://www.olympedia.org/results/1461"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Men",
+    "result_id": "1462",
+    "result_url": "https://www.olympedia.org/results/1462"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Men",
+    "result_id": "1465",
+    "result_url": "https://www.olympedia.org/results/1465"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Men",
+    "result_id": "1468",
+    "result_url": "https://www.olympedia.org/results/1468"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Women",
+    "result_id": "1474",
+    "result_url": "https://www.olympedia.org/results/1474"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Women",
+    "result_id": "1475",
+    "result_url": "https://www.olympedia.org/results/1475"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Women",
+    "result_id": "1476",
+    "result_url": "https://www.olympedia.org/results/1476"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Women",
+    "result_id": "1479",
+    "result_url": "https://www.olympedia.org/results/1479"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Women",
+    "result_id": "1482",
+    "result_url": "https://www.olympedia.org/results/1482"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Sprint, Men",
+    "result_id": "1585",
+    "result_url": "https://www.olympedia.org/results/1585"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Pursuit, Men",
+    "result_id": "1587",
+    "result_url": "https://www.olympedia.org/results/1587"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Biathlon",
+    "event_label": "20 kilometres, Men",
+    "result_id": "1586",
+    "result_url": "https://www.olympedia.org/results/1586"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Men",
+    "result_id": "1588",
+    "result_url": "https://www.olympedia.org/results/1588"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Biathlon",
+    "event_label": "7.5 kilometres Sprint, Women",
+    "result_id": "1592",
+    "result_url": "https://www.olympedia.org/results/1592"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Pursuit, Women",
+    "result_id": "1594",
+    "result_url": "https://www.olympedia.org/results/1594"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres, Women",
+    "result_id": "1593",
+    "result_url": "https://www.olympedia.org/results/1593"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Women",
+    "result_id": "1595",
+    "result_url": "https://www.olympedia.org/results/1595"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Men",
+    "result_id": "443",
+    "result_url": "https://www.olympedia.org/results/443"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Bobsleigh",
+    "event_label": "Four, Men",
+    "result_id": "450",
+    "result_url": "https://www.olympedia.org/results/450"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Women",
+    "result_id": "457",
+    "result_url": "https://www.olympedia.org/results/457"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Freestyle), Men",
+    "result_id": "2092",
+    "result_url": "https://www.olympedia.org/results/2092"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres (Classical), Men",
+    "result_id": "2086",
+    "result_url": "https://www.olympedia.org/results/2086"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Mass Start, Freestyle), Men",
+    "result_id": "2090",
+    "result_url": "https://www.olympedia.org/results/2090"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "50 kilometres (Classical), Men",
+    "result_id": "2091",
+    "result_url": "https://www.olympedia.org/results/2091"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10/10 kilometres Pursuit, Men",
+    "result_id": "2087",
+    "result_url": "https://www.olympedia.org/results/2087"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 10 kilometres Relay, Men",
+    "result_id": "2104",
+    "result_url": "https://www.olympedia.org/results/2104"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Freestyle), Women",
+    "result_id": "2114",
+    "result_url": "https://www.olympedia.org/results/2114"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10 kilometres (Classical), Women",
+    "result_id": "2108",
+    "result_url": "https://www.olympedia.org/results/2108"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres (Mass Start, Freestyle), Women",
+    "result_id": "2112",
+    "result_url": "https://www.olympedia.org/results/2112"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Classical), Women",
+    "result_id": "2113",
+    "result_url": "https://www.olympedia.org/results/2113"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "5/5 kilometres Pursuit, Women",
+    "result_id": "2109",
+    "result_url": "https://www.olympedia.org/results/2109"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 5 kilometres Relay, Women",
+    "result_id": "2126",
+    "result_url": "https://www.olympedia.org/results/2126"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Curling",
+    "event_label": "Curling, Men",
+    "result_id": "2557",
+    "result_url": "https://www.olympedia.org/results/2557"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Curling",
+    "event_label": "Curling, Women",
+    "result_id": "2611",
+    "result_url": "https://www.olympedia.org/results/2611"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Men",
+    "result_id": "14274",
+    "result_url": "https://www.olympedia.org/results/14274"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Women",
+    "result_id": "14295",
+    "result_url": "https://www.olympedia.org/results/14295"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Figure Skating",
+    "event_label": "Pairs, Mixed",
+    "result_id": "14316",
+    "result_url": "https://www.olympedia.org/results/14316"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Figure Skating",
+    "event_label": "Ice Dancing, Mixed",
+    "result_id": "14337",
+    "result_url": "https://www.olympedia.org/results/14337"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Men",
+    "result_id": "1856",
+    "result_url": "https://www.olympedia.org/results/1856"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Men",
+    "result_id": "1849",
+    "result_url": "https://www.olympedia.org/results/1849"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Women",
+    "result_id": "1866",
+    "result_url": "https://www.olympedia.org/results/1866"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Women",
+    "result_id": "1859",
+    "result_url": "https://www.olympedia.org/results/1859"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Men",
+    "result_id": "20778",
+    "result_url": "https://www.olympedia.org/results/20778"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Women",
+    "result_id": "20822",
+    "result_url": "https://www.olympedia.org/results/20822"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Luge",
+    "event_label": "Singles, Men",
+    "result_id": "195",
+    "result_url": "https://www.olympedia.org/results/195"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Luge",
+    "event_label": "Doubles, Open",
+    "result_id": "202",
+    "result_url": "https://www.olympedia.org/results/202"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Luge",
+    "event_label": "Singles, Women",
+    "result_id": "205",
+    "result_url": "https://www.olympedia.org/results/205"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Nordic Combined",
+    "event_label": "Team, Men",
+    "result_id": "2329",
+    "result_url": "https://www.olympedia.org/results/2329"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Nordic Combined",
+    "event_label": "Individual, Men",
+    "result_id": "2321",
+    "result_url": "https://www.olympedia.org/results/2321"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Nordic Combined",
+    "event_label": "Sprint, Men",
+    "result_id": "2326",
+    "result_url": "https://www.olympedia.org/results/2326"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "719",
+    "result_url": "https://www.olympedia.org/results/719"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "739",
+    "result_url": "https://www.olympedia.org/results/739"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "759",
+    "result_url": "https://www.olympedia.org/results/759"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "5,000 metres Relay, Men",
+    "result_id": "773",
+    "result_url": "https://www.olympedia.org/results/773"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "779",
+    "result_url": "https://www.olympedia.org/results/779"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "799",
+    "result_url": "https://www.olympedia.org/results/799"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "819",
+    "result_url": "https://www.olympedia.org/results/819"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "3,000 metres Relay, Women",
+    "result_id": "832",
+    "result_url": "https://www.olympedia.org/results/832"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Men",
+    "result_id": "17",
+    "result_url": "https://www.olympedia.org/results/17"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Women",
+    "result_id": "20",
+    "result_url": "https://www.olympedia.org/results/20"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Men",
+    "result_id": "2448",
+    "result_url": "https://www.olympedia.org/results/2448"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Individual, Men",
+    "result_id": "2453",
+    "result_url": "https://www.olympedia.org/results/2453"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Team, Men",
+    "result_id": "2458",
+    "result_url": "https://www.olympedia.org/results/2458"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Men",
+    "result_id": "1636",
+    "result_url": "https://www.olympedia.org/results/1636"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Men",
+    "result_id": "1657",
+    "result_url": "https://www.olympedia.org/results/1657"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Women",
+    "result_id": "1664",
+    "result_url": "https://www.olympedia.org/results/1664"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Women",
+    "result_id": "1685",
+    "result_url": "https://www.olympedia.org/results/1685"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "1108",
+    "result_url": "https://www.olympedia.org/results/1108"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "1111",
+    "result_url": "https://www.olympedia.org/results/1111"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "1112",
+    "result_url": "https://www.olympedia.org/results/1112"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Men",
+    "result_id": "1113",
+    "result_url": "https://www.olympedia.org/results/1113"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "10,000 metres, Men",
+    "result_id": "1114",
+    "result_url": "https://www.olympedia.org/results/1114"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "1115",
+    "result_url": "https://www.olympedia.org/results/1115"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "1118",
+    "result_url": "https://www.olympedia.org/results/1118"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "1119",
+    "result_url": "https://www.olympedia.org/results/1119"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "3,000 metres, Women",
+    "result_id": "1120",
+    "result_url": "https://www.olympedia.org/results/1120"
+  },
+  {
+    "edition_id": 47,
+    "year": 2002,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Women",
+    "result_id": "1121",
+    "result_url": "https://www.olympedia.org/results/1121"
+  }
+]

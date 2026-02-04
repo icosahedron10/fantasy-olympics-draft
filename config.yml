@@ -1,0 +1,11 @@
+base_url: https://www.olympedia.org
+edition_ids: [47, 49, 57, 58, 60, 62]
+edition_year_map:
+  47: 2002
+  49: 2006
+  57: 2010
+  58: 2014
+  60: 2018
+  62: 2022
+rate_limit_seconds: 1.0
+user_agent: "OlympediaDataCollector/1.0 (Winter Olympics Fantasy Draft Research)"

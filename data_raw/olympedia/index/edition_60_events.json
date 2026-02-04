@@ -1,0 +1,818 @@
+[
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Men",
+    "result_id": "9000100",
+    "result_url": "https://www.olympedia.org/results/9000100"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Men",
+    "result_id": "9000101",
+    "result_url": "https://www.olympedia.org/results/9000101"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Men",
+    "result_id": "9000102",
+    "result_url": "https://www.olympedia.org/results/9000102"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Men",
+    "result_id": "9000105",
+    "result_url": "https://www.olympedia.org/results/9000105"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Men",
+    "result_id": "9000108",
+    "result_url": "https://www.olympedia.org/results/9000108"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Women",
+    "result_id": "9000111",
+    "result_url": "https://www.olympedia.org/results/9000111"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Women",
+    "result_id": "9000112",
+    "result_url": "https://www.olympedia.org/results/9000112"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Women",
+    "result_id": "9000113",
+    "result_url": "https://www.olympedia.org/results/9000113"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Women",
+    "result_id": "9000116",
+    "result_url": "https://www.olympedia.org/results/9000116"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Women",
+    "result_id": "9000119",
+    "result_url": "https://www.olympedia.org/results/9000119"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Team, Mixed",
+    "result_id": "9000122",
+    "result_url": "https://www.olympedia.org/results/9000122"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Sprint, Men",
+    "result_id": "9000220",
+    "result_url": "https://www.olympedia.org/results/9000220"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Pursuit, Men",
+    "result_id": "9000221",
+    "result_url": "https://www.olympedia.org/results/9000221"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres Mass Start, Men",
+    "result_id": "9000222",
+    "result_url": "https://www.olympedia.org/results/9000222"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "20 kilometres, Men",
+    "result_id": "9000223",
+    "result_url": "https://www.olympedia.org/results/9000223"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Men",
+    "result_id": "9000224",
+    "result_url": "https://www.olympedia.org/results/9000224"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "7.5 kilometres Sprint, Women",
+    "result_id": "9000225",
+    "result_url": "https://www.olympedia.org/results/9000225"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Pursuit, Women",
+    "result_id": "9000226",
+    "result_url": "https://www.olympedia.org/results/9000226"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Mass Start, Women",
+    "result_id": "9000227",
+    "result_url": "https://www.olympedia.org/results/9000227"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres, Women",
+    "result_id": "9000228",
+    "result_url": "https://www.olympedia.org/results/9000228"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 6 kilometres Relay, Women",
+    "result_id": "9000229",
+    "result_url": "https://www.olympedia.org/results/9000229"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Biathlon",
+    "event_label": "2 \u00d7 6 kilometres and 2 \u00d7 7.5 kilometres Relay, Mixed",
+    "result_id": "9000230",
+    "result_url": "https://www.olympedia.org/results/9000230"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Men",
+    "result_id": "9000240",
+    "result_url": "https://www.olympedia.org/results/9000240"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Bobsleigh",
+    "event_label": "Four, Open",
+    "result_id": "9000247",
+    "result_url": "https://www.olympedia.org/results/9000247"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Women",
+    "result_id": "9000254",
+    "result_url": "https://www.olympedia.org/results/9000254"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Classical), Men",
+    "result_id": "9000265",
+    "result_url": "https://www.olympedia.org/results/9000265"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres (Freestyle), Men",
+    "result_id": "9000277",
+    "result_url": "https://www.olympedia.org/results/9000277"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "50 kilometres (Mass Start, Classical), Men",
+    "result_id": "9000278",
+    "result_url": "https://www.olympedia.org/results/9000278"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres Skiathlon, Men",
+    "result_id": "9000279",
+    "result_url": "https://www.olympedia.org/results/9000279"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 10 kilometres Relay, Men",
+    "result_id": "9000280",
+    "result_url": "https://www.olympedia.org/results/9000280"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Team Sprint (Freestyle), Men",
+    "result_id": "9000281",
+    "result_url": "https://www.olympedia.org/results/9000281"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Classical), Women",
+    "result_id": "9000286",
+    "result_url": "https://www.olympedia.org/results/9000286"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10 kilometres (Freestyle), Women",
+    "result_id": "9000298",
+    "result_url": "https://www.olympedia.org/results/9000298"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Mass Start, Classical), Women",
+    "result_id": "9000299",
+    "result_url": "https://www.olympedia.org/results/9000299"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres Skiathlon, Women",
+    "result_id": "9000300",
+    "result_url": "https://www.olympedia.org/results/9000300"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 5 kilometres Relay, Women",
+    "result_id": "9000301",
+    "result_url": "https://www.olympedia.org/results/9000301"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Team Sprint (Freestyle), Women",
+    "result_id": "9000302",
+    "result_url": "https://www.olympedia.org/results/9000302"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Curling",
+    "event_label": "Curling, Men",
+    "result_id": "9000320",
+    "result_url": "https://www.olympedia.org/results/9000320"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Curling",
+    "event_label": "Curling, Women",
+    "result_id": "9000374",
+    "result_url": "https://www.olympedia.org/results/9000374"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Curling",
+    "event_label": "Doubles, Mixed",
+    "result_id": "9000428",
+    "result_url": "https://www.olympedia.org/results/9000428"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Men",
+    "result_id": "9000630",
+    "result_url": "https://www.olympedia.org/results/9000630"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Women",
+    "result_id": "9000633",
+    "result_url": "https://www.olympedia.org/results/9000633"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Figure Skating",
+    "event_label": "Pairs, Mixed",
+    "result_id": "9000636",
+    "result_url": "https://www.olympedia.org/results/9000636"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Figure Skating",
+    "event_label": "Ice Dancing, Mixed",
+    "result_id": "9000639",
+    "result_url": "https://www.olympedia.org/results/9000639"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Figure Skating",
+    "event_label": "Team, Mixed",
+    "result_id": "9000642",
+    "result_url": "https://www.olympedia.org/results/9000642"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Men",
+    "result_id": "9000500",
+    "result_url": "https://www.olympedia.org/results/9000500"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Men",
+    "result_id": "9000508",
+    "result_url": "https://www.olympedia.org/results/9000508"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Ski Cross, Men",
+    "result_id": "9000530",
+    "result_url": "https://www.olympedia.org/results/9000530"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Halfpipe, Men",
+    "result_id": "9000516",
+    "result_url": "https://www.olympedia.org/results/9000516"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Slopestyle, Men",
+    "result_id": "9000523",
+    "result_url": "https://www.olympedia.org/results/9000523"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Women",
+    "result_id": "9000552",
+    "result_url": "https://www.olympedia.org/results/9000552"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Women",
+    "result_id": "9000560",
+    "result_url": "https://www.olympedia.org/results/9000560"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Ski Cross, Women",
+    "result_id": "9000582",
+    "result_url": "https://www.olympedia.org/results/9000582"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Halfpipe, Women",
+    "result_id": "9000568",
+    "result_url": "https://www.olympedia.org/results/9000568"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Slopestyle, Women",
+    "result_id": "9000575",
+    "result_url": "https://www.olympedia.org/results/9000575"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Men",
+    "result_id": "9000660",
+    "result_url": "https://www.olympedia.org/results/9000660"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Women",
+    "result_id": "9000700",
+    "result_url": "https://www.olympedia.org/results/9000700"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Luge",
+    "event_label": "Singles, Men",
+    "result_id": "400000",
+    "result_url": "https://www.olympedia.org/results/400000"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Luge",
+    "event_label": "Doubles, Open",
+    "result_id": "9000737",
+    "result_url": "https://www.olympedia.org/results/9000737"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Luge",
+    "event_label": "Singles, Women",
+    "result_id": "9000740",
+    "result_url": "https://www.olympedia.org/results/9000740"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Luge",
+    "event_label": "Team Relay, Mixed",
+    "result_id": "9000747",
+    "result_url": "https://www.olympedia.org/results/9000747"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Nordic Combined",
+    "event_label": "Normal Hill / 10 km, Individual, Men",
+    "result_id": "9000760",
+    "result_url": "https://www.olympedia.org/results/9000760"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Nordic Combined",
+    "event_label": "Large Hill / 10 km, Individual, Men",
+    "result_id": "9000763",
+    "result_url": "https://www.olympedia.org/results/9000763"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Nordic Combined",
+    "event_label": "Team, Men",
+    "result_id": "9000766",
+    "result_url": "https://www.olympedia.org/results/9000766"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "9001100",
+    "result_url": "https://www.olympedia.org/results/9001100"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "9001121",
+    "result_url": "https://www.olympedia.org/results/9001121"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "9001142",
+    "result_url": "https://www.olympedia.org/results/9001142"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "5,000 metres Relay, Men",
+    "result_id": "9001157",
+    "result_url": "https://www.olympedia.org/results/9001157"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "9001164",
+    "result_url": "https://www.olympedia.org/results/9001164"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "9001185",
+    "result_url": "https://www.olympedia.org/results/9001185"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "9001206",
+    "result_url": "https://www.olympedia.org/results/9001206"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "3,000 metres Relay, Women",
+    "result_id": "9001221",
+    "result_url": "https://www.olympedia.org/results/9001221"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Men",
+    "result_id": "9000790",
+    "result_url": "https://www.olympedia.org/results/9000790"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Women",
+    "result_id": "9000797",
+    "result_url": "https://www.olympedia.org/results/9000797"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Men",
+    "result_id": "9000810",
+    "result_url": "https://www.olympedia.org/results/9000810"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Individual, Men",
+    "result_id": "9000815",
+    "result_url": "https://www.olympedia.org/results/9000815"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Team, Men",
+    "result_id": "9000820",
+    "result_url": "https://www.olympedia.org/results/9000820"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Women",
+    "result_id": "9000823",
+    "result_url": "https://www.olympedia.org/results/9000823"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Men",
+    "result_id": "9000850",
+    "result_url": "https://www.olympedia.org/results/9000850"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Slopestyle, Men",
+    "result_id": "9000895",
+    "result_url": "https://www.olympedia.org/results/9000895"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Men",
+    "result_id": "9000874",
+    "result_url": "https://www.olympedia.org/results/9000874"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Cross, Men",
+    "result_id": "9000909",
+    "result_url": "https://www.olympedia.org/results/9000909"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Big Air, Men",
+    "result_id": "9000884",
+    "result_url": "https://www.olympedia.org/results/9000884"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Women",
+    "result_id": "9000930",
+    "result_url": "https://www.olympedia.org/results/9000930"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Slopestyle, Women",
+    "result_id": "9000975",
+    "result_url": "https://www.olympedia.org/results/9000975"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Women",
+    "result_id": "9000954",
+    "result_url": "https://www.olympedia.org/results/9000954"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Cross, Women",
+    "result_id": "9000989",
+    "result_url": "https://www.olympedia.org/results/9000989"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Snowboarding",
+    "event_label": "Big Air, Women",
+    "result_id": "9000964",
+    "result_url": "https://www.olympedia.org/results/9000964"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "9001025",
+    "result_url": "https://www.olympedia.org/results/9001025"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "9001028",
+    "result_url": "https://www.olympedia.org/results/9001028"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "9001029",
+    "result_url": "https://www.olympedia.org/results/9001029"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Men",
+    "result_id": "9001030",
+    "result_url": "https://www.olympedia.org/results/9001030"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "10,000 metres, Men",
+    "result_id": "9001031",
+    "result_url": "https://www.olympedia.org/results/9001031"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "Mass Start, Men",
+    "result_id": "9001046",
+    "result_url": "https://www.olympedia.org/results/9001046"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "Team Pursuit (8 laps), Men",
+    "result_id": "9001032",
+    "result_url": "https://www.olympedia.org/results/9001032"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "9001051",
+    "result_url": "https://www.olympedia.org/results/9001051"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "9001054",
+    "result_url": "https://www.olympedia.org/results/9001054"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "9001055",
+    "result_url": "https://www.olympedia.org/results/9001055"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "3,000 metres, Women",
+    "result_id": "9001056",
+    "result_url": "https://www.olympedia.org/results/9001056"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Women",
+    "result_id": "9001057",
+    "result_url": "https://www.olympedia.org/results/9001057"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "Mass Start, Women",
+    "result_id": "9001072",
+    "result_url": "https://www.olympedia.org/results/9001072"
+  },
+  {
+    "edition_id": 60,
+    "year": 2018,
+    "sport_label": "Speed Skating",
+    "event_label": "Team Pursuit (6 laps), Women",
+    "result_id": "9001058",
+    "result_url": "https://www.olympedia.org/results/9001058"
+  }
+]

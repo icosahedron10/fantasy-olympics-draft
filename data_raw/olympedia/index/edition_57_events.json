@@ -1,0 +1,690 @@
+[
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Men",
+    "result_id": "924542",
+    "result_url": "https://www.olympedia.org/results/924542"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Men",
+    "result_id": "924543",
+    "result_url": "https://www.olympedia.org/results/924543"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Men",
+    "result_id": "924544",
+    "result_url": "https://www.olympedia.org/results/924544"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Men",
+    "result_id": "924547",
+    "result_url": "https://www.olympedia.org/results/924547"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Men",
+    "result_id": "924550",
+    "result_url": "https://www.olympedia.org/results/924550"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Downhill, Women",
+    "result_id": "924553",
+    "result_url": "https://www.olympedia.org/results/924553"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Super G, Women",
+    "result_id": "924554",
+    "result_url": "https://www.olympedia.org/results/924554"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Giant Slalom, Women",
+    "result_id": "924555",
+    "result_url": "https://www.olympedia.org/results/924555"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Slalom, Women",
+    "result_id": "924558",
+    "result_url": "https://www.olympedia.org/results/924558"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Alpine Skiing",
+    "event_label": "Combined, Women",
+    "result_id": "924561",
+    "result_url": "https://www.olympedia.org/results/924561"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Sprint, Men",
+    "result_id": "923480",
+    "result_url": "https://www.olympedia.org/results/923480"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Pursuit, Men",
+    "result_id": "923482",
+    "result_url": "https://www.olympedia.org/results/923482"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres Mass Start, Men",
+    "result_id": "923485",
+    "result_url": "https://www.olympedia.org/results/923485"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "20 kilometres, Men",
+    "result_id": "923481",
+    "result_url": "https://www.olympedia.org/results/923481"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 7.5 kilometres Relay, Men",
+    "result_id": "923486",
+    "result_url": "https://www.olympedia.org/results/923486"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "7.5 kilometres Sprint, Women",
+    "result_id": "923490",
+    "result_url": "https://www.olympedia.org/results/923490"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "10 kilometres Pursuit, Women",
+    "result_id": "923492",
+    "result_url": "https://www.olympedia.org/results/923492"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "12.5 kilometres Mass Start, Women",
+    "result_id": "923495",
+    "result_url": "https://www.olympedia.org/results/923495"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "15 kilometres, Women",
+    "result_id": "923491",
+    "result_url": "https://www.olympedia.org/results/923491"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Biathlon",
+    "event_label": "4 \u00d7 6 kilometres Relay, Women",
+    "result_id": "923496",
+    "result_url": "https://www.olympedia.org/results/923496"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Men",
+    "result_id": "924240",
+    "result_url": "https://www.olympedia.org/results/924240"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Bobsleigh",
+    "event_label": "Four, Men",
+    "result_id": "924247",
+    "result_url": "https://www.olympedia.org/results/924247"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Bobsleigh",
+    "event_label": "Two, Women",
+    "result_id": "924254",
+    "result_url": "https://www.olympedia.org/results/924254"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Classical), Men",
+    "result_id": "923555",
+    "result_url": "https://www.olympedia.org/results/923555"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres (Freestyle), Men",
+    "result_id": "923550",
+    "result_url": "https://www.olympedia.org/results/923550"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "50 kilometres (Mass Start, Classical), Men",
+    "result_id": "923554",
+    "result_url": "https://www.olympedia.org/results/923554"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres Skiathlon, Men",
+    "result_id": "923551",
+    "result_url": "https://www.olympedia.org/results/923551"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 10 kilometres Relay, Men",
+    "result_id": "923569",
+    "result_url": "https://www.olympedia.org/results/923569"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Team Sprint (Freestyle), Men",
+    "result_id": "923573",
+    "result_url": "https://www.olympedia.org/results/923573"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Sprint (Classical), Women",
+    "result_id": "923583",
+    "result_url": "https://www.olympedia.org/results/923583"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "10 kilometres (Freestyle), Women",
+    "result_id": "923578",
+    "result_url": "https://www.olympedia.org/results/923578"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "30 kilometres (Mass Start, Classical), Women",
+    "result_id": "923582",
+    "result_url": "https://www.olympedia.org/results/923582"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "15 kilometres Skiathlon, Women",
+    "result_id": "923579",
+    "result_url": "https://www.olympedia.org/results/923579"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "4 \u00d7 5 kilometres Relay, Women",
+    "result_id": "923597",
+    "result_url": "https://www.olympedia.org/results/923597"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Cross Country Skiing",
+    "event_label": "Team Sprint (Freestyle), Women",
+    "result_id": "923601",
+    "result_url": "https://www.olympedia.org/results/923601"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Curling",
+    "event_label": "Curling, Men",
+    "result_id": "924070",
+    "result_url": "https://www.olympedia.org/results/924070"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Curling",
+    "event_label": "Curling, Women",
+    "result_id": "924126",
+    "result_url": "https://www.olympedia.org/results/924126"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Men",
+    "result_id": "924265",
+    "result_url": "https://www.olympedia.org/results/924265"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Figure Skating",
+    "event_label": "Singles, Women",
+    "result_id": "924268",
+    "result_url": "https://www.olympedia.org/results/924268"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Figure Skating",
+    "event_label": "Pairs, Mixed",
+    "result_id": "924271",
+    "result_url": "https://www.olympedia.org/results/924271"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Figure Skating",
+    "event_label": "Ice Dancing, Mixed",
+    "result_id": "924274",
+    "result_url": "https://www.olympedia.org/results/924274"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Men",
+    "result_id": "924280",
+    "result_url": "https://www.olympedia.org/results/924280"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Men",
+    "result_id": "924283",
+    "result_url": "https://www.olympedia.org/results/924283"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Ski Cross, Men",
+    "result_id": "924290",
+    "result_url": "https://www.olympedia.org/results/924290"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Moguls, Women",
+    "result_id": "924312",
+    "result_url": "https://www.olympedia.org/results/924312"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Aerials, Women",
+    "result_id": "924315",
+    "result_url": "https://www.olympedia.org/results/924315"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Freestyle Skiing",
+    "event_label": "Ski Cross, Women",
+    "result_id": "924322",
+    "result_url": "https://www.olympedia.org/results/924322"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Men",
+    "result_id": "924000",
+    "result_url": "https://www.olympedia.org/results/924000"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Ice Hockey",
+    "event_label": "Ice Hockey, Women",
+    "result_id": "924040",
+    "result_url": "https://www.olympedia.org/results/924040"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Luge",
+    "event_label": "Singles, Men",
+    "result_id": "924220",
+    "result_url": "https://www.olympedia.org/results/924220"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Luge",
+    "event_label": "Doubles, Open",
+    "result_id": "924227",
+    "result_url": "https://www.olympedia.org/results/924227"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Luge",
+    "event_label": "Singles, Women",
+    "result_id": "924230",
+    "result_url": "https://www.olympedia.org/results/924230"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Nordic Combined",
+    "event_label": "Normal Hill / 10 km, Individual, Men",
+    "result_id": "923615",
+    "result_url": "https://www.olympedia.org/results/923615"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Nordic Combined",
+    "event_label": "Large Hill / 10 km, Individual, Men",
+    "result_id": "923618",
+    "result_url": "https://www.olympedia.org/results/923618"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Nordic Combined",
+    "event_label": "Team, Men",
+    "result_id": "923621",
+    "result_url": "https://www.olympedia.org/results/923621"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "923655",
+    "result_url": "https://www.olympedia.org/results/923655"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "923676",
+    "result_url": "https://www.olympedia.org/results/923676"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "923697",
+    "result_url": "https://www.olympedia.org/results/923697"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "5,000 metres Relay, Men",
+    "result_id": "923712",
+    "result_url": "https://www.olympedia.org/results/923712"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "923719",
+    "result_url": "https://www.olympedia.org/results/923719"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "923740",
+    "result_url": "https://www.olympedia.org/results/923740"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "923761",
+    "result_url": "https://www.olympedia.org/results/923761"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Short Track Speed Skating",
+    "event_label": "3,000 metres Relay, Women",
+    "result_id": "923776",
+    "result_url": "https://www.olympedia.org/results/923776"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Men",
+    "result_id": "924600",
+    "result_url": "https://www.olympedia.org/results/924600"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Skeleton",
+    "event_label": "Skeleton, Women",
+    "result_id": "924607",
+    "result_url": "https://www.olympedia.org/results/924607"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Ski Jumping",
+    "event_label": "Normal Hill, Individual, Men",
+    "result_id": "923635",
+    "result_url": "https://www.olympedia.org/results/923635"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Individual, Men",
+    "result_id": "923640",
+    "result_url": "https://www.olympedia.org/results/923640"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Ski Jumping",
+    "event_label": "Large Hill, Team, Men",
+    "result_id": "923645",
+    "result_url": "https://www.olympedia.org/results/923645"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Men",
+    "result_id": "924350",
+    "result_url": "https://www.olympedia.org/results/924350"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Men",
+    "result_id": "924379",
+    "result_url": "https://www.olympedia.org/results/924379"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Snowboarding",
+    "event_label": "Cross, Men",
+    "result_id": "924389",
+    "result_url": "https://www.olympedia.org/results/924389"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Snowboarding",
+    "event_label": "Parallel Giant Slalom, Women",
+    "result_id": "924415",
+    "result_url": "https://www.olympedia.org/results/924415"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Snowboarding",
+    "event_label": "Halfpipe, Women",
+    "result_id": "924444",
+    "result_url": "https://www.olympedia.org/results/924444"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Snowboarding",
+    "event_label": "Cross, Women",
+    "result_id": "924454",
+    "result_url": "https://www.olympedia.org/results/924454"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Men",
+    "result_id": "924500",
+    "result_url": "https://www.olympedia.org/results/924500"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Men",
+    "result_id": "924503",
+    "result_url": "https://www.olympedia.org/results/924503"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Men",
+    "result_id": "924504",
+    "result_url": "https://www.olympedia.org/results/924504"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Men",
+    "result_id": "924505",
+    "result_url": "https://www.olympedia.org/results/924505"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "10,000 metres, Men",
+    "result_id": "924506",
+    "result_url": "https://www.olympedia.org/results/924506"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "Team Pursuit (8 laps), Men",
+    "result_id": "924507",
+    "result_url": "https://www.olympedia.org/results/924507"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "500 metres, Women",
+    "result_id": "924521",
+    "result_url": "https://www.olympedia.org/results/924521"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "1,000 metres, Women",
+    "result_id": "924524",
+    "result_url": "https://www.olympedia.org/results/924524"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "1,500 metres, Women",
+    "result_id": "924525",
+    "result_url": "https://www.olympedia.org/results/924525"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "3,000 metres, Women",
+    "result_id": "924526",
+    "result_url": "https://www.olympedia.org/results/924526"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "5,000 metres, Women",
+    "result_id": "924527",
+    "result_url": "https://www.olympedia.org/results/924527"
+  },
+  {
+    "edition_id": 57,
+    "year": 2010,
+    "sport_label": "Speed Skating",
+    "event_label": "Team Pursuit (6 laps), Women",
+    "result_id": "924528",
+    "result_url": "https://www.olympedia.org/results/924528"
+  }
+]

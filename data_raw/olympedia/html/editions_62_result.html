@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Olympedia – Results by event for Beijing 2022</title>
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="uZ7mPDeafxH6X3j-n3FTUe0HbFOR4DEpcpznj_LtKz5zHKzzbs1TKFjTp9LaBZkzY-QgkKNlfjkxqkvKvxqSew" />
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<meta content="EN" http-equiv="content-language">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<link rel="stylesheet" href="/assets/bootstrap.min-03423cd68c2bff228a73520e849f02d78d1236de443661f3f5dcd658dd9cbc46.css" media="all" />
+<link rel="stylesheet" href="/assets/bootstrap-sortable-515ee97c8b372ddae7796a36ec518e0785e0e3d3d266162ba2c44a3623540f7b.css" media="all" />
+<link rel="stylesheet" href="/assets/jquery-ui-1.11.4.min-35aebb4aa1818460c44d32da4f18101d34f332741a347654907911af0d145e88.css" media="all" />
+<link rel="stylesheet" href="/assets/lightbox-3afc0e08d652072ea73df78af7d454f122da80b9124d782fb609a7b4b05e0197.css" media="screen" />
+<link rel="stylesheet" href="/assets/application-4f84d527cff438ca091e50578c30f46bea0e80f407f0317732495990ae6f2d0f.css" media="all" data-turbolinks-track="true" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v10.0.0/ol.css" media="screen" />
+<script src="https://cdn.jsdelivr.net/npm/ol@v10.0.0/dist/ol.js"></script>
+<script src="/assets/omm-34ac1a3b4884461c87bafa8ec1c1c21bcc434c53c51d3b1f82d1dff57ad3856b.js"></script>
+<script src="/assets/jquery-1.11.2.min-224c81cc15edb399b9465fc371dffb02e6fe4c043716571b49b1a7b2bcc09ef1.js"></script>
+<script src="/assets/jquery-ui-1.11.4.min-96b45d6922993b35cca7b07ede8f0bf64353715e3729b9019eb2e46a8737dac8.js"></script>
+<script src="/assets/jquery-ujs-f09ebd8e2bbe3d80718935c572e83dbb10f72e7a2aec58b193ee1e2e2e8e373a.js"></script>
+<script src="/assets/bootstrap.min-2b9640a7175349197c70d8b752f484837518c6cbdce416dead60cdeebd875294.js"></script>
+<script src="/assets/moment-93e00e6729db142363a35d17328084c3bd3d62304ecd27f91e9c954550daa1ce.js"></script>
+<script src="/assets/bootstrap-sortable-e790a4de58d52fde6861014956b371ac860d665b62c23af929a33a9f39e84d04.js"></script>
+
+</head>
+
+<body>
+<div class="navbar navbar-default navbar-fixed-top" role="navigation">
+<div class="navbar-header">
+<div class="button navbar-toggle" data-target=".navbar-ex1-collapse" data-toggle="collapse" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar">
+<span class="icon-bar">
+<span class="icon-bar"></span>
+</span>
+</span>
+</div>
+<a class="navbar-brand" href="/" style="padding-top: 10px">
+<img height="30px" src="/images/olymadmen.png" width="30px">
+</a>
+<a class="navbar-brand" href="/">Olympedia</a>
+</div>
+<div class="collapse navbar-collapse navbar-ex1-collapse">
+<ul class="nav navbar-nav">
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Athletes
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/athletes/advanced_search">Advanced search</a></li>
+<li><a href="/horses">Horse search</a></li>
+<li><a href="/family_relations">Related Olympians</a></li>
+<li><a href="/counts">Counts</a></li>
+<li><a href="/athletes/doubles">Doubles</a></li>
+<li><a href="/athletes/lists">Lists</a></li>
+<li><a href="/athletes/country_representation">Country representation</a></li>
+<li class="divider"></li>
+<li><a href="/athletes">Athletes</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Countries
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/countries/head_to_head">Head-to-head</a></li>
+<li><a href="/countries/best_results">Best results</a></li>
+<li><a href="/countries/comparison">Results comparison</a></li>
+<li class="divider"></li>
+<li><a href="/countries">Countries</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Games
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/editions">Games</a></li>
+<li><a href="/editions/medals">Medals</a></li>
+<li><a href="/editions/results">Results</a></li>
+<li><a href="/ceremonies">Opening ceremony</a></li>
+<li><a href="/venues/menu">Venues</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Sports
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/sports">Disciplines &amp; Sports</a></li>
+<li><a href="/event_names">Events</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+IOC
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li><a href="/organizations">Organizations</a></li>
+<li><a href="/definitions">Definitions</a></li>
+<li><a href="/awards">Awards</a></li>
+<li><a href="/meetings">Meetings</a></li>
+<li><a href="/ioc/host_cities">Host city selection</a></li>
+</ul>
+</li>
+
+<li class="dropdown">
+<a class="dropdown-toggle" data-toggle="dropdown" href="#">
+Statistics
+<b class="caret"></b>
+</a>
+<ul class="dropdown-menu">
+<li></li>
+<li><a href="/statistics/medal/country">Medals by country</a></li>
+<li><a href="/statistics/medal/athlete">Medals by athlete</a></li>
+<li><a href="/statistics/medal_table">Medal tables</a></li>
+<li><a href="/statistics/participation">Participations</a></li>
+<li><a href="/records">Olympic Records</a></li>
+<li><a href="/statistics/age">Age records</a></li>
+<li><a href="/statistics/age_at_death">Age at death</a></li>
+<li><a href="/lists">Lists</a></li>
+<li><a href="/today">Today</a></li>
+<li></li>
+<li class="divider"></li>
+<li><a href="/statistics">Statistics</a></li>
+</ul>
+</li>
+
+
+
+
+<li><a href="/feedbacks/new">Feedback</a></li>
+<form class="navbar-form navbar-left" role="search" action="/athletes/quick_search" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" autocomplete="off" /><input type="hidden" name="authenticity_token" value="y54suD5_gynVkV_EyMyAA1veDQR2F3R8bLYu5kQPvvg2T4GDjvFtZH5nrYGqQCnBoM8su-2t5wjEDcGrtdO0HQ" autocomplete="off" /><div class="form-group">
+<input type="text" name="query" id="query" class="form-control" placeholder="Athlete search" />
+</div>
+<input type="submit" name="commit" value="Go" class="btn btn-default" data-disable-with="Go" />
+</form>
+</ul>
+</div>
+</div>
+<div class="container">
+<ol class="breadcrumb">
+<li>
+<a href="/">Home</a>
+</li>
+<li><a href="/editions">Games</a></li><li><a href="/editions/results">Results</a></li><li class="active">Beijing 2022</li>
+</ol>
+
+
+<h1>
+Results by event for Beijing 2022
+</h1>
+<table class="table">
+<tr>
+<td>
+<h2><a href="/editions/62/sports/ALP">Alpine Skiing</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019500">Downhill, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019501">Super G, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019502">Giant Slalom, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019505">Slalom, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019508">Combined, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019511">Downhill, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019512">Super G, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019513">Giant Slalom, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019516">Slalom, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019519">Combined, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019522">Team, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/BTH">Biathlon</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019630">10 kilometres Sprint, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019631">12.5 kilometres Pursuit, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019632">15 kilometres Mass Start, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019633">20 kilometres, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019634">4 × 7.5 kilometres Relay, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019635">7.5 kilometres Sprint, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019636">10 kilometres Pursuit, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019637">12.5 kilometres Mass Start, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019638">15 kilometres, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019639">4 × 6 kilometres Relay, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019640">4 × 6 kilometres Relay, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/BOB">Bobsleigh</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019650">Two, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019657">Four, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019664">Two, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019671">Monobob, Women</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/CCS">Cross Country Skiing</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019700">Sprint (Freestyle), Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019712">15 kilometres (Classical), Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019713">50 kilometres (Mass Start, Freestyle), Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019714">30 kilometres Skiathlon, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019715">4 × 10 kilometres Relay, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019716">Team Sprint (Classical), Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019721">Sprint (Freestyle), Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019733">10 kilometres (Classical), Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019734">30 kilometres (Mass Start, Freestyle), Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019735">15 kilometres Skiathlon, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019736">4 × 5 kilometres Relay, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019737">Team Sprint (Classical), Women</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/CUR">Curling</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019760">Curling, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19019814">Curling, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19019868">Doubles, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/FSK">Figure Skating</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020000">Singles, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020003">Singles, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020006">Pairs, Mixed</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020009">Ice Dancing, Mixed</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020012">Team, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/FRS">Freestyle Skiing</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020050">Moguls, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020056">Aerials, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020062">Ski Cross, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020084">Halfpipe, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020092">Slopestyle, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020100">Big Air, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020108">Moguls, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020114">Aerials, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020120">Ski Cross, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020142">Halfpipe, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020150">Slopestyle, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020158">Big Air, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020166">Team Aerials, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/IHO">Ice Hockey</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020200">Ice Hockey, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020240">Ice Hockey, Women</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/LUG">Luge</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020300">Singles, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020307">Doubles, Open</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020310">Singles, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020317">Team Relay, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/NCB">Nordic Combined</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020350">Normal Hill / 10 km, Individual, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020353">Large Hill / 10 km, Individual, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020356">Team, Men</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/STK">Short Track Speed Skating</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020460">500 metres, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020481">1,000 metres, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020502">1,500 metres, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020517">5,000 metres Relay, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020524">500 metres, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020545">1,000 metres, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020566">1,500 metres, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020581">3,000 metres Relay, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020588">2,000 metres Relay, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/SKN">Skeleton</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020370">Skeleton, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020377">Skeleton, Women</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/SJP">Ski Jumping</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020630">Normal Hill, Individual, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020635">Large Hill, Individual, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020640">Large Hill, Team, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020643">Normal Hill, Individual, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020646">Normal Hill, Team, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/SBD">Snowboarding</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020670">Parallel Giant Slalom, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020694">Slopestyle, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020706">Halfpipe, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020714">Cross, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020738">Big Air, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020750">Parallel Giant Slalom, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020774">Slopestyle, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020782">Halfpipe, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020790">Cross, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020805">Big Air, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020813">Team Cross, Mixed</a>
+</td>
+</tr>
+<tr>
+<td>
+<h2><a href="/editions/62/sports/SSK">Speed Skating</a></h2>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020400">500 metres, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020401">1,000 metres, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020402">1,500 metres, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020403">5,000 metres, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020404">10,000 metres, Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020405">Mass Start, Men</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020410">Team Pursuit (8 laps), Men</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020424">500 metres, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020425">1,000 metres, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020426">1,500 metres, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020427">3,000 metres, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020428">5,000 metres, Women</a>
+</td>
+</tr>
+<tr class="odd">
+<td>
+<a href="/results/19020429">Mass Start, Women</a>
+</td>
+</tr>
+<tr class="even">
+<td>
+<a href="/results/19020434">Team Pursuit (6 laps), Women</a>
+</td>
+</tr>
+</table>
+
+</div>
+</body>
+<footer class="footer">
+<br>
+<div class="panel panel-info">
+<div class="panel-heading">
+<h3 class="panel-title">
+<span class="glyphicon glyphicon-info-sign"></span>
+Did you know?
+</h3>
+</div>
+<div class="panel-body">
+<p>The first time an indoor skating arena was used at the Winter Olympics was in Lake Placid, 1932.</p>
+
+
+</div>
+</div>
+<div class="container">
+<p>
+<a href="/users/sign_in">Login</a>
+|
+<a href="/statistics/site">Statistics</a>
+|
+<a href="/static/about">About</a>
+|
+<a href="/static/faq">FAQ</a>
+|
+<a href="/feedbacks/new">Feedback</a>
+</p>
+<p>
+&copy; <a href="/static/about">OlyMADMen</a> 2006 — 2026
+</p>
+</div>
+</footer>
+
+<script src="/assets/lightbox.min-a06f7b5a37bdc88a78a48f95b9149ca917761a07bffb855a6d73c1a435e16552.js"></script>
+<script>
+  $('.footnote').tooltip();
+</script>
+</html>
