@@ -52,7 +52,7 @@ All 13 tests passing (TestData, TestFeatureEngineer, TestPredictor, TestOptimize
 - Engineered 33 predictive features with lags, trends, and context
 - Trained XGBoost model: R²=0.696, top feature is points_roll3_sum (25% gain)
 - Implemented quantile regression (q=0.2, 0.5, 0.8) for uncertainty estimates
-- Built portfolio optimizer with 5 risk-aware strategies
+- Built portfolio optimizer with 5 risk-aware strategies (refactored to two-phase greedy fill)
 - Implemented backtesting with baseline comparisons
 - Created integrated CLI (fantasy_olympics.cli)
 - Placement-based prediction approach
@@ -65,6 +65,10 @@ All 13 tests passing (TestData, TestFeatureEngineer, TestPredictor, TestOptimize
   - Tuned both placement and points predictors
   - Key finding: models benefit from regularization (max_depth=3, min_child_weight=5)
   - Placement model CV RMSE: 9.13, Points model CV RMSE: 3.75
+- **Optimizer refactor**: `_greedy_fill()` two-phase selection for all risk-aware strategies
+  - Phase 1: paid countries by metric/cost until budget exhausted
+  - Phase 2: free countries by metric until roster is full (guarantees full rosters)
+  - Removed unused `scipy.optimize.linprog` import
 
 ## Deliverables
 

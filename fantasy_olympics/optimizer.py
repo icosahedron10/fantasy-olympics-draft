@@ -10,7 +10,6 @@ Implements integer programming solver for roster selection with:
 
 import pandas as pd
 import numpy as np
-from scipy.optimize import linprog
 
 # Constants for risk calculations
 EPSILON = 0.01  # Small constant to avoid division by zero in Sharpe ratio
@@ -147,110 +146,131 @@ class DraftOptimizer:
         
         return rosters
     
-    def get_risk_aware_rosters(self, predictions_with_uncertainty, country_costs,
-                               n_rosters=5):
+    def _greedy_fill(self, scored_countries, country_costs):
         """
-        Generate risk-aware roster alternatives.
-        
-        Creates rosters optimizing different risk/return tradeoffs:
-        - Maximum expected return
-        - Maximum Sharpe ratio (return/risk)
-        - Minimum variance
-        - Conservative (high P25)
-        - Aggressive (high P75)
-        
+        Two-phase greedy roster selection.
+
+        Phase 1: Select paid countries by metric/cost until budget is exhausted.
+        Phase 2: Fill remaining slots with free countries by metric.
+
         Args:
-            predictions_with_uncertainty: DataFrame with prediction statistics
+            scored_countries: List of (country_name, metric_value) tuples
             country_costs: Dict mapping country names to costs
-            n_rosters: Number of rosters to generate
-            
+
         Returns:
-            list: List of roster dictionaries with different risk profiles
+            dict: Roster with selected_countries, total_points, total_cost, num_countries
         """
-        rosters = []
-        
-        # 1. Maximum expected return (standard optimization)
-        max_return_pred = predictions_with_uncertainty[["Country", "Mean_Points"]].copy()
-        max_return_pred = max_return_pred.rename(columns={"Mean_Points": "Total_Points"})
-        roster_max_return = self.optimize(max_return_pred, country_costs)
-        roster_max_return["strategy"] = "Max Expected Return"
-        rosters.append(roster_max_return)
-        
-        # 2. Maximum Sharpe ratio (return per unit risk)
-        sharpe_pred = predictions_with_uncertainty.copy().reset_index(drop=True)
-        sharpe_pred["Sharpe"] = (
-            sharpe_pred["Mean_Points"].values /
-            (sharpe_pred["Std_Points"].values + EPSILON)  # Add small constant to avoid div by 0
-        )
-        
-        available_countries = []
-        for _, row in sharpe_pred.iterrows():
-            country = row["Country"]
-            if country in country_costs:
-                cost = country_costs[country]
-                sharpe = row["Sharpe"]
-                
-                available_countries.append({
-                    "Country": country,
-                    "Points": row["Mean_Points"],
-                    "Cost": cost,
-                    "Sharpe": sharpe,
-                    "Value_Per_Dollar": sharpe / cost if cost > 0 else 0
-                })
-        
-        available_countries.sort(key=lambda x: x["Value_Per_Dollar"], reverse=True)
-        
+        paid = []
+        free = []
+
+        for country, metric in scored_countries:
+            cost = country_costs.get(country)
+            if cost is None:
+                continue
+            entry = {"Country": country, "Points": metric, "Cost": cost}
+            if cost > 0:
+                entry["Value_Per_Dollar"] = metric / cost
+                paid.append(entry)
+            else:
+                entry["Value_Per_Dollar"] = 0.0
+                free.append(entry)
+
+        # Phase 1: paid countries by value per dollar (metric / cost)
+        paid.sort(key=lambda x: x["Value_Per_Dollar"], reverse=True)
         selected = []
         total_cost = 0
         total_points = 0
-        
-        for country in available_countries:
+
+        for c in paid:
             if len(selected) >= self.max_countries:
                 break
-            if total_cost + country["Cost"] <= self.max_budget:
-                selected.append(country)
-                total_cost += country["Cost"]
-                total_points += country["Points"]
-        
-        roster_sharpe = {
+            if total_cost + c["Cost"] <= self.max_budget:
+                selected.append(c)
+                total_cost += c["Cost"]
+                total_points += c["Points"]
+
+        # Phase 2: free countries by metric value
+        free.sort(key=lambda x: x["Points"], reverse=True)
+        for c in free:
+            if len(selected) >= self.max_countries:
+                break
+            selected.append(c)
+            total_points += c["Points"]
+
+        return {
             "selected_countries": selected,
             "total_points": total_points,
             "total_cost": total_cost,
             "num_countries": len(selected),
-            "strategy": "Max Sharpe Ratio"
         }
-        rosters.append(roster_sharpe)
-        
+
+    def get_risk_aware_rosters(self, predictions_with_uncertainty, country_costs,
+                               n_rosters=5):
+        """
+        Generate risk-aware roster alternatives.
+
+        Creates rosters optimizing different risk/return tradeoffs:
+        - Maximum expected return
+        - Maximum Sharpe ratio (return/risk)
+        - Conservative (high P25)
+        - Aggressive (high P75)
+        - Minimum variance
+
+        Each strategy uses two-phase greedy selection: paid countries by
+        metric/cost until the budget is exhausted, then free countries by
+        metric until the roster is full.
+
+        Args:
+            predictions_with_uncertainty: DataFrame with prediction statistics
+            country_costs: Dict mapping country names to costs
+            n_rosters: Number of rosters to generate
+
+        Returns:
+            list: List of roster dictionaries with different risk profiles
+        """
+        df = predictions_with_uncertainty
+        rosters = []
+
+        # 1. Maximum expected return
+        scored = [(row["Country"], row["Mean_Points"]) for _, row in df.iterrows()]
+        roster = self._greedy_fill(scored, country_costs)
+        roster["strategy"] = "Max Expected Return"
+        rosters.append(roster)
+
+        # 2. Maximum Sharpe ratio (return per unit risk)
+        scored = [
+            (row["Country"], row["Mean_Points"] / (row["Std_Points"] + EPSILON))
+            for _, row in df.iterrows()
+        ]
+        roster = self._greedy_fill(scored, country_costs)
+        roster["strategy"] = "Max Sharpe Ratio"
+        rosters.append(roster)
+
         # 3. Conservative (optimize P20 or P25)
-        conservative_col = "P20_Points" if "P20_Points" in predictions_with_uncertainty.columns else "P25_Points"
-        if conservative_col in predictions_with_uncertainty.columns:
-            conservative_pred = predictions_with_uncertainty[["Country", conservative_col]].copy()
-            conservative_pred = conservative_pred.rename(columns={conservative_col: "Total_Points"})
-            roster_conservative = self.optimize(conservative_pred, country_costs)
-            roster_conservative["strategy"] = f"Conservative ({conservative_col.replace('_Points', '')})"
-            rosters.append(roster_conservative)
+        conservative_col = "P20_Points" if "P20_Points" in df.columns else "P25_Points"
+        if conservative_col in df.columns:
+            scored = [(row["Country"], row[conservative_col]) for _, row in df.iterrows()]
+            roster = self._greedy_fill(scored, country_costs)
+            roster["strategy"] = f"Conservative ({conservative_col.replace('_Points', '')})"
+            rosters.append(roster)
 
         # 4. Aggressive (optimize P80 or P75)
-        aggressive_col = "P80_Points" if "P80_Points" in predictions_with_uncertainty.columns else "P75_Points"
-        if aggressive_col in predictions_with_uncertainty.columns:
-            aggressive_pred = predictions_with_uncertainty[["Country", aggressive_col]].copy()
-            aggressive_pred = aggressive_pred.rename(columns={aggressive_col: "Total_Points"})
-            roster_aggressive = self.optimize(aggressive_pred, country_costs)
-            roster_aggressive["strategy"] = f"Aggressive ({aggressive_col.replace('_Points', '')})"
-            rosters.append(roster_aggressive)
-        
-        # 5. Minimum variance (risk-adjusted return)
-        min_var_pred = predictions_with_uncertainty.copy().reset_index(drop=True)
-        # Penalize expected return by half the standard deviation to favor lower volatility
-        min_var_pred["Adjusted_Points"] = (
-            min_var_pred["Mean_Points"].values - RISK_PENALTY * min_var_pred["Std_Points"].values
-        )
-        min_var_pred = min_var_pred[["Country", "Adjusted_Points"]].copy()
-        min_var_pred = min_var_pred.rename(columns={"Adjusted_Points": "Total_Points"})
-        roster_min_var = self.optimize(min_var_pred, country_costs)
-        roster_min_var["strategy"] = "Minimum Variance"
-        rosters.append(roster_min_var)
-        
+        aggressive_col = "P80_Points" if "P80_Points" in df.columns else "P75_Points"
+        if aggressive_col in df.columns:
+            scored = [(row["Country"], row[aggressive_col]) for _, row in df.iterrows()]
+            roster = self._greedy_fill(scored, country_costs)
+            roster["strategy"] = f"Aggressive ({aggressive_col.replace('_Points', '')})"
+            rosters.append(roster)
+
+        # 5. Minimum variance (penalize by half the standard deviation)
+        scored = [
+            (row["Country"], row["Mean_Points"] - RISK_PENALTY * row["Std_Points"])
+            for _, row in df.iterrows()
+        ]
+        roster = self._greedy_fill(scored, country_costs)
+        roster["strategy"] = "Minimum Variance"
+        rosters.append(roster)
+
         return rosters[:n_rosters]
     
     def analyze_monte_carlo_results(self, mc_rosters):
